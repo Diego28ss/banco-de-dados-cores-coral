@@ -1,0 +1,1382 @@
+
+
+*******************************************************
+22/11/2025 07:54:25: função internetconectada variavel lSite_InternetConectada=True
+22/11/2025 07:54:25: HttpGetFunc http://www.shotcolor.com.br/GetAtzVersion.php?exeVer=ozs8PTM/&dadoCli=NDg7OD0+Ozg5ozs9QkQ=&modCli=dWd2eGo=
+22/11/2025 07:54:25: HttpGetStrings
+22/11/2025 07:54:26: Erro:001 - teste ok
+
+22/11/2025 07:54:26: sRetornoHttp Erro:001 - teste ok
+
+22/11/2025 07:54:26: ReadyState=1 READYSTATE_INTERACTIVE3
+22/11/2025 07:54:27: ReadyState=1 READYSTATE_INTERACTIVE3
+22/11/2025 07:54:28: 
+<BODY>Object reference not set to an instance of an object.</BODY>
+22/11/2025 07:54:28: função TestaAutenticacaoNoSite teste upload variavel lSite_InternetConectada=False
+
+
+*******************************************************
+22/11/2025 07:56:26: função internetconectada variavel lSite_InternetConectada=True
+22/11/2025 07:56:26: HttpGetFunc http://www.shotcolor.com.br/GetAtzVersion.php?exeVer=ozs8PTM/&dadoCli=NDg7OD0+Ozg5ozs9QkQ=&modCli=dWd2eGo=
+22/11/2025 07:56:26: HttpGetStrings
+22/11/2025 07:56:26: Erro:001 - teste ok
+
+22/11/2025 07:56:26: sRetornoHttp Erro:001 - teste ok
+
+22/11/2025 07:56:26: ReadyState=1 READYSTATE_INTERACTIVE3
+22/11/2025 07:56:27: ReadyState=1 READYSTATE_INTERACTIVE3
+22/11/2025 07:56:28: 
+<BODY>Object reference not set to an instance of an object.</BODY>
+22/11/2025 07:56:28: função TestaAutenticacaoNoSite teste upload variavel lSite_InternetConectada=False
+22/11/2025 07:56:29: ValidaCNPJ
+22/11/2025 07:56:29: MID
+22/11/2025 07:56:29: VerificaNecessidadeAtualiacao
+22/11/2025 07:56:38: CANS.DBF do AC10000 copiado 14
+22/11/2025 07:56:38: CANS.NTX do AC10000 copiado 14
+22/11/2025 07:56:38: CANS_NOM.NTX do AC10000 copiado 14
+22/11/2025 07:57:46: Finalizando a máquina.
+
+
+*******************************************************
+22/11/2025 07:57:53: função internetconectada variavel lSite_InternetConectada=True
+22/11/2025 07:57:53: HttpGetFunc http://www.shotcolor.com.br/GetAtzVersion.php?exeVer=ozs8PTM/&dadoCli=NDg7OD0+Ozg5ozs9QkQ=&modCli=dWd2eGo=
+22/11/2025 07:57:53: HttpGetStrings
+22/11/2025 07:57:53: Erro:001 - teste ok
+
+22/11/2025 07:57:53: sRetornoHttp Erro:001 - teste ok
+
+22/11/2025 07:57:53: ReadyState=1 READYSTATE_INTERACTIVE3
+22/11/2025 07:57:54: ReadyState=1 READYSTATE_INTERACTIVE3
+22/11/2025 07:57:55: 
+<BODY>Object reference not set to an instance of an object.</BODY>
+22/11/2025 07:57:55: função TestaAutenticacaoNoSite teste upload variavel lSite_InternetConectada=False
+22/11/2025 07:57:55: ValidaCNPJ
+22/11/2025 07:57:55: MID
+22/11/2025 07:57:55: VerificaNecessidadeAtualiacao
+22/11/2025 07:58:02: CANS.DBF do AC10000 copiado 14
+22/11/2025 07:58:02: CANS.NTX do AC10000 copiado 14
+22/11/2025 07:58:02: CANS_NOM.NTX do AC10000 copiado 14
+22/11/2025 08:00:19: CANS.DBF do AC10000 copiado 14
+22/11/2025 08:00:19: CANS.NTX do AC10000 copiado 14
+22/11/2025 08:00:19: CANS_NOM.NTX do AC10000 copiado 14
+22/11/2025 11:00:21: função internetconectada variavel lSite_InternetConectada=True
+22/11/2025 11:00:21: HttpGetFunc http://www.shotcolor.com.br/GetAtzVersion.php?exeVer=ozs8PTM/&dadoCli=NDg7OD0+Ozg5ozs9QkQ=&modCli=dWd2eGo=
+22/11/2025 11:00:21: HttpGetStrings
+22/11/2025 11:00:21: Erro:001 - teste ok
+
+22/11/2025 11:00:21: sRetornoHttp Erro:001 - teste ok
+
+22/11/2025 11:00:21: HttpGetStrings
+22/11/2025 11:00:21: <!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <title>Shotcolor</title>
+  <base href="/" />
+
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <link rel="icon" type="image/x-icon" href="favicon.ico" />
+  <link href="https://fonts.googleapis.com/css?family=Roboto:300,400,500&display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/icon?family=Material+Icons" rel="stylesheet">
+<link rel="stylesheet" href="styles.d3ef18498514bff582eb.css"></head>
+<body>
+  <app-root></app-root>
+<script src="runtime-es2015.00a1d898fe9540cdfc2a.js" type="module"></script><script src="runtime-es5.00a1d898fe9540cdfc2a.js" nomodule defer></script><script src="polyfills-es5.196c0fa068e76d1cc044.js" nomodule defer></script><script src="polyfills-es2015.7d48e6b26d37d7ca52a8.js" type="module"></script><script src="main-es2015.1dd88e86eb05347fe255.js" type="module"></script><script src="main-es5.1dd88e86eb05347fe255.js" nomodule defer></script></body>
+</html>
+
+22/11/2025 11:00:21: Nova tentativa de registro de conexão <!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <title>Shotcolor</title>
+  <base href="/" />
+
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <link rel="icon" type="image/x-icon" href="favicon.ico" />
+  <link href="https://fonts.googleapis.com/css?family=Roboto:300,400,500&display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/icon?family=Material+Icons" rel="stylesheet">
+<link rel="stylesheet" href="styles.d3ef18498514bff582eb.css"></head>
+<body>
+  <app-root></app-root>
+<script src="runtime-es2015.00a1d898fe9540cdfc2a.js" type="module"></script><script src="runtime-es5.00a1d898fe9540cdfc2a.js" nomodule defer></script><script src="polyfills-es5.196c0fa068e76d1cc044.js" nomodule defer></script><script src="polyfills-es2015.7d48e6b26d37d7ca52a8.js" type="module"></script><script src="main-es2015.1dd88e86eb05347fe255.js" type="module"></script><script src="main-es5.1dd88e86eb05347fe255.js" nomodule defer></script></body>
+</html>
+
+22/11/2025 11:25:21: CANS.DBF do AC10000 copiado 14
+22/11/2025 11:25:21: CANS.NTX do AC10000 copiado 14
+22/11/2025 11:25:21: CANS_NOM.NTX do AC10000 copiado 14
+22/11/2025 11:25:30: Finalizando a máquina.
+
+
+*******************************************************
+22/11/2025 11:25:35: função internetconectada variavel lSite_InternetConectada=True
+22/11/2025 11:25:35: HttpGetFunc http://www.shotcolor.com.br/GetAtzVersion.php?exeVer=ozs8PTM/&dadoCli=NDg7OD0+Ozg5ozs9QkQ=&modCli=dWd2eGo=
+22/11/2025 11:25:35: HttpGetStrings
+22/11/2025 11:25:35: Erro:001 - teste ok
+
+22/11/2025 11:25:35: sRetornoHttp Erro:001 - teste ok
+
+22/11/2025 11:25:35: ReadyState=1 READYSTATE_INTERACTIVE3
+22/11/2025 11:25:36: ReadyState=1 READYSTATE_INTERACTIVE3
+22/11/2025 11:25:37: 
+<BODY>Object reference not set to an instance of an object.</BODY>
+22/11/2025 11:25:37: função TestaAutenticacaoNoSite teste upload variavel lSite_InternetConectada=False
+22/11/2025 11:25:38: ValidaCNPJ
+22/11/2025 11:25:38: MID
+22/11/2025 11:25:38: VerificaNecessidadeAtualiacao
+22/11/2025 11:25:51: CANS.DBF do AC10000 copiado 14
+22/11/2025 11:25:51: CANS.NTX do AC10000 copiado 14
+22/11/2025 11:25:51: CANS_NOM.NTX do AC10000 copiado 14
+22/11/2025 14:27:52: função internetconectada variavel lSite_InternetConectada=True
+22/11/2025 14:27:52: HttpGetFunc http://www.shotcolor.com.br/GetAtzVersion.php?exeVer=ozs8PTM/&dadoCli=NDg7OD0+Ozg5ozs9QkQ=&modCli=dWd2eGo=
+22/11/2025 14:27:52: HttpGetStrings
+22/11/2025 14:27:52: Erro:001 - teste ok
+
+22/11/2025 14:27:52: sRetornoHttp Erro:001 - teste ok
+
+22/11/2025 14:27:52: HttpGetStrings
+22/11/2025 14:27:52: <!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <title>Shotcolor</title>
+  <base href="/" />
+
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <link rel="icon" type="image/x-icon" href="favicon.ico" />
+  <link href="https://fonts.googleapis.com/css?family=Roboto:300,400,500&display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/icon?family=Material+Icons" rel="stylesheet">
+<link rel="stylesheet" href="styles.d3ef18498514bff582eb.css"></head>
+<body>
+  <app-root></app-root>
+<script src="runtime-es2015.00a1d898fe9540cdfc2a.js" type="module"></script><script src="runtime-es5.00a1d898fe9540cdfc2a.js" nomodule defer></script><script src="polyfills-es5.196c0fa068e76d1cc044.js" nomodule defer></script><script src="polyfills-es2015.7d48e6b26d37d7ca52a8.js" type="module"></script><script src="main-es2015.1dd88e86eb05347fe255.js" type="module"></script><script src="main-es5.1dd88e86eb05347fe255.js" nomodule defer></script></body>
+</html>
+
+22/11/2025 14:27:52: Nova tentativa de registro de conexão <!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <title>Shotcolor</title>
+  <base href="/" />
+
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <link rel="icon" type="image/x-icon" href="favicon.ico" />
+  <link href="https://fonts.googleapis.com/css?family=Roboto:300,400,500&display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/icon?family=Material+Icons" rel="stylesheet">
+<link rel="stylesheet" href="styles.d3ef18498514bff582eb.css"></head>
+<body>
+  <app-root></app-root>
+<script src="runtime-es2015.00a1d898fe9540cdfc2a.js" type="module"></script><script src="runtime-es5.00a1d898fe9540cdfc2a.js" nomodule defer></script><script src="polyfills-es5.196c0fa068e76d1cc044.js" nomodule defer></script><script src="polyfills-es2015.7d48e6b26d37d7ca52a8.js" type="module"></script><script src="main-es2015.1dd88e86eb05347fe255.js" type="module"></script><script src="main-es5.1dd88e86eb05347fe255.js" nomodule defer></script></body>
+</html>
+
+22/11/2025 15:10:14: Dosagem solicitada: 5617
+22/11/2025 15:10:14: Dosando máquina automática...
+22/11/2025 15:10:15: Verificando quantidade de corantes...
+22/11/2025 15:10:15: Carregando parâmetros da plataforma e string da fórmula...
+22/11/2025 15:10:15: Ajustando altura da plataforma para a colocação da embalagem...
+22/11/2025 15:10:15: SetTableHeight: 240
+22/11/2025 15:10:15: Aguardando confirmação da dosagem...
+22/11/2025 15:10:16: Pedido da dosagem confirmada!
+22/11/2025 15:10:36: Dosagem válida: 5617
+22/11/2025 15:10:36: Ajustando altura da plataforma para a dosagem...
+22/11/2025 15:10:36: SetTableHeight: 200
+22/11/2025 15:10:36: Verificando a presença da embalagem...
+22/11/2025 15:10:36: GetStatus.
+22/11/2025 15:10:36: StatusCanPresent.
+22/11/2025 15:10:36: Executando comando de dosagem...
+22/11/2025 15:10:36: 4000
+22/11/2025 15:10:36: 4000
+22/11/2025 15:10:36: 4000
+22/11/2025 15:10:36: 4000
+22/11/2025 15:10:36: 4000
+22/11/2025 15:10:36: 4000
+22/11/2025 15:10:36: 4000
+22/11/2025 15:10:36: 4000
+22/11/2025 15:10:36: 4000
+22/11/2025 15:10:36: 4000
+22/11/2025 15:10:36: 4000
+22/11/2025 15:10:36: 4000
+22/11/2025 15:10:36: c:\shotcolor\formulacorob\formula.dat
+22/11/2025 15:10:36: 10,110.00,11,54.00,1,14.00
+22/11/2025 15:10:36: Localizada embalagem     3
+22/11/2025 15:10:36: Salvou fórmula em c:\shotcolor\formulacorob\formula.dat
+22/11/2025 15:10:36: Vai Executar CDSend.exe
+22/11/2025 15:10:39: CDSend.exe executado
+22/11/2025 15:10:39: Abre Confirmação
+22/11/2025 15:10:40: Aguardando comando OK do Usuário no CorobDriver. Checando C:\wuser\corobdriver\formula.bak (1 segundo)...
+22/11/2025 15:10:41: Aguardando comando OK do Usuário no CorobDriver. Checando C:\wuser\corobdriver\formula.bak (1 segundo)...
+22/11/2025 15:10:42: Aguardando comando OK do Usuário no CorobDriver. Checando C:\wuser\corobdriver\formula.bak (1 segundo)...
+22/11/2025 15:10:43: Aguardando comando OK do Usuário no CorobDriver. Checando C:\wuser\corobdriver\formula.bak (1 segundo)...
+22/11/2025 15:10:44: Aguardando comando OK do Usuário no CorobDriver. Checando C:\wuser\corobdriver\formula.bak (1 segundo)...
+22/11/2025 15:10:45: Aguardando comando OK do Usuário no CorobDriver. Checando C:\wuser\corobdriver\formula.bak (1 segundo)...
+22/11/2025 15:10:46: Aguardando comando OK do Usuário no CorobDriver. Checando C:\wuser\corobdriver\formula.bak (1 segundo)...
+22/11/2025 15:10:47: Aguardando comando OK do Usuário no CorobDriver. Checando C:\wuser\corobdriver\formula.bak (1 segundo)...
+22/11/2025 15:10:48: Aguardando comando OK do Usuário no CorobDriver. Checando C:\wuser\corobdriver\formula.bak (1 segundo)...
+22/11/2025 15:10:49: Aguardando comando OK do Usuário no CorobDriver. Checando C:\wuser\corobdriver\formula.bak (1 segundo)...
+22/11/2025 15:10:50: Aguardando comando OK do Usuário no CorobDriver. Checando C:\wuser\corobdriver\formula.bak (1 segundo)...
+22/11/2025 15:10:51: Aguardando comando OK do Usuário no CorobDriver. Checando C:\wuser\corobdriver\formula.bak (1 segundo)...
+22/11/2025 15:10:52: Aguardando comando OK do Usuário no CorobDriver. Checando C:\wuser\corobdriver\formula.bak (1 segundo)...
+22/11/2025 15:10:53: Aguardando comando OK do Usuário no CorobDriver. Checando C:\wuser\corobdriver\formula.bak (1 segundo)...
+22/11/2025 15:10:54: Aguardando comando OK do Usuário no CorobDriver. Checando C:\wuser\corobdriver\formula.bak (1 segundo)...
+22/11/2025 15:10:55: Aguardando comando OK do Usuário no CorobDriver. Checando C:\wuser\corobdriver\formula.bak (1 segundo)...
+22/11/2025 15:10:56: Aguardando comando OK do Usuário no CorobDriver. Checando C:\wuser\corobdriver\formula.bak (1 segundo)...
+22/11/2025 15:10:57: Aguardando comando OK do Usuário no CorobDriver. Checando C:\wuser\corobdriver\formula.bak (1 segundo)...
+22/11/2025 15:10:58: Aguardando comando OK do Usuário no CorobDriver. Checando C:\wuser\corobdriver\formula.bak (1 segundo)...
+22/11/2025 15:10:59: Aguardando comando OK do Usuário no CorobDriver. Checando C:\wuser\corobdriver\formula.bak (1 segundo)...
+22/11/2025 15:11:00: Aguardando comando OK do Usuário no CorobDriver. Checando C:\wuser\corobdriver\formula.bak (1 segundo)...
+22/11/2025 15:11:01: Aguardando comando OK do Usuário no CorobDriver. Checando C:\wuser\corobdriver\formula.bak (1 segundo)...
+22/11/2025 15:11:02: Aguardando comando OK do Usuário no CorobDriver. Checando C:\wuser\corobdriver\formula.bak (1 segundo)...
+22/11/2025 15:11:03: Aguardando comando OK do Usuário no CorobDriver. Checando C:\wuser\corobdriver\formula.bak (1 segundo)...
+22/11/2025 15:11:04: Aguardando comando OK do Usuário no CorobDriver. Checando C:\wuser\corobdriver\formula.bak (1 segundo)...
+22/11/2025 15:11:05: Aguardando comando OK do Usuário no CorobDriver. Checando C:\wuser\corobdriver\formula.bak (1 segundo)...
+22/11/2025 15:11:05: Minimiza CorobDriver
+22/11/2025 15:11:05: Baixando estoque da base 683...
+22/11/2025 15:11:05: Baixando estoque dos corantes 10...
+22/11/2025 15:11:05: Baixando estoque dos corantes 11...
+22/11/2025 15:11:05: Baixando estoque dos corantes 1...
+22/11/2025 15:11:08: Baixando fila de dosagem...
+22/11/2025 17:27:52: função internetconectada variavel lSite_InternetConectada=True
+22/11/2025 17:27:52: HttpGetFunc http://www.shotcolor.com.br/GetAtzVersion.php?exeVer=ozs8PTM/&dadoCli=NDg7OD0+Ozg5ozs9QkQ=&modCli=dWd2eGo=
+22/11/2025 17:27:52: HttpGetStrings
+22/11/2025 17:27:52: Erro:001 - teste ok
+
+22/11/2025 17:27:52: sRetornoHttp Erro:001 - teste ok
+
+22/11/2025 17:27:52: HttpGetStrings
+22/11/2025 17:27:52: <!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <title>Shotcolor</title>
+  <base href="/" />
+
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <link rel="icon" type="image/x-icon" href="favicon.ico" />
+  <link href="https://fonts.googleapis.com/css?family=Roboto:300,400,500&display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/icon?family=Material+Icons" rel="stylesheet">
+<link rel="stylesheet" href="styles.d3ef18498514bff582eb.css"></head>
+<body>
+  <app-root></app-root>
+<script src="runtime-es2015.00a1d898fe9540cdfc2a.js" type="module"></script><script src="runtime-es5.00a1d898fe9540cdfc2a.js" nomodule defer></script><script src="polyfills-es5.196c0fa068e76d1cc044.js" nomodule defer></script><script src="polyfills-es2015.7d48e6b26d37d7ca52a8.js" type="module"></script><script src="main-es2015.1dd88e86eb05347fe255.js" type="module"></script><script src="main-es5.1dd88e86eb05347fe255.js" nomodule defer></script></body>
+</html>
+
+22/11/2025 17:27:52: Nova tentativa de registro de conexão <!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <title>Shotcolor</title>
+  <base href="/" />
+
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <link rel="icon" type="image/x-icon" href="favicon.ico" />
+  <link href="https://fonts.googleapis.com/css?family=Roboto:300,400,500&display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/icon?family=Material+Icons" rel="stylesheet">
+<link rel="stylesheet" href="styles.d3ef18498514bff582eb.css"></head>
+<body>
+  <app-root></app-root>
+<script src="runtime-es2015.00a1d898fe9540cdfc2a.js" type="module"></script><script src="runtime-es5.00a1d898fe9540cdfc2a.js" nomodule defer></script><script src="polyfills-es5.196c0fa068e76d1cc044.js" nomodule defer></script><script src="polyfills-es2015.7d48e6b26d37d7ca52a8.js" type="module"></script><script src="main-es2015.1dd88e86eb05347fe255.js" type="module"></script><script src="main-es5.1dd88e86eb05347fe255.js" nomodule defer></script></body>
+</html>
+
+22/11/2025 20:27:59: função internetconectada variavel lSite_InternetConectada=True
+22/11/2025 20:27:59: HttpGetFunc http://www.shotcolor.com.br/GetAtzVersion.php?exeVer=ozs8PTM/&dadoCli=NDg7OD0+Ozg5ozs9QkQ=&modCli=dWd2eGo=
+22/11/2025 20:27:59: HttpGetStrings
+22/11/2025 20:27:59: Erro:001 - teste ok
+
+22/11/2025 20:27:59: sRetornoHttp Erro:001 - teste ok
+
+22/11/2025 20:27:59: HttpGetStrings
+22/11/2025 20:27:59: <!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <title>Shotcolor</title>
+  <base href="/" />
+
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <link rel="icon" type="image/x-icon" href="favicon.ico" />
+  <link href="https://fonts.googleapis.com/css?family=Roboto:300,400,500&display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/icon?family=Material+Icons" rel="stylesheet">
+<link rel="stylesheet" href="styles.d3ef18498514bff582eb.css"></head>
+<body>
+  <app-root></app-root>
+<script src="runtime-es2015.00a1d898fe9540cdfc2a.js" type="module"></script><script src="runtime-es5.00a1d898fe9540cdfc2a.js" nomodule defer></script><script src="polyfills-es5.196c0fa068e76d1cc044.js" nomodule defer></script><script src="polyfills-es2015.7d48e6b26d37d7ca52a8.js" type="module"></script><script src="main-es2015.1dd88e86eb05347fe255.js" type="module"></script><script src="main-es5.1dd88e86eb05347fe255.js" nomodule defer></script></body>
+</html>
+
+22/11/2025 20:27:59: Nova tentativa de registro de conexão <!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <title>Shotcolor</title>
+  <base href="/" />
+
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <link rel="icon" type="image/x-icon" href="favicon.ico" />
+  <link href="https://fonts.googleapis.com/css?family=Roboto:300,400,500&display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/icon?family=Material+Icons" rel="stylesheet">
+<link rel="stylesheet" href="styles.d3ef18498514bff582eb.css"></head>
+<body>
+  <app-root></app-root>
+<script src="runtime-es2015.00a1d898fe9540cdfc2a.js" type="module"></script><script src="runtime-es5.00a1d898fe9540cdfc2a.js" nomodule defer></script><script src="polyfills-es5.196c0fa068e76d1cc044.js" nomodule defer></script><script src="polyfills-es2015.7d48e6b26d37d7ca52a8.js" type="module"></script><script src="main-es2015.1dd88e86eb05347fe255.js" type="module"></script><script src="main-es5.1dd88e86eb05347fe255.js" nomodule defer></script></body>
+</html>
+
+22/11/2025 23:27:59: função internetconectada variavel lSite_InternetConectada=True
+22/11/2025 23:27:59: HttpGetFunc http://www.shotcolor.com.br/GetAtzVersion.php?exeVer=ozs8PTM/&dadoCli=NDg7OD0+Ozg5ozs9QkQ=&modCli=dWd2eGo=
+22/11/2025 23:27:59: HttpGetStrings
+22/11/2025 23:27:59: Erro:001 - teste ok
+
+22/11/2025 23:27:59: sRetornoHttp Erro:001 - teste ok
+
+22/11/2025 23:27:59: HttpGetStrings
+22/11/2025 23:27:59: <!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <title>Shotcolor</title>
+  <base href="/" />
+
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <link rel="icon" type="image/x-icon" href="favicon.ico" />
+  <link href="https://fonts.googleapis.com/css?family=Roboto:300,400,500&display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/icon?family=Material+Icons" rel="stylesheet">
+<link rel="stylesheet" href="styles.d3ef18498514bff582eb.css"></head>
+<body>
+  <app-root></app-root>
+<script src="runtime-es2015.00a1d898fe9540cdfc2a.js" type="module"></script><script src="runtime-es5.00a1d898fe9540cdfc2a.js" nomodule defer></script><script src="polyfills-es5.196c0fa068e76d1cc044.js" nomodule defer></script><script src="polyfills-es2015.7d48e6b26d37d7ca52a8.js" type="module"></script><script src="main-es2015.1dd88e86eb05347fe255.js" type="module"></script><script src="main-es5.1dd88e86eb05347fe255.js" nomodule defer></script></body>
+</html>
+
+22/11/2025 23:27:59: Nova tentativa de registro de conexão <!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <title>Shotcolor</title>
+  <base href="/" />
+
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <link rel="icon" type="image/x-icon" href="favicon.ico" />
+  <link href="https://fonts.googleapis.com/css?family=Roboto:300,400,500&display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/icon?family=Material+Icons" rel="stylesheet">
+<link rel="stylesheet" href="styles.d3ef18498514bff582eb.css"></head>
+<body>
+  <app-root></app-root>
+<script src="runtime-es2015.00a1d898fe9540cdfc2a.js" type="module"></script><script src="runtime-es5.00a1d898fe9540cdfc2a.js" nomodule defer></script><script src="polyfills-es5.196c0fa068e76d1cc044.js" nomodule defer></script><script src="polyfills-es2015.7d48e6b26d37d7ca52a8.js" type="module"></script><script src="main-es2015.1dd88e86eb05347fe255.js" type="module"></script><script src="main-es5.1dd88e86eb05347fe255.js" nomodule defer></script></body>
+</html>
+
+23/11/2025 02:27:59: função internetconectada variavel lSite_InternetConectada=True
+23/11/2025 02:27:59: HttpGetFunc http://www.shotcolor.com.br/GetAtzVersion.php?exeVer=ozs8PTM/&dadoCli=NDg7OD0+Ozg5ozs9QkQ=&modCli=dWd2eGo=
+23/11/2025 02:27:59: HttpGetStrings
+23/11/2025 02:27:59: Erro:001 - teste ok
+
+23/11/2025 02:27:59: sRetornoHttp Erro:001 - teste ok
+
+23/11/2025 02:27:59: HttpGetStrings
+23/11/2025 02:27:59: <!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <title>Shotcolor</title>
+  <base href="/" />
+
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <link rel="icon" type="image/x-icon" href="favicon.ico" />
+  <link href="https://fonts.googleapis.com/css?family=Roboto:300,400,500&display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/icon?family=Material+Icons" rel="stylesheet">
+<link rel="stylesheet" href="styles.d3ef18498514bff582eb.css"></head>
+<body>
+  <app-root></app-root>
+<script src="runtime-es2015.00a1d898fe9540cdfc2a.js" type="module"></script><script src="runtime-es5.00a1d898fe9540cdfc2a.js" nomodule defer></script><script src="polyfills-es5.196c0fa068e76d1cc044.js" nomodule defer></script><script src="polyfills-es2015.7d48e6b26d37d7ca52a8.js" type="module"></script><script src="main-es2015.1dd88e86eb05347fe255.js" type="module"></script><script src="main-es5.1dd88e86eb05347fe255.js" nomodule defer></script></body>
+</html>
+
+23/11/2025 02:27:59: Nova tentativa de registro de conexão <!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <title>Shotcolor</title>
+  <base href="/" />
+
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <link rel="icon" type="image/x-icon" href="favicon.ico" />
+  <link href="https://fonts.googleapis.com/css?family=Roboto:300,400,500&display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/icon?family=Material+Icons" rel="stylesheet">
+<link rel="stylesheet" href="styles.d3ef18498514bff582eb.css"></head>
+<body>
+  <app-root></app-root>
+<script src="runtime-es2015.00a1d898fe9540cdfc2a.js" type="module"></script><script src="runtime-es5.00a1d898fe9540cdfc2a.js" nomodule defer></script><script src="polyfills-es5.196c0fa068e76d1cc044.js" nomodule defer></script><script src="polyfills-es2015.7d48e6b26d37d7ca52a8.js" type="module"></script><script src="main-es2015.1dd88e86eb05347fe255.js" type="module"></script><script src="main-es5.1dd88e86eb05347fe255.js" nomodule defer></script></body>
+</html>
+
+23/11/2025 05:27:59: função internetconectada variavel lSite_InternetConectada=True
+23/11/2025 05:27:59: HttpGetFunc http://www.shotcolor.com.br/GetAtzVersion.php?exeVer=ozs8PTM/&dadoCli=NDg7OD0+Ozg5ozs9QkQ=&modCli=dWd2eGo=
+23/11/2025 05:27:59: HttpGetStrings
+23/11/2025 05:27:59: Erro:001 - teste ok
+
+23/11/2025 05:27:59: sRetornoHttp Erro:001 - teste ok
+
+23/11/2025 05:27:59: HttpGetStrings
+23/11/2025 05:27:59: <!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <title>Shotcolor</title>
+  <base href="/" />
+
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <link rel="icon" type="image/x-icon" href="favicon.ico" />
+  <link href="https://fonts.googleapis.com/css?family=Roboto:300,400,500&display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/icon?family=Material+Icons" rel="stylesheet">
+<link rel="stylesheet" href="styles.d3ef18498514bff582eb.css"></head>
+<body>
+  <app-root></app-root>
+<script src="runtime-es2015.00a1d898fe9540cdfc2a.js" type="module"></script><script src="runtime-es5.00a1d898fe9540cdfc2a.js" nomodule defer></script><script src="polyfills-es5.196c0fa068e76d1cc044.js" nomodule defer></script><script src="polyfills-es2015.7d48e6b26d37d7ca52a8.js" type="module"></script><script src="main-es2015.1dd88e86eb05347fe255.js" type="module"></script><script src="main-es5.1dd88e86eb05347fe255.js" nomodule defer></script></body>
+</html>
+
+23/11/2025 05:27:59: Nova tentativa de registro de conexão <!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <title>Shotcolor</title>
+  <base href="/" />
+
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <link rel="icon" type="image/x-icon" href="favicon.ico" />
+  <link href="https://fonts.googleapis.com/css?family=Roboto:300,400,500&display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/icon?family=Material+Icons" rel="stylesheet">
+<link rel="stylesheet" href="styles.d3ef18498514bff582eb.css"></head>
+<body>
+  <app-root></app-root>
+<script src="runtime-es2015.00a1d898fe9540cdfc2a.js" type="module"></script><script src="runtime-es5.00a1d898fe9540cdfc2a.js" nomodule defer></script><script src="polyfills-es5.196c0fa068e76d1cc044.js" nomodule defer></script><script src="polyfills-es2015.7d48e6b26d37d7ca52a8.js" type="module"></script><script src="main-es2015.1dd88e86eb05347fe255.js" type="module"></script><script src="main-es5.1dd88e86eb05347fe255.js" nomodule defer></script></body>
+</html>
+
+23/11/2025 08:27:59: função internetconectada variavel lSite_InternetConectada=True
+23/11/2025 08:27:59: HttpGetFunc http://www.shotcolor.com.br/GetAtzVersion.php?exeVer=ozs8PTM/&dadoCli=NDg7OD0+Ozg5ozs9QkQ=&modCli=dWd2eGo=
+23/11/2025 08:27:59: HttpGetStrings
+23/11/2025 08:27:59: Erro:001 - teste ok
+
+23/11/2025 08:27:59: sRetornoHttp Erro:001 - teste ok
+
+23/11/2025 08:27:59: HttpGetStrings
+23/11/2025 08:27:59: <!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <title>Shotcolor</title>
+  <base href="/" />
+
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <link rel="icon" type="image/x-icon" href="favicon.ico" />
+  <link href="https://fonts.googleapis.com/css?family=Roboto:300,400,500&display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/icon?family=Material+Icons" rel="stylesheet">
+<link rel="stylesheet" href="styles.d3ef18498514bff582eb.css"></head>
+<body>
+  <app-root></app-root>
+<script src="runtime-es2015.00a1d898fe9540cdfc2a.js" type="module"></script><script src="runtime-es5.00a1d898fe9540cdfc2a.js" nomodule defer></script><script src="polyfills-es5.196c0fa068e76d1cc044.js" nomodule defer></script><script src="polyfills-es2015.7d48e6b26d37d7ca52a8.js" type="module"></script><script src="main-es2015.1dd88e86eb05347fe255.js" type="module"></script><script src="main-es5.1dd88e86eb05347fe255.js" nomodule defer></script></body>
+</html>
+
+23/11/2025 08:27:59: Nova tentativa de registro de conexão <!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <title>Shotcolor</title>
+  <base href="/" />
+
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <link rel="icon" type="image/x-icon" href="favicon.ico" />
+  <link href="https://fonts.googleapis.com/css?family=Roboto:300,400,500&display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/icon?family=Material+Icons" rel="stylesheet">
+<link rel="stylesheet" href="styles.d3ef18498514bff582eb.css"></head>
+<body>
+  <app-root></app-root>
+<script src="runtime-es2015.00a1d898fe9540cdfc2a.js" type="module"></script><script src="runtime-es5.00a1d898fe9540cdfc2a.js" nomodule defer></script><script src="polyfills-es5.196c0fa068e76d1cc044.js" nomodule defer></script><script src="polyfills-es2015.7d48e6b26d37d7ca52a8.js" type="module"></script><script src="main-es2015.1dd88e86eb05347fe255.js" type="module"></script><script src="main-es5.1dd88e86eb05347fe255.js" nomodule defer></script></body>
+</html>
+
+23/11/2025 10:34:28: Dosagem solicitada: 5618
+23/11/2025 10:34:28: Dosando máquina automática...
+23/11/2025 10:34:28: Verificando quantidade de corantes...
+23/11/2025 10:34:28: Carregando parâmetros da plataforma e string da fórmula...
+23/11/2025 10:34:28: Ajustando altura da plataforma para a colocação da embalagem...
+23/11/2025 10:34:28: SetTableHeight: 150
+23/11/2025 10:34:29: Aguardando confirmação da dosagem...
+23/11/2025 10:34:41: Pedido da dosagem confirmada!
+23/11/2025 10:34:50: Dosagem válida: 5618
+23/11/2025 10:34:50: Ajustando altura da plataforma para a dosagem...
+23/11/2025 10:34:50: SetTableHeight: 80
+23/11/2025 10:34:50: Verificando a presença da embalagem...
+23/11/2025 10:34:50: GetStatus.
+23/11/2025 10:34:50: StatusCanPresent.
+23/11/2025 10:34:50: Executando comando de dosagem...
+23/11/2025 10:34:50: 4000
+23/11/2025 10:34:50: 4000
+23/11/2025 10:34:50: 4000
+23/11/2025 10:34:50: 4000
+23/11/2025 10:34:50: 4000
+23/11/2025 10:34:50: 4000
+23/11/2025 10:34:50: 4000
+23/11/2025 10:34:50: 4000
+23/11/2025 10:34:50: 4000
+23/11/2025 10:34:50: 4000
+23/11/2025 10:34:50: 4000
+23/11/2025 10:34:50: 4000
+23/11/2025 10:34:50: c:\shotcolor\formulacorob\formula.dat
+23/11/2025 10:34:50: 11,34.00,8,17.20,1,4.00
+23/11/2025 10:34:50: Localizada embalagem     2
+23/11/2025 10:34:50: Salvou fórmula em c:\shotcolor\formulacorob\formula.dat
+23/11/2025 10:34:50: Vai Executar CDSend.exe
+23/11/2025 10:34:50: CDSend.exe executado
+23/11/2025 10:34:50: Abre Confirmação
+23/11/2025 10:34:52: Aguardando comando OK do Usuário no CorobDriver. Checando C:\wuser\corobdriver\formula.bak (1 segundo)...
+23/11/2025 10:34:53: Aguardando comando OK do Usuário no CorobDriver. Checando C:\wuser\corobdriver\formula.bak (1 segundo)...
+23/11/2025 10:34:54: Aguardando comando OK do Usuário no CorobDriver. Checando C:\wuser\corobdriver\formula.bak (1 segundo)...
+23/11/2025 10:34:55: Aguardando comando OK do Usuário no CorobDriver. Checando C:\wuser\corobdriver\formula.bak (1 segundo)...
+23/11/2025 10:34:56: Aguardando comando OK do Usuário no CorobDriver. Checando C:\wuser\corobdriver\formula.bak (1 segundo)...
+23/11/2025 10:34:57: Aguardando comando OK do Usuário no CorobDriver. Checando C:\wuser\corobdriver\formula.bak (1 segundo)...
+23/11/2025 10:34:58: Aguardando comando OK do Usuário no CorobDriver. Checando C:\wuser\corobdriver\formula.bak (1 segundo)...
+23/11/2025 10:34:59: Aguardando comando OK do Usuário no CorobDriver. Checando C:\wuser\corobdriver\formula.bak (1 segundo)...
+23/11/2025 10:35:00: Aguardando comando OK do Usuário no CorobDriver. Checando C:\wuser\corobdriver\formula.bak (1 segundo)...
+23/11/2025 10:35:01: Aguardando comando OK do Usuário no CorobDriver. Checando C:\wuser\corobdriver\formula.bak (1 segundo)...
+23/11/2025 10:35:02: Aguardando comando OK do Usuário no CorobDriver. Checando C:\wuser\corobdriver\formula.bak (1 segundo)...
+23/11/2025 10:35:03: Aguardando comando OK do Usuário no CorobDriver. Checando C:\wuser\corobdriver\formula.bak (1 segundo)...
+23/11/2025 10:35:04: Aguardando comando OK do Usuário no CorobDriver. Checando C:\wuser\corobdriver\formula.bak (1 segundo)...
+23/11/2025 10:35:05: Aguardando comando OK do Usuário no CorobDriver. Checando C:\wuser\corobdriver\formula.bak (1 segundo)...
+23/11/2025 10:35:06: Aguardando comando OK do Usuário no CorobDriver. Checando C:\wuser\corobdriver\formula.bak (1 segundo)...
+23/11/2025 10:35:07: Aguardando comando OK do Usuário no CorobDriver. Checando C:\wuser\corobdriver\formula.bak (1 segundo)...
+23/11/2025 10:35:08: Aguardando comando OK do Usuário no CorobDriver. Checando C:\wuser\corobdriver\formula.bak (1 segundo)...
+23/11/2025 10:35:09: Aguardando comando OK do Usuário no CorobDriver. Checando C:\wuser\corobdriver\formula.bak (1 segundo)...
+23/11/2025 10:35:10: Aguardando comando OK do Usuário no CorobDriver. Checando C:\wuser\corobdriver\formula.bak (1 segundo)...
+23/11/2025 10:35:11: Aguardando comando OK do Usuário no CorobDriver. Checando C:\wuser\corobdriver\formula.bak (1 segundo)...
+23/11/2025 10:35:12: Aguardando comando OK do Usuário no CorobDriver. Checando C:\wuser\corobdriver\formula.bak (1 segundo)...
+23/11/2025 10:35:13: Aguardando comando OK do Usuário no CorobDriver. Checando C:\wuser\corobdriver\formula.bak (1 segundo)...
+23/11/2025 10:35:14: Aguardando comando OK do Usuário no CorobDriver. Checando C:\wuser\corobdriver\formula.bak (1 segundo)...
+23/11/2025 10:35:15: Aguardando comando OK do Usuário no CorobDriver. Checando C:\wuser\corobdriver\formula.bak (1 segundo)...
+23/11/2025 10:35:16: Aguardando comando OK do Usuário no CorobDriver. Checando C:\wuser\corobdriver\formula.bak (1 segundo)...
+23/11/2025 10:35:17: Aguardando comando OK do Usuário no CorobDriver. Checando C:\wuser\corobdriver\formula.bak (1 segundo)...
+23/11/2025 10:35:18: Aguardando comando OK do Usuário no CorobDriver. Checando C:\wuser\corobdriver\formula.bak (1 segundo)...
+23/11/2025 10:35:19: Aguardando comando OK do Usuário no CorobDriver. Checando C:\wuser\corobdriver\formula.bak (1 segundo)...
+23/11/2025 10:35:20: Aguardando comando OK do Usuário no CorobDriver. Checando C:\wuser\corobdriver\formula.bak (1 segundo)...
+23/11/2025 10:35:21: Aguardando comando OK do Usuário no CorobDriver. Checando C:\wuser\corobdriver\formula.bak (1 segundo)...
+23/11/2025 10:35:21: Minimiza CorobDriver
+23/11/2025 10:35:21: Baixando estoque da base 682...
+23/11/2025 10:35:21: Baixando estoque dos corantes 11...
+23/11/2025 10:35:21: Baixando estoque dos corantes 8...
+23/11/2025 10:35:21: Baixando estoque dos corantes 1...
+23/11/2025 10:35:31: Baixando fila de dosagem...
+23/11/2025 10:37:14: Dosagem solicitada: 5619
+23/11/2025 10:37:14: Dosando máquina automática...
+23/11/2025 10:37:14: Verificando quantidade de corantes...
+23/11/2025 10:37:14: Carregando parâmetros da plataforma e string da fórmula...
+23/11/2025 10:37:14: Ajustando altura da plataforma para a colocação da embalagem...
+23/11/2025 10:37:14: SetTableHeight: 100
+23/11/2025 10:37:14: Aguardando confirmação da dosagem...
+23/11/2025 10:37:19: Pedido da dosagem confirmada!
+23/11/2025 10:37:37: Dosagem válida: 5619
+23/11/2025 10:37:37: Ajustando altura da plataforma para a dosagem...
+23/11/2025 10:37:37: SetTableHeight: 50
+23/11/2025 10:37:37: Verificando a presença da embalagem...
+23/11/2025 10:37:37: GetStatus.
+23/11/2025 10:37:37: StatusCanPresent.
+23/11/2025 10:37:37: Executando comando de dosagem...
+23/11/2025 10:37:37: 4000
+23/11/2025 10:37:37: 4000
+23/11/2025 10:37:37: 4000
+23/11/2025 10:37:37: 4000
+23/11/2025 10:37:37: 4000
+23/11/2025 10:37:37: 4000
+23/11/2025 10:37:37: 4000
+23/11/2025 10:37:37: 4000
+23/11/2025 10:37:37: 4000
+23/11/2025 10:37:37: 4000
+23/11/2025 10:37:37: 4000
+23/11/2025 10:37:37: 4000
+23/11/2025 10:37:37: c:\shotcolor\formulacorob\formula.dat
+23/11/2025 10:37:37: 8,11.90,6,8.70,7,2.40
+23/11/2025 10:37:37: Localizada embalagem     1
+23/11/2025 10:37:37: Salvou fórmula em c:\shotcolor\formulacorob\formula.dat
+23/11/2025 10:37:37: Vai Executar CDSend.exe
+23/11/2025 10:37:37: CDSend.exe executado
+23/11/2025 10:37:37: Abre Confirmação
+23/11/2025 10:37:38: Aguardando comando OK do Usuário no CorobDriver. Checando C:\wuser\corobdriver\formula.bak (1 segundo)...
+23/11/2025 10:37:39: Aguardando comando OK do Usuário no CorobDriver. Checando C:\wuser\corobdriver\formula.bak (1 segundo)...
+23/11/2025 10:37:40: Aguardando comando OK do Usuário no CorobDriver. Checando C:\wuser\corobdriver\formula.bak (1 segundo)...
+23/11/2025 10:37:41: Aguardando comando OK do Usuário no CorobDriver. Checando C:\wuser\corobdriver\formula.bak (1 segundo)...
+23/11/2025 10:37:42: Aguardando comando OK do Usuário no CorobDriver. Checando C:\wuser\corobdriver\formula.bak (1 segundo)...
+23/11/2025 10:37:43: Aguardando comando OK do Usuário no CorobDriver. Checando C:\wuser\corobdriver\formula.bak (1 segundo)...
+23/11/2025 10:37:44: Aguardando comando OK do Usuário no CorobDriver. Checando C:\wuser\corobdriver\formula.bak (1 segundo)...
+23/11/2025 10:37:45: Aguardando comando OK do Usuário no CorobDriver. Checando C:\wuser\corobdriver\formula.bak (1 segundo)...
+23/11/2025 10:37:46: Aguardando comando OK do Usuário no CorobDriver. Checando C:\wuser\corobdriver\formula.bak (1 segundo)...
+23/11/2025 10:37:47: Aguardando comando OK do Usuário no CorobDriver. Checando C:\wuser\corobdriver\formula.bak (1 segundo)...
+23/11/2025 10:37:48: Aguardando comando OK do Usuário no CorobDriver. Checando C:\wuser\corobdriver\formula.bak (1 segundo)...
+23/11/2025 10:37:49: Aguardando comando OK do Usuário no CorobDriver. Checando C:\wuser\corobdriver\formula.bak (1 segundo)...
+23/11/2025 10:37:50: Aguardando comando OK do Usuário no CorobDriver. Checando C:\wuser\corobdriver\formula.bak (1 segundo)...
+23/11/2025 10:37:51: Aguardando comando OK do Usuário no CorobDriver. Checando C:\wuser\corobdriver\formula.bak (1 segundo)...
+23/11/2025 10:37:52: Aguardando comando OK do Usuário no CorobDriver. Checando C:\wuser\corobdriver\formula.bak (1 segundo)...
+23/11/2025 10:37:53: Aguardando comando OK do Usuário no CorobDriver. Checando C:\wuser\corobdriver\formula.bak (1 segundo)...
+23/11/2025 10:37:54: Aguardando comando OK do Usuário no CorobDriver. Checando C:\wuser\corobdriver\formula.bak (1 segundo)...
+23/11/2025 10:37:55: Aguardando comando OK do Usuário no CorobDriver. Checando C:\wuser\corobdriver\formula.bak (1 segundo)...
+23/11/2025 10:37:56: Aguardando comando OK do Usuário no CorobDriver. Checando C:\wuser\corobdriver\formula.bak (1 segundo)...
+23/11/2025 10:37:57: Aguardando comando OK do Usuário no CorobDriver. Checando C:\wuser\corobdriver\formula.bak (1 segundo)...
+23/11/2025 10:37:58: Aguardando comando OK do Usuário no CorobDriver. Checando C:\wuser\corobdriver\formula.bak (1 segundo)...
+23/11/2025 10:37:59: Aguardando comando OK do Usuário no CorobDriver. Checando C:\wuser\corobdriver\formula.bak (1 segundo)...
+23/11/2025 10:38:00: Aguardando comando OK do Usuário no CorobDriver. Checando C:\wuser\corobdriver\formula.bak (1 segundo)...
+23/11/2025 10:38:01: Aguardando comando OK do Usuário no CorobDriver. Checando C:\wuser\corobdriver\formula.bak (1 segundo)...
+23/11/2025 10:38:03: Aguardando comando OK do Usuário no CorobDriver. Checando C:\wuser\corobdriver\formula.bak (1 segundo)...
+23/11/2025 10:38:04: Aguardando comando OK do Usuário no CorobDriver. Checando C:\wuser\corobdriver\formula.bak (1 segundo)...
+23/11/2025 10:38:05: Aguardando comando OK do Usuário no CorobDriver. Checando C:\wuser\corobdriver\formula.bak (1 segundo)...
+23/11/2025 10:38:06: Aguardando comando OK do Usuário no CorobDriver. Checando C:\wuser\corobdriver\formula.bak (1 segundo)...
+23/11/2025 10:38:07: Aguardando comando OK do Usuário no CorobDriver. Checando C:\wuser\corobdriver\formula.bak (1 segundo)...
+23/11/2025 10:38:08: Aguardando comando OK do Usuário no CorobDriver. Checando C:\wuser\corobdriver\formula.bak (1 segundo)...
+23/11/2025 10:38:09: Aguardando comando OK do Usuário no CorobDriver. Checando C:\wuser\corobdriver\formula.bak (1 segundo)...
+23/11/2025 10:38:09: Minimiza CorobDriver
+23/11/2025 10:38:09: Baixando estoque da base 681...
+23/11/2025 10:38:09: Baixando estoque dos corantes 8...
+23/11/2025 10:38:09: Baixando estoque dos corantes 6...
+23/11/2025 10:38:09: Baixando estoque dos corantes 7...
+23/11/2025 10:38:15: Baixando fila de dosagem...
+23/11/2025 11:27:59: função internetconectada variavel lSite_InternetConectada=True
+23/11/2025 11:27:59: HttpGetFunc http://www.shotcolor.com.br/GetAtzVersion.php?exeVer=ozs8PTM/&dadoCli=NDg7OD0+Ozg5ozs9QkQ=&modCli=dWd2eGo=
+23/11/2025 11:27:59: HttpGetStrings
+23/11/2025 11:27:59: Erro:001 - teste ok
+
+23/11/2025 11:27:59: sRetornoHttp Erro:001 - teste ok
+
+23/11/2025 11:27:59: HttpGetStrings
+23/11/2025 11:27:59: <!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <title>Shotcolor</title>
+  <base href="/" />
+
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <link rel="icon" type="image/x-icon" href="favicon.ico" />
+  <link href="https://fonts.googleapis.com/css?family=Roboto:300,400,500&display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/icon?family=Material+Icons" rel="stylesheet">
+<link rel="stylesheet" href="styles.d3ef18498514bff582eb.css"></head>
+<body>
+  <app-root></app-root>
+<script src="runtime-es2015.00a1d898fe9540cdfc2a.js" type="module"></script><script src="runtime-es5.00a1d898fe9540cdfc2a.js" nomodule defer></script><script src="polyfills-es5.196c0fa068e76d1cc044.js" nomodule defer></script><script src="polyfills-es2015.7d48e6b26d37d7ca52a8.js" type="module"></script><script src="main-es2015.1dd88e86eb05347fe255.js" type="module"></script><script src="main-es5.1dd88e86eb05347fe255.js" nomodule defer></script></body>
+</html>
+
+23/11/2025 11:27:59: Nova tentativa de registro de conexão <!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <title>Shotcolor</title>
+  <base href="/" />
+
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <link rel="icon" type="image/x-icon" href="favicon.ico" />
+  <link href="https://fonts.googleapis.com/css?family=Roboto:300,400,500&display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/icon?family=Material+Icons" rel="stylesheet">
+<link rel="stylesheet" href="styles.d3ef18498514bff582eb.css"></head>
+<body>
+  <app-root></app-root>
+<script src="runtime-es2015.00a1d898fe9540cdfc2a.js" type="module"></script><script src="runtime-es5.00a1d898fe9540cdfc2a.js" nomodule defer></script><script src="polyfills-es5.196c0fa068e76d1cc044.js" nomodule defer></script><script src="polyfills-es2015.7d48e6b26d37d7ca52a8.js" type="module"></script><script src="main-es2015.1dd88e86eb05347fe255.js" type="module"></script><script src="main-es5.1dd88e86eb05347fe255.js" nomodule defer></script></body>
+</html>
+
+23/11/2025 14:27:59: função internetconectada variavel lSite_InternetConectada=True
+23/11/2025 14:27:59: HttpGetFunc http://www.shotcolor.com.br/GetAtzVersion.php?exeVer=ozs8PTM/&dadoCli=NDg7OD0+Ozg5ozs9QkQ=&modCli=dWd2eGo=
+23/11/2025 14:27:59: HttpGetStrings
+23/11/2025 14:27:59: Erro:001 - teste ok
+
+23/11/2025 14:27:59: sRetornoHttp Erro:001 - teste ok
+
+23/11/2025 14:27:59: HttpGetStrings
+23/11/2025 14:27:59: <!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <title>Shotcolor</title>
+  <base href="/" />
+
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <link rel="icon" type="image/x-icon" href="favicon.ico" />
+  <link href="https://fonts.googleapis.com/css?family=Roboto:300,400,500&display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/icon?family=Material+Icons" rel="stylesheet">
+<link rel="stylesheet" href="styles.d3ef18498514bff582eb.css"></head>
+<body>
+  <app-root></app-root>
+<script src="runtime-es2015.00a1d898fe9540cdfc2a.js" type="module"></script><script src="runtime-es5.00a1d898fe9540cdfc2a.js" nomodule defer></script><script src="polyfills-es5.196c0fa068e76d1cc044.js" nomodule defer></script><script src="polyfills-es2015.7d48e6b26d37d7ca52a8.js" type="module"></script><script src="main-es2015.1dd88e86eb05347fe255.js" type="module"></script><script src="main-es5.1dd88e86eb05347fe255.js" nomodule defer></script></body>
+</html>
+
+23/11/2025 14:27:59: Nova tentativa de registro de conexão <!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <title>Shotcolor</title>
+  <base href="/" />
+
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <link rel="icon" type="image/x-icon" href="favicon.ico" />
+  <link href="https://fonts.googleapis.com/css?family=Roboto:300,400,500&display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/icon?family=Material+Icons" rel="stylesheet">
+<link rel="stylesheet" href="styles.d3ef18498514bff582eb.css"></head>
+<body>
+  <app-root></app-root>
+<script src="runtime-es2015.00a1d898fe9540cdfc2a.js" type="module"></script><script src="runtime-es5.00a1d898fe9540cdfc2a.js" nomodule defer></script><script src="polyfills-es5.196c0fa068e76d1cc044.js" nomodule defer></script><script src="polyfills-es2015.7d48e6b26d37d7ca52a8.js" type="module"></script><script src="main-es2015.1dd88e86eb05347fe255.js" type="module"></script><script src="main-es5.1dd88e86eb05347fe255.js" nomodule defer></script></body>
+</html>
+
+23/11/2025 17:27:59: função internetconectada variavel lSite_InternetConectada=True
+23/11/2025 17:27:59: HttpGetFunc http://www.shotcolor.com.br/GetAtzVersion.php?exeVer=ozs8PTM/&dadoCli=NDg7OD0+Ozg5ozs9QkQ=&modCli=dWd2eGo=
+23/11/2025 17:27:59: HttpGetStrings
+23/11/2025 17:27:59: Erro:001 - teste ok
+
+23/11/2025 17:27:59: sRetornoHttp Erro:001 - teste ok
+
+23/11/2025 17:27:59: HttpGetStrings
+23/11/2025 17:27:59: <!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <title>Shotcolor</title>
+  <base href="/" />
+
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <link rel="icon" type="image/x-icon" href="favicon.ico" />
+  <link href="https://fonts.googleapis.com/css?family=Roboto:300,400,500&display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/icon?family=Material+Icons" rel="stylesheet">
+<link rel="stylesheet" href="styles.d3ef18498514bff582eb.css"></head>
+<body>
+  <app-root></app-root>
+<script src="runtime-es2015.00a1d898fe9540cdfc2a.js" type="module"></script><script src="runtime-es5.00a1d898fe9540cdfc2a.js" nomodule defer></script><script src="polyfills-es5.196c0fa068e76d1cc044.js" nomodule defer></script><script src="polyfills-es2015.7d48e6b26d37d7ca52a8.js" type="module"></script><script src="main-es2015.1dd88e86eb05347fe255.js" type="module"></script><script src="main-es5.1dd88e86eb05347fe255.js" nomodule defer></script></body>
+</html>
+
+23/11/2025 17:27:59: Nova tentativa de registro de conexão <!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <title>Shotcolor</title>
+  <base href="/" />
+
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <link rel="icon" type="image/x-icon" href="favicon.ico" />
+  <link href="https://fonts.googleapis.com/css?family=Roboto:300,400,500&display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/icon?family=Material+Icons" rel="stylesheet">
+<link rel="stylesheet" href="styles.d3ef18498514bff582eb.css"></head>
+<body>
+  <app-root></app-root>
+<script src="runtime-es2015.00a1d898fe9540cdfc2a.js" type="module"></script><script src="runtime-es5.00a1d898fe9540cdfc2a.js" nomodule defer></script><script src="polyfills-es5.196c0fa068e76d1cc044.js" nomodule defer></script><script src="polyfills-es2015.7d48e6b26d37d7ca52a8.js" type="module"></script><script src="main-es2015.1dd88e86eb05347fe255.js" type="module"></script><script src="main-es5.1dd88e86eb05347fe255.js" nomodule defer></script></body>
+</html>
+
+23/11/2025 20:27:59: função internetconectada variavel lSite_InternetConectada=True
+23/11/2025 20:27:59: HttpGetFunc http://www.shotcolor.com.br/GetAtzVersion.php?exeVer=ozs8PTM/&dadoCli=NDg7OD0+Ozg5ozs9QkQ=&modCli=dWd2eGo=
+23/11/2025 20:27:59: HttpGetStrings
+23/11/2025 20:27:59: Erro:001 - teste ok
+
+23/11/2025 20:27:59: sRetornoHttp Erro:001 - teste ok
+
+23/11/2025 20:27:59: HttpGetStrings
+23/11/2025 20:27:59: <!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <title>Shotcolor</title>
+  <base href="/" />
+
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <link rel="icon" type="image/x-icon" href="favicon.ico" />
+  <link href="https://fonts.googleapis.com/css?family=Roboto:300,400,500&display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/icon?family=Material+Icons" rel="stylesheet">
+<link rel="stylesheet" href="styles.d3ef18498514bff582eb.css"></head>
+<body>
+  <app-root></app-root>
+<script src="runtime-es2015.00a1d898fe9540cdfc2a.js" type="module"></script><script src="runtime-es5.00a1d898fe9540cdfc2a.js" nomodule defer></script><script src="polyfills-es5.196c0fa068e76d1cc044.js" nomodule defer></script><script src="polyfills-es2015.7d48e6b26d37d7ca52a8.js" type="module"></script><script src="main-es2015.1dd88e86eb05347fe255.js" type="module"></script><script src="main-es5.1dd88e86eb05347fe255.js" nomodule defer></script></body>
+</html>
+
+23/11/2025 20:27:59: Nova tentativa de registro de conexão <!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <title>Shotcolor</title>
+  <base href="/" />
+
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <link rel="icon" type="image/x-icon" href="favicon.ico" />
+  <link href="https://fonts.googleapis.com/css?family=Roboto:300,400,500&display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/icon?family=Material+Icons" rel="stylesheet">
+<link rel="stylesheet" href="styles.d3ef18498514bff582eb.css"></head>
+<body>
+  <app-root></app-root>
+<script src="runtime-es2015.00a1d898fe9540cdfc2a.js" type="module"></script><script src="runtime-es5.00a1d898fe9540cdfc2a.js" nomodule defer></script><script src="polyfills-es5.196c0fa068e76d1cc044.js" nomodule defer></script><script src="polyfills-es2015.7d48e6b26d37d7ca52a8.js" type="module"></script><script src="main-es2015.1dd88e86eb05347fe255.js" type="module"></script><script src="main-es5.1dd88e86eb05347fe255.js" nomodule defer></script></body>
+</html>
+
+23/11/2025 23:27:59: função internetconectada variavel lSite_InternetConectada=True
+23/11/2025 23:27:59: HttpGetFunc http://www.shotcolor.com.br/GetAtzVersion.php?exeVer=ozs8PTM/&dadoCli=NDg7OD0+Ozg5ozs9QkQ=&modCli=dWd2eGo=
+23/11/2025 23:27:59: HttpGetStrings
+23/11/2025 23:27:59: Erro:001 - teste ok
+
+23/11/2025 23:27:59: sRetornoHttp Erro:001 - teste ok
+
+23/11/2025 23:27:59: HttpGetStrings
+23/11/2025 23:27:59: <!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <title>Shotcolor</title>
+  <base href="/" />
+
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <link rel="icon" type="image/x-icon" href="favicon.ico" />
+  <link href="https://fonts.googleapis.com/css?family=Roboto:300,400,500&display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/icon?family=Material+Icons" rel="stylesheet">
+<link rel="stylesheet" href="styles.d3ef18498514bff582eb.css"></head>
+<body>
+  <app-root></app-root>
+<script src="runtime-es2015.00a1d898fe9540cdfc2a.js" type="module"></script><script src="runtime-es5.00a1d898fe9540cdfc2a.js" nomodule defer></script><script src="polyfills-es5.196c0fa068e76d1cc044.js" nomodule defer></script><script src="polyfills-es2015.7d48e6b26d37d7ca52a8.js" type="module"></script><script src="main-es2015.1dd88e86eb05347fe255.js" type="module"></script><script src="main-es5.1dd88e86eb05347fe255.js" nomodule defer></script></body>
+</html>
+
+23/11/2025 23:27:59: Nova tentativa de registro de conexão <!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <title>Shotcolor</title>
+  <base href="/" />
+
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <link rel="icon" type="image/x-icon" href="favicon.ico" />
+  <link href="https://fonts.googleapis.com/css?family=Roboto:300,400,500&display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/icon?family=Material+Icons" rel="stylesheet">
+<link rel="stylesheet" href="styles.d3ef18498514bff582eb.css"></head>
+<body>
+  <app-root></app-root>
+<script src="runtime-es2015.00a1d898fe9540cdfc2a.js" type="module"></script><script src="runtime-es5.00a1d898fe9540cdfc2a.js" nomodule defer></script><script src="polyfills-es5.196c0fa068e76d1cc044.js" nomodule defer></script><script src="polyfills-es2015.7d48e6b26d37d7ca52a8.js" type="module"></script><script src="main-es2015.1dd88e86eb05347fe255.js" type="module"></script><script src="main-es5.1dd88e86eb05347fe255.js" nomodule defer></script></body>
+</html>
+
+24/11/2025 02:27:59: função internetconectada variavel lSite_InternetConectada=True
+24/11/2025 02:27:59: HttpGetFunc http://www.shotcolor.com.br/GetAtzVersion.php?exeVer=ozs8PTM/&dadoCli=NDg7OD0+Ozg5ozs9QkQ=&modCli=dWd2eGo=
+24/11/2025 02:27:59: HttpGetStrings
+24/11/2025 02:27:59: Erro:001 - teste ok
+
+24/11/2025 02:27:59: sRetornoHttp Erro:001 - teste ok
+
+24/11/2025 02:27:59: HttpGetStrings
+24/11/2025 02:27:59: <!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <title>Shotcolor</title>
+  <base href="/" />
+
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <link rel="icon" type="image/x-icon" href="favicon.ico" />
+  <link href="https://fonts.googleapis.com/css?family=Roboto:300,400,500&display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/icon?family=Material+Icons" rel="stylesheet">
+<link rel="stylesheet" href="styles.d3ef18498514bff582eb.css"></head>
+<body>
+  <app-root></app-root>
+<script src="runtime-es2015.00a1d898fe9540cdfc2a.js" type="module"></script><script src="runtime-es5.00a1d898fe9540cdfc2a.js" nomodule defer></script><script src="polyfills-es5.196c0fa068e76d1cc044.js" nomodule defer></script><script src="polyfills-es2015.7d48e6b26d37d7ca52a8.js" type="module"></script><script src="main-es2015.1dd88e86eb05347fe255.js" type="module"></script><script src="main-es5.1dd88e86eb05347fe255.js" nomodule defer></script></body>
+</html>
+
+24/11/2025 02:27:59: Nova tentativa de registro de conexão <!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <title>Shotcolor</title>
+  <base href="/" />
+
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <link rel="icon" type="image/x-icon" href="favicon.ico" />
+  <link href="https://fonts.googleapis.com/css?family=Roboto:300,400,500&display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/icon?family=Material+Icons" rel="stylesheet">
+<link rel="stylesheet" href="styles.d3ef18498514bff582eb.css"></head>
+<body>
+  <app-root></app-root>
+<script src="runtime-es2015.00a1d898fe9540cdfc2a.js" type="module"></script><script src="runtime-es5.00a1d898fe9540cdfc2a.js" nomodule defer></script><script src="polyfills-es5.196c0fa068e76d1cc044.js" nomodule defer></script><script src="polyfills-es2015.7d48e6b26d37d7ca52a8.js" type="module"></script><script src="main-es2015.1dd88e86eb05347fe255.js" type="module"></script><script src="main-es5.1dd88e86eb05347fe255.js" nomodule defer></script></body>
+</html>
+
+24/11/2025 05:27:59: função internetconectada variavel lSite_InternetConectada=True
+24/11/2025 05:27:59: HttpGetFunc http://www.shotcolor.com.br/GetAtzVersion.php?exeVer=ozs8PTM/&dadoCli=NDg7OD0+Ozg5ozs9QkQ=&modCli=dWd2eGo=
+24/11/2025 05:27:59: HttpGetStrings
+24/11/2025 05:27:59: Erro:001 - teste ok
+
+24/11/2025 05:27:59: sRetornoHttp Erro:001 - teste ok
+
+24/11/2025 05:27:59: HttpGetStrings
+24/11/2025 05:27:59: <!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <title>Shotcolor</title>
+  <base href="/" />
+
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <link rel="icon" type="image/x-icon" href="favicon.ico" />
+  <link href="https://fonts.googleapis.com/css?family=Roboto:300,400,500&display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/icon?family=Material+Icons" rel="stylesheet">
+<link rel="stylesheet" href="styles.d3ef18498514bff582eb.css"></head>
+<body>
+  <app-root></app-root>
+<script src="runtime-es2015.00a1d898fe9540cdfc2a.js" type="module"></script><script src="runtime-es5.00a1d898fe9540cdfc2a.js" nomodule defer></script><script src="polyfills-es5.196c0fa068e76d1cc044.js" nomodule defer></script><script src="polyfills-es2015.7d48e6b26d37d7ca52a8.js" type="module"></script><script src="main-es2015.1dd88e86eb05347fe255.js" type="module"></script><script src="main-es5.1dd88e86eb05347fe255.js" nomodule defer></script></body>
+</html>
+
+24/11/2025 05:27:59: Nova tentativa de registro de conexão <!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <title>Shotcolor</title>
+  <base href="/" />
+
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <link rel="icon" type="image/x-icon" href="favicon.ico" />
+  <link href="https://fonts.googleapis.com/css?family=Roboto:300,400,500&display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/icon?family=Material+Icons" rel="stylesheet">
+<link rel="stylesheet" href="styles.d3ef18498514bff582eb.css"></head>
+<body>
+  <app-root></app-root>
+<script src="runtime-es2015.00a1d898fe9540cdfc2a.js" type="module"></script><script src="runtime-es5.00a1d898fe9540cdfc2a.js" nomodule defer></script><script src="polyfills-es5.196c0fa068e76d1cc044.js" nomodule defer></script><script src="polyfills-es2015.7d48e6b26d37d7ca52a8.js" type="module"></script><script src="main-es2015.1dd88e86eb05347fe255.js" type="module"></script><script src="main-es5.1dd88e86eb05347fe255.js" nomodule defer></script></body>
+</html>
+
+24/11/2025 08:27:59: função internetconectada variavel lSite_InternetConectada=True
+24/11/2025 08:27:59: HttpGetFunc http://www.shotcolor.com.br/GetAtzVersion.php?exeVer=ozs8PTM/&dadoCli=NDg7OD0+Ozg5ozs9QkQ=&modCli=dWd2eGo=
+24/11/2025 08:27:59: HttpGetStrings
+24/11/2025 08:27:59: Erro:001 - teste ok
+
+24/11/2025 08:27:59: sRetornoHttp Erro:001 - teste ok
+
+24/11/2025 08:27:59: HttpGetStrings
+24/11/2025 08:27:59: <!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <title>Shotcolor</title>
+  <base href="/" />
+
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <link rel="icon" type="image/x-icon" href="favicon.ico" />
+  <link href="https://fonts.googleapis.com/css?family=Roboto:300,400,500&display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/icon?family=Material+Icons" rel="stylesheet">
+<link rel="stylesheet" href="styles.d3ef18498514bff582eb.css"></head>
+<body>
+  <app-root></app-root>
+<script src="runtime-es2015.00a1d898fe9540cdfc2a.js" type="module"></script><script src="runtime-es5.00a1d898fe9540cdfc2a.js" nomodule defer></script><script src="polyfills-es5.196c0fa068e76d1cc044.js" nomodule defer></script><script src="polyfills-es2015.7d48e6b26d37d7ca52a8.js" type="module"></script><script src="main-es2015.1dd88e86eb05347fe255.js" type="module"></script><script src="main-es5.1dd88e86eb05347fe255.js" nomodule defer></script></body>
+</html>
+
+24/11/2025 08:27:59: Nova tentativa de registro de conexão <!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <title>Shotcolor</title>
+  <base href="/" />
+
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <link rel="icon" type="image/x-icon" href="favicon.ico" />
+  <link href="https://fonts.googleapis.com/css?family=Roboto:300,400,500&display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/icon?family=Material+Icons" rel="stylesheet">
+<link rel="stylesheet" href="styles.d3ef18498514bff582eb.css"></head>
+<body>
+  <app-root></app-root>
+<script src="runtime-es2015.00a1d898fe9540cdfc2a.js" type="module"></script><script src="runtime-es5.00a1d898fe9540cdfc2a.js" nomodule defer></script><script src="polyfills-es5.196c0fa068e76d1cc044.js" nomodule defer></script><script src="polyfills-es2015.7d48e6b26d37d7ca52a8.js" type="module"></script><script src="main-es2015.1dd88e86eb05347fe255.js" type="module"></script><script src="main-es5.1dd88e86eb05347fe255.js" nomodule defer></script></body>
+</html>
+
+24/11/2025 10:51:50: Dosagem solicitada: 5623
+24/11/2025 10:51:50: Dosando máquina automática...
+24/11/2025 10:51:50: Verificando quantidade de corantes...
+24/11/2025 10:51:50: Carregando parâmetros da plataforma e string da fórmula...
+24/11/2025 10:51:50: Ajustando altura da plataforma para a colocação da embalagem...
+24/11/2025 10:51:50: SetTableHeight: 150
+24/11/2025 10:51:50: Aguardando confirmação da dosagem...
+24/11/2025 10:51:52: Pedido da dosagem confirmada!
+24/11/2025 10:51:59: Dosagem válida: 5623
+24/11/2025 10:51:59: Ajustando altura da plataforma para a dosagem...
+24/11/2025 10:51:59: SetTableHeight: 80
+24/11/2025 10:51:59: Verificando a presença da embalagem...
+24/11/2025 10:51:59: GetStatus.
+24/11/2025 10:51:59: StatusCanPresent.
+24/11/2025 10:51:59: Executando comando de dosagem...
+24/11/2025 10:51:59: 4000
+24/11/2025 10:51:59: 4000
+24/11/2025 10:51:59: 4000
+24/11/2025 10:51:59: 4000
+24/11/2025 10:51:59: 4000
+24/11/2025 10:51:59: 4000
+24/11/2025 10:51:59: 4000
+24/11/2025 10:51:59: 4000
+24/11/2025 10:51:59: 4000
+24/11/2025 10:51:59: 4000
+24/11/2025 10:51:59: 4000
+24/11/2025 10:51:59: 4000
+24/11/2025 10:51:59: c:\shotcolor\formulacorob\formula.dat
+24/11/2025 10:51:59: 8,47.60,6,34.80,7,9.60
+24/11/2025 10:51:59: Localizada embalagem     2
+24/11/2025 10:51:59: Salvou fórmula em c:\shotcolor\formulacorob\formula.dat
+24/11/2025 10:51:59: Vai Executar CDSend.exe
+24/11/2025 10:52:01: CDSend.exe executado
+24/11/2025 10:52:01: Abre Confirmação
+24/11/2025 10:52:02: Aguardando comando OK do Usuário no CorobDriver. Checando C:\wuser\corobdriver\formula.bak (1 segundo)...
+24/11/2025 10:52:03: Aguardando comando OK do Usuário no CorobDriver. Checando C:\wuser\corobdriver\formula.bak (1 segundo)...
+24/11/2025 10:52:04: Aguardando comando OK do Usuário no CorobDriver. Checando C:\wuser\corobdriver\formula.bak (1 segundo)...
+24/11/2025 10:52:05: Aguardando comando OK do Usuário no CorobDriver. Checando C:\wuser\corobdriver\formula.bak (1 segundo)...
+24/11/2025 10:52:06: Aguardando comando OK do Usuário no CorobDriver. Checando C:\wuser\corobdriver\formula.bak (1 segundo)...
+24/11/2025 10:52:07: Aguardando comando OK do Usuário no CorobDriver. Checando C:\wuser\corobdriver\formula.bak (1 segundo)...
+24/11/2025 10:52:08: Aguardando comando OK do Usuário no CorobDriver. Checando C:\wuser\corobdriver\formula.bak (1 segundo)...
+24/11/2025 10:52:09: Aguardando comando OK do Usuário no CorobDriver. Checando C:\wuser\corobdriver\formula.bak (1 segundo)...
+24/11/2025 10:52:10: Aguardando comando OK do Usuário no CorobDriver. Checando C:\wuser\corobdriver\formula.bak (1 segundo)...
+24/11/2025 10:52:11: Aguardando comando OK do Usuário no CorobDriver. Checando C:\wuser\corobdriver\formula.bak (1 segundo)...
+24/11/2025 10:52:12: Aguardando comando OK do Usuário no CorobDriver. Checando C:\wuser\corobdriver\formula.bak (1 segundo)...
+24/11/2025 10:52:13: Aguardando comando OK do Usuário no CorobDriver. Checando C:\wuser\corobdriver\formula.bak (1 segundo)...
+24/11/2025 10:52:14: Aguardando comando OK do Usuário no CorobDriver. Checando C:\wuser\corobdriver\formula.bak (1 segundo)...
+24/11/2025 10:52:15: Aguardando comando OK do Usuário no CorobDriver. Checando C:\wuser\corobdriver\formula.bak (1 segundo)...
+24/11/2025 10:52:16: Aguardando comando OK do Usuário no CorobDriver. Checando C:\wuser\corobdriver\formula.bak (1 segundo)...
+24/11/2025 10:52:17: Aguardando comando OK do Usuário no CorobDriver. Checando C:\wuser\corobdriver\formula.bak (1 segundo)...
+24/11/2025 10:52:18: Aguardando comando OK do Usuário no CorobDriver. Checando C:\wuser\corobdriver\formula.bak (1 segundo)...
+24/11/2025 10:52:19: Aguardando comando OK do Usuário no CorobDriver. Checando C:\wuser\corobdriver\formula.bak (1 segundo)...
+24/11/2025 10:52:20: Aguardando comando OK do Usuário no CorobDriver. Checando C:\wuser\corobdriver\formula.bak (1 segundo)...
+24/11/2025 10:52:21: Aguardando comando OK do Usuário no CorobDriver. Checando C:\wuser\corobdriver\formula.bak (1 segundo)...
+24/11/2025 10:52:22: Aguardando comando OK do Usuário no CorobDriver. Checando C:\wuser\corobdriver\formula.bak (1 segundo)...
+24/11/2025 10:52:23: Aguardando comando OK do Usuário no CorobDriver. Checando C:\wuser\corobdriver\formula.bak (1 segundo)...
+24/11/2025 10:52:24: Aguardando comando OK do Usuário no CorobDriver. Checando C:\wuser\corobdriver\formula.bak (1 segundo)...
+24/11/2025 10:52:25: Aguardando comando OK do Usuário no CorobDriver. Checando C:\wuser\corobdriver\formula.bak (1 segundo)...
+24/11/2025 10:52:26: Aguardando comando OK do Usuário no CorobDriver. Checando C:\wuser\corobdriver\formula.bak (1 segundo)...
+24/11/2025 10:52:27: Aguardando comando OK do Usuário no CorobDriver. Checando C:\wuser\corobdriver\formula.bak (1 segundo)...
+24/11/2025 10:52:28: Aguardando comando OK do Usuário no CorobDriver. Checando C:\wuser\corobdriver\formula.bak (1 segundo)...
+24/11/2025 10:52:29: Aguardando comando OK do Usuário no CorobDriver. Checando C:\wuser\corobdriver\formula.bak (1 segundo)...
+24/11/2025 10:52:30: Aguardando comando OK do Usuário no CorobDriver. Checando C:\wuser\corobdriver\formula.bak (1 segundo)...
+24/11/2025 10:52:31: Aguardando comando OK do Usuário no CorobDriver. Checando C:\wuser\corobdriver\formula.bak (1 segundo)...
+24/11/2025 10:52:32: Aguardando comando OK do Usuário no CorobDriver. Checando C:\wuser\corobdriver\formula.bak (1 segundo)...
+24/11/2025 10:52:33: Aguardando comando OK do Usuário no CorobDriver. Checando C:\wuser\corobdriver\formula.bak (1 segundo)...
+24/11/2025 10:52:34: Aguardando comando OK do Usuário no CorobDriver. Checando C:\wuser\corobdriver\formula.bak (1 segundo)...
+24/11/2025 10:52:35: Aguardando comando OK do Usuário no CorobDriver. Checando C:\wuser\corobdriver\formula.bak (1 segundo)...
+24/11/2025 10:52:36: Aguardando comando OK do Usuário no CorobDriver. Checando C:\wuser\corobdriver\formula.bak (1 segundo)...
+24/11/2025 10:52:37: Aguardando comando OK do Usuário no CorobDriver. Checando C:\wuser\corobdriver\formula.bak (1 segundo)...
+24/11/2025 10:52:37: Minimiza CorobDriver
+24/11/2025 10:52:37: Exception principal:Errodosagem=-1
+24/11/2025 10:52:37: Exception principal:bloco do erro Dif=60 Errodosagem=-1
+24/11/2025 10:52:37: Dosagem interrompida
+Motivo:CorobDriver.exe não está em execução ou
+dosagem sem resposta ou
+operação cancelada pelo usuário
+24/11/2025 10:52:44: Finalizando a máquina.
+
+
+*******************************************************
+24/11/2025 10:52:51: função internetconectada variavel lSite_InternetConectada=True
+24/11/2025 10:52:51: HttpGetFunc http://www.shotcolor.com.br/GetAtzVersion.php?exeVer=ozs8PTM/&dadoCli=NDg7OD0+Ozg5ozs9QkQ=&modCli=dWd2eGo=
+24/11/2025 10:52:51: HttpGetStrings
+24/11/2025 10:52:51: Erro:001 - teste ok
+
+24/11/2025 10:52:51: sRetornoHttp Erro:001 - teste ok
+
+24/11/2025 10:52:51: ReadyState=1 READYSTATE_INTERACTIVE3
+24/11/2025 10:52:52: ReadyState=1 READYSTATE_INTERACTIVE3
+24/11/2025 10:52:53: 
+<BODY>Object reference not set to an instance of an object.</BODY>
+24/11/2025 10:52:53: função TestaAutenticacaoNoSite teste upload variavel lSite_InternetConectada=False
+24/11/2025 10:52:54: ValidaCNPJ
+24/11/2025 10:52:54: MID
+24/11/2025 10:52:54: VerificaNecessidadeAtualiacao
+
+
+*******************************************************
+24/11/2025 10:53:05: (API TLS12: HttpGetFunc http://www.shotcolor.com.br/GetAtzVersion.php?exeVer=ozs8PTM/&dadoCli=NDg7OD0+Ozg5ozs9QkQ=&modCli=dWd2eGo=
+24/11/2025 10:53:05: (API TLS12: Erro:001 - teste ok
+24/11/2025 10:53:05: (API TLS12: sRetornoHttp Erro:001 - teste ok
+24/11/2025 10:53:05: (API TLS12: Iniciou upload
+24/11/2025 10:53:05: (API TLS12: Falha no upload do arquivo. Object reference not set to an instance of an object.
+24/11/2025 10:53:05: (API TLS12: função TestaAutenticacaoNoSite teste upload=False
+24/11/2025 13:53:05: (API TLS12: HttpGetFunc http://www.shotcolor.com.br/GetAtzVersion.php?exeVer=ozs8PTM/&dadoCli=NDg7OD0+Ozg5ozs9QkQ=&modCli=dWd2eGo=
+24/11/2025 13:53:06: (API TLS12: Erro:001 - teste ok
+24/11/2025 13:53:06: (API TLS12: sRetornoHttp Erro:001 - teste ok
+24/11/2025 13:53:06: (API TLS12: Iniciou upload
+24/11/2025 13:53:06: (API TLS12: Falha no upload do arquivo. Object reference not set to an instance of an object.
+24/11/2025 13:53:06: (API TLS12: função TestaAutenticacaoNoSite teste upload=False
+24/11/2025 16:53:06: (API TLS12: HttpGetFunc http://www.shotcolor.com.br/GetAtzVersion.php?exeVer=ozs8PTM/&dadoCli=NDg7OD0+Ozg5ozs9QkQ=&modCli=dWd2eGo=
+24/11/2025 16:53:06: (API TLS12: Erro:001 - teste ok
+24/11/2025 16:53:06: (API TLS12: sRetornoHttp Erro:001 - teste ok
+24/11/2025 16:53:06: (API TLS12: Iniciou upload
+24/11/2025 16:53:06: (API TLS12: Falha no upload do arquivo. Object reference not set to an instance of an object.
+24/11/2025 16:53:06: (API TLS12: função TestaAutenticacaoNoSite teste upload=False
+24/11/2025 19:53:08: (API TLS12: HttpGetFunc http://www.shotcolor.com.br/GetAtzVersion.php?exeVer=ozs8PTM/&dadoCli=NDg7OD0+Ozg5ozs9QkQ=&modCli=dWd2eGo=
+24/11/2025 19:53:08: (API TLS12: Erro:001 - teste ok
+24/11/2025 19:53:08: (API TLS12: sRetornoHttp Erro:001 - teste ok
+24/11/2025 19:53:08: (API TLS12: Iniciou upload
+24/11/2025 19:53:08: (API TLS12: Falha no upload do arquivo. Object reference not set to an instance of an object.
+24/11/2025 19:53:08: (API TLS12: função TestaAutenticacaoNoSite teste upload=False
+24/11/2025 22:53:08: (API TLS12: HttpGetFunc http://www.shotcolor.com.br/GetAtzVersion.php?exeVer=ozs8PTM/&dadoCli=NDg7OD0+Ozg5ozs9QkQ=&modCli=dWd2eGo=
+24/11/2025 22:53:09: (API TLS12: Erro:001 - teste ok
+24/11/2025 22:53:09: (API TLS12: sRetornoHttp Erro:001 - teste ok
+24/11/2025 22:53:09: (API TLS12: Iniciou upload
+24/11/2025 22:53:09: (API TLS12: Falha no upload do arquivo. Object reference not set to an instance of an object.
+24/11/2025 22:53:09: (API TLS12: função TestaAutenticacaoNoSite teste upload=False
+25/11/2025 01:53:09: (API TLS12: HttpGetFunc http://www.shotcolor.com.br/GetAtzVersion.php?exeVer=ozs8PTM/&dadoCli=NDg7OD0+Ozg5ozs9QkQ=&modCli=dWd2eGo=
+25/11/2025 01:53:09: (API TLS12: Erro:001 - teste ok
+25/11/2025 01:53:09: (API TLS12: sRetornoHttp Erro:001 - teste ok
+25/11/2025 01:53:09: (API TLS12: Iniciou upload
+25/11/2025 01:53:10: (API TLS12: Falha no upload do arquivo. Object reference not set to an instance of an object.
+25/11/2025 01:53:10: (API TLS12: função TestaAutenticacaoNoSite teste upload=False
+25/11/2025 04:53:10: (API TLS12: HttpGetFunc http://www.shotcolor.com.br/GetAtzVersion.php?exeVer=ozs8PTM/&dadoCli=NDg7OD0+Ozg5ozs9QkQ=&modCli=dWd2eGo=
+25/11/2025 04:53:10: (API TLS12: Erro:001 - teste ok
+25/11/2025 04:53:10: (API TLS12: sRetornoHttp Erro:001 - teste ok
+25/11/2025 04:53:10: (API TLS12: Iniciou upload
+25/11/2025 04:53:10: (API TLS12: Falha no upload do arquivo. Object reference not set to an instance of an object.
+25/11/2025 04:53:10: (API TLS12: função TestaAutenticacaoNoSite teste upload=False
+25/11/2025 07:53:10: (API TLS12: HttpGetFunc http://www.shotcolor.com.br/GetAtzVersion.php?exeVer=ozs8PTM/&dadoCli=NDg7OD0+Ozg5ozs9QkQ=&modCli=dWd2eGo=
+25/11/2025 07:53:10: (API TLS12: Erro:001 - teste ok
+25/11/2025 07:53:11: (API TLS12: sRetornoHttp Erro:001 - teste ok
+25/11/2025 07:53:11: (API TLS12: Iniciou upload
+25/11/2025 07:53:11: (API TLS12: Falha no upload do arquivo. Object reference not set to an instance of an object.
+25/11/2025 07:53:11: (API TLS12: função TestaAutenticacaoNoSite teste upload=False
+25/11/2025 10:53:11: (API TLS12: HttpGetFunc http://www.shotcolor.com.br/GetAtzVersion.php?exeVer=ozs8PTM/&dadoCli=NDg7OD0+Ozg5ozs9QkQ=&modCli=dWd2eGo=
+25/11/2025 10:53:11: (API TLS12: Erro:001 - teste ok
+25/11/2025 10:53:11: (API TLS12: sRetornoHttp Erro:001 - teste ok
+25/11/2025 10:53:11: (API TLS12: Iniciou upload
+25/11/2025 10:53:11: (API TLS12: Falha no upload do arquivo. Object reference not set to an instance of an object.
+25/11/2025 10:53:11: (API TLS12: função TestaAutenticacaoNoSite teste upload=False
+25/11/2025 13:53:11: (API TLS12: HttpGetFunc http://www.shotcolor.com.br/GetAtzVersion.php?exeVer=ozs8PTM/&dadoCli=NDg7OD0+Ozg5ozs9QkQ=&modCli=dWd2eGo=
+25/11/2025 13:53:12: (API TLS12: Erro:001 - teste ok
+25/11/2025 13:53:12: (API TLS12: sRetornoHttp Erro:001 - teste ok
+25/11/2025 13:53:12: (API TLS12: Iniciou upload
+25/11/2025 13:53:12: (API TLS12: Falha no upload do arquivo. Object reference not set to an instance of an object.
+25/11/2025 13:53:12: (API TLS12: função TestaAutenticacaoNoSite teste upload=False
+25/11/2025 16:53:12: (API TLS12: HttpGetFunc http://www.shotcolor.com.br/GetAtzVersion.php?exeVer=ozs8PTM/&dadoCli=NDg7OD0+Ozg5ozs9QkQ=&modCli=dWd2eGo=
+25/11/2025 16:53:12: (API TLS12: Erro:001 - teste ok
+25/11/2025 16:53:12: (API TLS12: sRetornoHttp Erro:001 - teste ok
+25/11/2025 16:53:12: (API TLS12: Iniciou upload
+25/11/2025 16:53:12: (API TLS12: Falha no upload do arquivo. Object reference not set to an instance of an object.
+25/11/2025 16:53:12: (API TLS12: função TestaAutenticacaoNoSite teste upload=False
+25/11/2025 19:53:12: (API TLS12: HttpGetFunc http://www.shotcolor.com.br/GetAtzVersion.php?exeVer=ozs8PTM/&dadoCli=NDg7OD0+Ozg5ozs9QkQ=&modCli=dWd2eGo=
+25/11/2025 19:53:12: (API TLS12: Erro:001 - teste ok
+25/11/2025 19:53:12: (API TLS12: sRetornoHttp Erro:001 - teste ok
+25/11/2025 19:53:12: (API TLS12: Iniciou upload
+25/11/2025 19:53:12: (API TLS12: Falha no upload do arquivo. Object reference not set to an instance of an object.
+25/11/2025 19:53:12: (API TLS12: função TestaAutenticacaoNoSite teste upload=False
+25/11/2025 22:53:12: (API TLS12: HttpGetFunc http://www.shotcolor.com.br/GetAtzVersion.php?exeVer=ozs8PTM/&dadoCli=NDg7OD0+Ozg5ozs9QkQ=&modCli=dWd2eGo=
+25/11/2025 22:53:13: (API TLS12: Erro:001 - teste ok
+25/11/2025 22:53:13: (API TLS12: sRetornoHttp Erro:001 - teste ok
+25/11/2025 22:53:13: (API TLS12: Iniciou upload
+25/11/2025 22:53:13: (API TLS12: Falha no upload do arquivo. Object reference not set to an instance of an object.
+25/11/2025 22:53:13: (API TLS12: função TestaAutenticacaoNoSite teste upload=False
+26/11/2025 01:53:13: (API TLS12: HttpGetFunc http://www.shotcolor.com.br/GetAtzVersion.php?exeVer=ozs8PTM/&dadoCli=NDg7OD0+Ozg5ozs9QkQ=&modCli=dWd2eGo=
+26/11/2025 01:53:13: (API TLS12: Erro:001 - teste ok
+26/11/2025 01:53:13: (API TLS12: sRetornoHttp Erro:001 - teste ok
+26/11/2025 01:53:13: (API TLS12: Iniciou upload
+26/11/2025 01:53:13: (API TLS12: Falha no upload do arquivo. Object reference not set to an instance of an object.
+26/11/2025 01:53:13: (API TLS12: função TestaAutenticacaoNoSite teste upload=False
+26/11/2025 04:53:13: (API TLS12: HttpGetFunc http://www.shotcolor.com.br/GetAtzVersion.php?exeVer=ozs8PTM/&dadoCli=NDg7OD0+Ozg5ozs9QkQ=&modCli=dWd2eGo=
+26/11/2025 04:53:13: (API TLS12: Erro:001 - teste ok
+26/11/2025 04:53:13: (API TLS12: sRetornoHttp Erro:001 - teste ok
+26/11/2025 04:53:13: (API TLS12: Iniciou upload
+26/11/2025 04:53:13: (API TLS12: Falha no upload do arquivo. Object reference not set to an instance of an object.
+26/11/2025 04:53:13: (API TLS12: função TestaAutenticacaoNoSite teste upload=False
+26/11/2025 07:53:13: (API TLS12: HttpGetFunc http://www.shotcolor.com.br/GetAtzVersion.php?exeVer=ozs8PTM/&dadoCli=NDg7OD0+Ozg5ozs9QkQ=&modCli=dWd2eGo=
+26/11/2025 07:53:13: (API TLS12: Erro:001 - teste ok
+26/11/2025 07:53:13: (API TLS12: sRetornoHttp Erro:001 - teste ok
+26/11/2025 07:53:13: (API TLS12: Iniciou upload
+26/11/2025 07:53:13: (API TLS12: Falha no upload do arquivo. Object reference not set to an instance of an object.
+26/11/2025 07:53:13: (API TLS12: função TestaAutenticacaoNoSite teste upload=False
+26/11/2025 10:53:13: (API TLS12: HttpGetFunc http://www.shotcolor.com.br/GetAtzVersion.php?exeVer=ozs8PTM/&dadoCli=NDg7OD0+Ozg5ozs9QkQ=&modCli=dWd2eGo=
+26/11/2025 10:53:13: (API TLS12: Erro:001 - teste ok
+26/11/2025 10:53:13: (API TLS12: sRetornoHttp Erro:001 - teste ok
+26/11/2025 10:53:13: (API TLS12: Iniciou upload
+26/11/2025 10:53:14: (API TLS12: Falha no upload do arquivo. Object reference not set to an instance of an object.
+26/11/2025 10:53:14: (API TLS12: função TestaAutenticacaoNoSite teste upload=False
+26/11/2025 13:53:14: (API TLS12: HttpGetFunc http://www.shotcolor.com.br/GetAtzVersion.php?exeVer=ozs8PTM/&dadoCli=NDg7OD0+Ozg5ozs9QkQ=&modCli=dWd2eGo=
+26/11/2025 13:53:14: (API TLS12: Erro:001 - teste ok
+26/11/2025 13:53:14: (API TLS12: sRetornoHttp Erro:001 - teste ok
+26/11/2025 13:53:14: (API TLS12: Iniciou upload
+26/11/2025 13:53:14: (API TLS12: Falha no upload do arquivo. Object reference not set to an instance of an object.
+26/11/2025 13:53:14: (API TLS12: função TestaAutenticacaoNoSite teste upload=False
+26/11/2025 16:53:14: (API TLS12: HttpGetFunc http://www.shotcolor.com.br/GetAtzVersion.php?exeVer=ozs8PTM/&dadoCli=NDg7OD0+Ozg5ozs9QkQ=&modCli=dWd2eGo=
+26/11/2025 16:53:14: (API TLS12: Erro:001 - teste ok
+26/11/2025 16:53:14: (API TLS12: sRetornoHttp Erro:001 - teste ok
+26/11/2025 16:53:14: (API TLS12: Iniciou upload
+26/11/2025 16:53:14: (API TLS12: Falha no upload do arquivo. Object reference not set to an instance of an object.
+26/11/2025 16:53:14: (API TLS12: função TestaAutenticacaoNoSite teste upload=False
+26/11/2025 19:53:14: (API TLS12: HttpGetFunc http://www.shotcolor.com.br/GetAtzVersion.php?exeVer=ozs8PTM/&dadoCli=NDg7OD0+Ozg5ozs9QkQ=&modCli=dWd2eGo=
+26/11/2025 19:53:14: (API TLS12: Erro:001 - teste ok
+26/11/2025 19:53:14: (API TLS12: sRetornoHttp Erro:001 - teste ok
+26/11/2025 19:53:14: (API TLS12: Iniciou upload
+26/11/2025 19:53:14: (API TLS12: Falha no upload do arquivo. Object reference not set to an instance of an object.
+26/11/2025 19:53:14: (API TLS12: função TestaAutenticacaoNoSite teste upload=False
+26/11/2025 22:53:14: (API TLS12: HttpGetFunc http://www.shotcolor.com.br/GetAtzVersion.php?exeVer=ozs8PTM/&dadoCli=NDg7OD0+Ozg5ozs9QkQ=&modCli=dWd2eGo=
+26/11/2025 22:53:14: (API TLS12: Erro:001 - teste ok
+26/11/2025 22:53:14: (API TLS12: sRetornoHttp Erro:001 - teste ok
+26/11/2025 22:53:14: (API TLS12: Iniciou upload
+26/11/2025 22:53:14: (API TLS12: Falha no upload do arquivo. Object reference not set to an instance of an object.
+26/11/2025 22:53:15: (API TLS12: função TestaAutenticacaoNoSite teste upload=False
+27/11/2025 01:53:15: (API TLS12: HttpGetFunc http://www.shotcolor.com.br/GetAtzVersion.php?exeVer=ozs8PTM/&dadoCli=NDg7OD0+Ozg5ozs9QkQ=&modCli=dWd2eGo=
+27/11/2025 01:53:15: (API TLS12: Erro:001 - teste ok
+27/11/2025 01:53:15: (API TLS12: sRetornoHttp Erro:001 - teste ok
+27/11/2025 01:53:15: (API TLS12: Iniciou upload
+27/11/2025 01:53:15: (API TLS12: Falha no upload do arquivo. Object reference not set to an instance of an object.
+27/11/2025 01:53:15: (API TLS12: função TestaAutenticacaoNoSite teste upload=False
+27/11/2025 04:53:15: (API TLS12: HttpGetFunc http://www.shotcolor.com.br/GetAtzVersion.php?exeVer=ozs8PTM/&dadoCli=NDg7OD0+Ozg5ozs9QkQ=&modCli=dWd2eGo=
+27/11/2025 04:53:15: (API TLS12: Erro:001 - teste ok
+27/11/2025 04:53:15: (API TLS12: sRetornoHttp Erro:001 - teste ok
+27/11/2025 04:53:15: (API TLS12: Iniciou upload
+27/11/2025 04:53:15: (API TLS12: Falha no upload do arquivo. Object reference not set to an instance of an object.
+27/11/2025 04:53:15: (API TLS12: função TestaAutenticacaoNoSite teste upload=False
+27/11/2025 07:53:15: (API TLS12: HttpGetFunc http://www.shotcolor.com.br/GetAtzVersion.php?exeVer=ozs8PTM/&dadoCli=NDg7OD0+Ozg5ozs9QkQ=&modCli=dWd2eGo=
+27/11/2025 07:53:15: (API TLS12: Erro:001 - teste ok
+27/11/2025 07:53:15: (API TLS12: sRetornoHttp Erro:001 - teste ok
+27/11/2025 07:53:15: (API TLS12: Iniciou upload
+27/11/2025 07:53:15: (API TLS12: Falha no upload do arquivo. Object reference not set to an instance of an object.
+27/11/2025 07:53:15: (API TLS12: função TestaAutenticacaoNoSite teste upload=False
+27/11/2025 10:53:15: (API TLS12: HttpGetFunc http://www.shotcolor.com.br/GetAtzVersion.php?exeVer=ozs8PTM/&dadoCli=NDg7OD0+Ozg5ozs9QkQ=&modCli=dWd2eGo=
+27/11/2025 10:53:15: (API TLS12: Erro:001 - teste ok
+27/11/2025 10:53:15: (API TLS12: sRetornoHttp Erro:001 - teste ok
+27/11/2025 10:53:15: (API TLS12: Iniciou upload
+27/11/2025 10:53:15: (API TLS12: Falha no upload do arquivo. Object reference not set to an instance of an object.
+27/11/2025 10:53:15: (API TLS12: função TestaAutenticacaoNoSite teste upload=False
+27/11/2025 13:53:15: (API TLS12: HttpGetFunc http://www.shotcolor.com.br/GetAtzVersion.php?exeVer=ozs8PTM/&dadoCli=NDg7OD0+Ozg5ozs9QkQ=&modCli=dWd2eGo=
+27/11/2025 13:53:16: (API TLS12: Erro:001 - teste ok
+27/11/2025 13:53:16: (API TLS12: sRetornoHttp Erro:001 - teste ok
+27/11/2025 13:53:16: (API TLS12: Iniciou upload
+27/11/2025 13:53:16: (API TLS12: Falha no upload do arquivo. Object reference not set to an instance of an object.
+27/11/2025 13:53:16: (API TLS12: função TestaAutenticacaoNoSite teste upload=False
+27/11/2025 16:53:16: (API TLS12: HttpGetFunc http://www.shotcolor.com.br/GetAtzVersion.php?exeVer=ozs8PTM/&dadoCli=NDg7OD0+Ozg5ozs9QkQ=&modCli=dWd2eGo=
+27/11/2025 16:53:16: (API TLS12: Erro:001 - teste ok
+27/11/2025 16:53:16: (API TLS12: sRetornoHttp Erro:001 - teste ok
+27/11/2025 16:53:16: (API TLS12: Iniciou upload
+27/11/2025 16:53:16: (API TLS12: Falha no upload do arquivo. Object reference not set to an instance of an object.
+27/11/2025 16:53:16: (API TLS12: função TestaAutenticacaoNoSite teste upload=False
+27/11/2025 19:53:16: (API TLS12: HttpGetFunc http://www.shotcolor.com.br/GetAtzVersion.php?exeVer=ozs8PTM/&dadoCli=NDg7OD0+Ozg5ozs9QkQ=&modCli=dWd2eGo=
+27/11/2025 19:53:16: (API TLS12: Erro:001 - teste ok
+27/11/2025 19:53:16: (API TLS12: sRetornoHttp Erro:001 - teste ok
+27/11/2025 19:53:16: (API TLS12: Iniciou upload
+27/11/2025 19:53:16: (API TLS12: Falha no upload do arquivo. Object reference not set to an instance of an object.
+27/11/2025 19:53:16: (API TLS12: função TestaAutenticacaoNoSite teste upload=False
+27/11/2025 22:53:16: (API TLS12: HttpGetFunc http://www.shotcolor.com.br/GetAtzVersion.php?exeVer=ozs8PTM/&dadoCli=NDg7OD0+Ozg5ozs9QkQ=&modCli=dWd2eGo=
+27/11/2025 22:53:16: (API TLS12: Erro:001 - teste ok
+27/11/2025 22:53:16: (API TLS12: sRetornoHttp Erro:001 - teste ok
+27/11/2025 22:53:16: (API TLS12: Iniciou upload
+27/11/2025 22:53:16: (API TLS12: Falha no upload do arquivo. Object reference not set to an instance of an object.
+27/11/2025 22:53:16: (API TLS12: função TestaAutenticacaoNoSite teste upload=False
+28/11/2025 01:53:20: (API TLS12: HttpGetFunc http://www.shotcolor.com.br/GetAtzVersion.php?exeVer=ozs8PTM/&dadoCli=NDg7OD0+Ozg5ozs9QkQ=&modCli=dWd2eGo=
+28/11/2025 01:53:20: (API TLS12: Erro:001 - teste ok
+28/11/2025 01:53:21: (API TLS12: sRetornoHttp Erro:001 - teste ok
+28/11/2025 01:53:22: (API TLS12: Iniciou upload
+28/11/2025 01:53:22: (API TLS12: Falha no upload do arquivo. Object reference not set to an instance of an object.
+28/11/2025 01:53:22: (API TLS12: função TestaAutenticacaoNoSite teste upload=False
+28/11/2025 04:53:22: (API TLS12: HttpGetFunc http://www.shotcolor.com.br/GetAtzVersion.php?exeVer=ozs8PTM/&dadoCli=NDg7OD0+Ozg5ozs9QkQ=&modCli=dWd2eGo=
+28/11/2025 04:53:22: (API TLS12: Erro:001 - teste ok
+28/11/2025 04:53:22: (API TLS12: sRetornoHttp Erro:001 - teste ok
+28/11/2025 04:53:22: (API TLS12: Iniciou upload
+28/11/2025 04:53:22: (API TLS12: Falha no upload do arquivo. Object reference not set to an instance of an object.
+28/11/2025 04:53:22: (API TLS12: função TestaAutenticacaoNoSite teste upload=False
+28/11/2025 07:53:23: (API TLS12: HttpGetFunc http://www.shotcolor.com.br/GetAtzVersion.php?exeVer=ozs8PTM/&dadoCli=NDg7OD0+Ozg5ozs9QkQ=&modCli=dWd2eGo=
+28/11/2025 07:53:23: (API TLS12: Erro:001 - teste ok
+28/11/2025 07:53:23: (API TLS12: sRetornoHttp Erro:001 - teste ok
+28/11/2025 07:53:23: (API TLS12: Iniciou upload
+28/11/2025 07:53:23: (API TLS12: Falha no upload do arquivo. Object reference not set to an instance of an object.
+28/11/2025 07:53:23: (API TLS12: função TestaAutenticacaoNoSite teste upload=False
+28/11/2025 10:53:23: (API TLS12: HttpGetFunc http://www.shotcolor.com.br/GetAtzVersion.php?exeVer=ozs8PTM/&dadoCli=NDg7OD0+Ozg5ozs9QkQ=&modCli=dWd2eGo=
+28/11/2025 10:53:23: (API TLS12: Erro:001 - teste ok
+28/11/2025 10:53:23: (API TLS12: sRetornoHttp Erro:001 - teste ok
+28/11/2025 10:53:23: (API TLS12: Iniciou upload
+28/11/2025 10:53:23: (API TLS12: Falha no upload do arquivo. Object reference not set to an instance of an object.
+28/11/2025 10:53:23: (API TLS12: função TestaAutenticacaoNoSite teste upload=False
+28/11/2025 13:53:23: (API TLS12: HttpGetFunc http://www.shotcolor.com.br/GetAtzVersion.php?exeVer=ozs8PTM/&dadoCli=NDg7OD0+Ozg5ozs9QkQ=&modCli=dWd2eGo=
+28/11/2025 13:53:23: (API TLS12: Erro:001 - teste ok
+28/11/2025 13:53:23: (API TLS12: sRetornoHttp Erro:001 - teste ok
+28/11/2025 13:53:23: (API TLS12: Iniciou upload
+28/11/2025 13:53:23: (API TLS12: Falha no upload do arquivo. Object reference not set to an instance of an object.
+28/11/2025 13:53:23: (API TLS12: função TestaAutenticacaoNoSite teste upload=False
+28/11/2025 16:53:23: (API TLS12: HttpGetFunc http://www.shotcolor.com.br/GetAtzVersion.php?exeVer=ozs8PTM/&dadoCli=NDg7OD0+Ozg5ozs9QkQ=&modCli=dWd2eGo=
+28/11/2025 16:53:23: (API TLS12: Erro:001 - teste ok
+28/11/2025 16:53:23: (API TLS12: sRetornoHttp Erro:001 - teste ok
+28/11/2025 16:53:23: (API TLS12: Iniciou upload
+28/11/2025 16:53:23: (API TLS12: Falha no upload do arquivo. Object reference not set to an instance of an object.
+28/11/2025 16:53:23: (API TLS12: função TestaAutenticacaoNoSite teste upload=False
+28/11/2025 19:53:23: (API TLS12: HttpGetFunc http://www.shotcolor.com.br/GetAtzVersion.php?exeVer=ozs8PTM/&dadoCli=NDg7OD0+Ozg5ozs9QkQ=&modCli=dWd2eGo=
+28/11/2025 19:53:23: (API TLS12: Erro:001 - teste ok
+28/11/2025 19:53:23: (API TLS12: sRetornoHttp Erro:001 - teste ok
+28/11/2025 19:53:24: (API TLS12: Iniciou upload
+28/11/2025 19:53:24: (API TLS12: Falha no upload do arquivo. Object reference not set to an instance of an object.
+28/11/2025 19:53:24: (API TLS12: função TestaAutenticacaoNoSite teste upload=False
+28/11/2025 22:53:24: (API TLS12: HttpGetFunc http://www.shotcolor.com.br/GetAtzVersion.php?exeVer=ozs8PTM/&dadoCli=NDg7OD0+Ozg5ozs9QkQ=&modCli=dWd2eGo=
+28/11/2025 22:53:24: (API TLS12: Erro:001 - teste ok
+28/11/2025 22:53:24: (API TLS12: sRetornoHttp Erro:001 - teste ok
+28/11/2025 22:53:24: (API TLS12: Iniciou upload
+28/11/2025 22:53:24: (API TLS12: Falha no upload do arquivo. Object reference not set to an instance of an object.
+28/11/2025 22:53:24: (API TLS12: função TestaAutenticacaoNoSite teste upload=False
+29/11/2025 01:53:24: (API TLS12: HttpGetFunc http://www.shotcolor.com.br/GetAtzVersion.php?exeVer=ozs8PTM/&dadoCli=NDg7OD0+Ozg5ozs9QkQ=&modCli=dWd2eGo=
+29/11/2025 01:53:24: (API TLS12: Erro:001 - teste ok
+29/11/2025 01:53:24: (API TLS12: sRetornoHttp Erro:001 - teste ok
+29/11/2025 01:53:24: (API TLS12: Iniciou upload
+29/11/2025 01:53:24: (API TLS12: Falha no upload do arquivo. Object reference not set to an instance of an object.
+29/11/2025 01:53:24: (API TLS12: função TestaAutenticacaoNoSite teste upload=False
+29/11/2025 04:53:24: (API TLS12: HttpGetFunc http://www.shotcolor.com.br/GetAtzVersion.php?exeVer=ozs8PTM/&dadoCli=NDg7OD0+Ozg5ozs9QkQ=&modCli=dWd2eGo=
+29/11/2025 04:53:24: (API TLS12: Erro:001 - teste ok
+29/11/2025 04:53:24: (API TLS12: sRetornoHttp Erro:001 - teste ok
+29/11/2025 04:53:24: (API TLS12: Iniciou upload
+29/11/2025 04:53:24: (API TLS12: Falha no upload do arquivo. Object reference not set to an instance of an object.
+29/11/2025 04:53:24: (API TLS12: função TestaAutenticacaoNoSite teste upload=False
+29/11/2025 07:53:24: (API TLS12: HttpGetFunc http://www.shotcolor.com.br/GetAtzVersion.php?exeVer=ozs8PTM/&dadoCli=NDg7OD0+Ozg5ozs9QkQ=&modCli=dWd2eGo=
+29/11/2025 07:53:24: (API TLS12: Erro:001 - teste ok
+29/11/2025 07:53:24: (API TLS12: sRetornoHttp Erro:001 - teste ok
+29/11/2025 07:53:24: (API TLS12: Iniciou upload
+29/11/2025 07:53:24: (API TLS12: Falha no upload do arquivo. Object reference not set to an instance of an object.
+29/11/2025 07:53:24: (API TLS12: função TestaAutenticacaoNoSite teste upload=False
+29/11/2025 10:53:25: (API TLS12: HttpGetFunc http://www.shotcolor.com.br/GetAtzVersion.php?exeVer=ozs8PTM/&dadoCli=NDg7OD0+Ozg5ozs9QkQ=&modCli=dWd2eGo=
+29/11/2025 10:53:25: (API TLS12: Erro:001 - teste ok
+29/11/2025 10:53:25: (API TLS12: sRetornoHttp Erro:001 - teste ok
+29/11/2025 10:53:25: (API TLS12: Iniciou upload
+29/11/2025 10:53:25: (API TLS12: Falha no upload do arquivo. Object reference not set to an instance of an object.
+29/11/2025 10:53:25: (API TLS12: função TestaAutenticacaoNoSite teste upload=False
+29/11/2025 13:53:25: (API TLS12: HttpGetFunc http://www.shotcolor.com.br/GetAtzVersion.php?exeVer=ozs8PTM/&dadoCli=NDg7OD0+Ozg5ozs9QkQ=&modCli=dWd2eGo=
+29/11/2025 13:53:25: (API TLS12: Erro:001 - teste ok
+29/11/2025 13:53:25: (API TLS12: sRetornoHttp Erro:001 - teste ok
+29/11/2025 13:53:25: (API TLS12: Iniciou upload
+29/11/2025 13:53:25: (API TLS12: Falha no upload do arquivo. Object reference not set to an instance of an object.
+29/11/2025 13:53:25: (API TLS12: função TestaAutenticacaoNoSite teste upload=False
+29/11/2025 16:53:25: (API TLS12: HttpGetFunc http://www.shotcolor.com.br/GetAtzVersion.php?exeVer=ozs8PTM/&dadoCli=NDg7OD0+Ozg5ozs9QkQ=&modCli=dWd2eGo=
+29/11/2025 16:53:25: (API TLS12: Erro:001 - teste ok
+29/11/2025 16:53:25: (API TLS12: sRetornoHttp Erro:001 - teste ok
+29/11/2025 16:53:25: (API TLS12: Iniciou upload
+29/11/2025 16:53:25: (API TLS12: Falha no upload do arquivo. Object reference not set to an instance of an object.
+29/11/2025 16:53:25: (API TLS12: função TestaAutenticacaoNoSite teste upload=False
+29/11/2025 19:53:25: (API TLS12: HttpGetFunc http://www.shotcolor.com.br/GetAtzVersion.php?exeVer=ozs8PTM/&dadoCli=NDg7OD0+Ozg5ozs9QkQ=&modCli=dWd2eGo=
+29/11/2025 19:53:25: (API TLS12: Erro:001 - teste ok
+29/11/2025 19:53:25: (API TLS12: sRetornoHttp Erro:001 - teste ok
+29/11/2025 19:53:25: (API TLS12: Iniciou upload
+29/11/2025 19:53:25: (API TLS12: Falha no upload do arquivo. Object reference not set to an instance of an object.
+29/11/2025 19:53:25: (API TLS12: função TestaAutenticacaoNoSite teste upload=False
+29/11/2025 22:53:25: (API TLS12: HttpGetFunc http://www.shotcolor.com.br/GetAtzVersion.php?exeVer=ozs8PTM/&dadoCli=NDg7OD0+Ozg5ozs9QkQ=&modCli=dWd2eGo=
+29/11/2025 22:53:26: (API TLS12: Erro:001 - teste ok
+29/11/2025 22:53:26: (API TLS12: sRetornoHttp Erro:001 - teste ok
+29/11/2025 22:53:26: (API TLS12: Iniciou upload
+29/11/2025 22:53:26: (API TLS12: Falha no upload do arquivo. Object reference not set to an instance of an object.
+29/11/2025 22:53:26: (API TLS12: função TestaAutenticacaoNoSite teste upload=False
+30/11/2025 01:53:26: (API TLS12: HttpGetFunc http://www.shotcolor.com.br/GetAtzVersion.php?exeVer=ozs8PTM/&dadoCli=NDg7OD0+Ozg5ozs9QkQ=&modCli=dWd2eGo=
+30/11/2025 01:53:26: (API TLS12: Erro:001 - teste ok
+30/11/2025 01:53:26: (API TLS12: sRetornoHttp Erro:001 - teste ok
+30/11/2025 01:53:26: (API TLS12: Iniciou upload
+30/11/2025 01:53:26: (API TLS12: Falha no upload do arquivo. Object reference not set to an instance of an object.
+30/11/2025 01:53:26: (API TLS12: função TestaAutenticacaoNoSite teste upload=False
+30/11/2025 04:53:26: (API TLS12: HttpGetFunc http://www.shotcolor.com.br/GetAtzVersion.php?exeVer=ozs8PTM/&dadoCli=NDg7OD0+Ozg5ozs9QkQ=&modCli=dWd2eGo=
+30/11/2025 04:53:26: (API TLS12: Erro:001 - teste ok
+30/11/2025 04:53:26: (API TLS12: sRetornoHttp Erro:001 - teste ok
+30/11/2025 04:53:26: (API TLS12: Iniciou upload
+30/11/2025 04:53:26: (API TLS12: Falha no upload do arquivo. Object reference not set to an instance of an object.
+30/11/2025 04:53:26: (API TLS12: função TestaAutenticacaoNoSite teste upload=False
+30/11/2025 07:53:26: (API TLS12: HttpGetFunc http://www.shotcolor.com.br/GetAtzVersion.php?exeVer=ozs8PTM/&dadoCli=NDg7OD0+Ozg5ozs9QkQ=&modCli=dWd2eGo=
+30/11/2025 07:53:26: (API TLS12: Erro:001 - teste ok
+30/11/2025 07:53:26: (API TLS12: sRetornoHttp Erro:001 - teste ok
+30/11/2025 07:53:26: (API TLS12: Iniciou upload
+30/11/2025 07:53:26: (API TLS12: Falha no upload do arquivo. Object reference not set to an instance of an object.
+30/11/2025 07:53:26: (API TLS12: função TestaAutenticacaoNoSite teste upload=False
+30/11/2025 10:53:26: (API TLS12: HttpGetFunc http://www.shotcolor.com.br/GetAtzVersion.php?exeVer=ozs8PTM/&dadoCli=NDg7OD0+Ozg5ozs9QkQ=&modCli=dWd2eGo=
+30/11/2025 10:53:26: (API TLS12: Erro:001 - teste ok
+30/11/2025 10:53:26: (API TLS12: sRetornoHttp Erro:001 - teste ok
+30/11/2025 10:53:26: (API TLS12: Iniciou upload
+30/11/2025 10:53:26: (API TLS12: Falha no upload do arquivo. Object reference not set to an instance of an object.
+30/11/2025 10:53:26: (API TLS12: função TestaAutenticacaoNoSite teste upload=False
+30/11/2025 13:53:27: (API TLS12: HttpGetFunc http://www.shotcolor.com.br/GetAtzVersion.php?exeVer=ozs8PTM/&dadoCli=NDg7OD0+Ozg5ozs9QkQ=&modCli=dWd2eGo=
+30/11/2025 13:53:27: (API TLS12: Erro:001 - teste ok
+30/11/2025 13:53:27: (API TLS12: sRetornoHttp Erro:001 - teste ok
+30/11/2025 13:53:27: (API TLS12: Iniciou upload
+30/11/2025 13:53:27: (API TLS12: Falha no upload do arquivo. Object reference not set to an instance of an object.
+30/11/2025 13:53:27: (API TLS12: função TestaAutenticacaoNoSite teste upload=False
+30/11/2025 16:53:27: (API TLS12: HttpGetFunc http://www.shotcolor.com.br/GetAtzVersion.php?exeVer=ozs8PTM/&dadoCli=NDg7OD0+Ozg5ozs9QkQ=&modCli=dWd2eGo=
+30/11/2025 16:53:27: (API TLS12: Erro:001 - teste ok
+30/11/2025 16:53:27: (API TLS12: sRetornoHttp Erro:001 - teste ok
+30/11/2025 16:53:27: (API TLS12: Iniciou upload
+30/11/2025 16:53:27: (API TLS12: Falha no upload do arquivo. Object reference not set to an instance of an object.
+30/11/2025 16:53:27: (API TLS12: função TestaAutenticacaoNoSite teste upload=False
+30/11/2025 19:53:27: (API TLS12: HttpGetFunc http://www.shotcolor.com.br/GetAtzVersion.php?exeVer=ozs8PTM/&dadoCli=NDg7OD0+Ozg5ozs9QkQ=&modCli=dWd2eGo=
+30/11/2025 19:53:27: (API TLS12: Erro:001 - teste ok
+30/11/2025 19:53:27: (API TLS12: sRetornoHttp Erro:001 - teste ok
+30/11/2025 19:53:27: (API TLS12: Iniciou upload
+30/11/2025 19:53:27: (API TLS12: Falha no upload do arquivo. Object reference not set to an instance of an object.
+30/11/2025 19:53:27: (API TLS12: função TestaAutenticacaoNoSite teste upload=False
+30/11/2025 22:53:27: (API TLS12: HttpGetFunc http://www.shotcolor.com.br/GetAtzVersion.php?exeVer=ozs8PTM/&dadoCli=NDg7OD0+Ozg5ozs9QkQ=&modCli=dWd2eGo=
+30/11/2025 22:53:27: (API TLS12: Erro:001 - teste ok
+30/11/2025 22:53:27: (API TLS12: sRetornoHttp Erro:001 - teste ok
+30/11/2025 22:53:27: (API TLS12: Iniciou upload
+30/11/2025 22:53:27: (API TLS12: Falha no upload do arquivo. Object reference not set to an instance of an object.
+30/11/2025 22:53:27: (API TLS12: função TestaAutenticacaoNoSite teste upload=False

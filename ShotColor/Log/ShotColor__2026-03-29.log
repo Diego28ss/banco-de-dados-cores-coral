@@ -1,0 +1,662 @@
+
+
+*******************************************************
+29/03/2026 08:23:07: função internetconectada variavel lSite_InternetConectada=True
+29/03/2026 08:23:07: HttpGetFunc http://www.shotcolor.com.br/GetAtzVersion.php?exeVer=ozs8PTM/&dadoCli=NDg7OD0+Ozg5ozs9QkQ=&modCli=dWd2eGo=
+29/03/2026 08:23:07: HttpGetStrings
+29/03/2026 08:23:07: Erro:001 - teste ok
+
+29/03/2026 08:23:07: sRetornoHttp Erro:001 - teste ok
+
+29/03/2026 08:23:07: ReadyState=1 READYSTATE_INTERACTIVE3
+29/03/2026 08:23:08: ReadyState=1 READYSTATE_INTERACTIVE3
+29/03/2026 08:23:09: 
+<BODY>Object reference not set to an instance of an object.</BODY>
+29/03/2026 08:23:09: função TestaAutenticacaoNoSite teste upload variavel lSite_InternetConectada=False
+29/03/2026 08:23:10: ValidaCNPJ
+29/03/2026 08:23:10: MID
+29/03/2026 08:23:10: VerificaNecessidadeAtualiacao
+29/03/2026 08:23:32: CANS.DBF do AC10000 copiado 14
+29/03/2026 08:23:32: CANS.NTX do AC10000 copiado 14
+29/03/2026 08:23:32: CANS_NOM.NTX do AC10000 copiado 14
+29/03/2026 08:25:29: Dosagem solicitada: 5915
+29/03/2026 08:25:29: Dosando máquina automática...
+29/03/2026 08:25:29: Verificando quantidade de corantes...
+29/03/2026 08:25:29: Carregando parâmetros da plataforma e string da fórmula...
+29/03/2026 08:25:29: Ajustando altura da plataforma para a colocação da embalagem...
+29/03/2026 08:25:29: SetTableHeight: 100
+29/03/2026 08:25:29: Aguardando confirmação da dosagem...
+29/03/2026 08:25:29: Pedido da dosagem confirmada!
+29/03/2026 08:25:38: Dosagem válida: 5915
+29/03/2026 08:25:38: Ajustando altura da plataforma para a dosagem...
+29/03/2026 08:25:38: SetTableHeight: 50
+29/03/2026 08:25:38: Verificando a presença da embalagem...
+29/03/2026 08:25:38: GetStatus.
+29/03/2026 08:25:38: StatusCanPresent.
+29/03/2026 08:25:38: Executando comando de dosagem...
+29/03/2026 08:25:38: CorobDriver.exe não está em execução. Dosagem interrompida
+29/03/2026 08:25:38: Exception principal:Errodosagem=0
+29/03/2026 08:25:38: Exception principal:bloco do erro Dif=0 Errodosagem=0
+29/03/2026 08:25:38: Dosagem interrompida
+Motivo:Access violation at address 00000000. Read of address 00000000
+29/03/2026 08:25:42: Dosagem solicitada: 5915
+29/03/2026 08:25:42: Dosando máquina automática...
+29/03/2026 08:25:42: Verificando quantidade de corantes...
+29/03/2026 08:25:42: Carregando parâmetros da plataforma e string da fórmula...
+29/03/2026 08:25:42: Ajustando altura da plataforma para a colocação da embalagem...
+29/03/2026 08:25:42: SetTableHeight: 100
+29/03/2026 08:25:42: Aguardando confirmação da dosagem...
+29/03/2026 08:25:43: Pedido da dosagem confirmada!
+29/03/2026 08:25:48: Dosagem válida: 5915
+29/03/2026 08:25:48: Ajustando altura da plataforma para a dosagem...
+29/03/2026 08:25:48: SetTableHeight: 50
+29/03/2026 08:25:48: Verificando a presença da embalagem...
+29/03/2026 08:25:48: GetStatus.
+29/03/2026 08:25:48: StatusCanPresent.
+29/03/2026 08:25:48: Executando comando de dosagem...
+29/03/2026 08:25:48: CorobDriver.exe não está em execução. Dosagem interrompida
+29/03/2026 08:25:48: Exception principal:Errodosagem=0
+29/03/2026 08:25:48: Exception principal:bloco do erro Dif=0 Errodosagem=0
+29/03/2026 08:25:48: Dosagem interrompida
+Motivo:Access violation at address 00000000. Read of address 00000000
+29/03/2026 08:25:56: Finalizando a máquina.
+
+
+*******************************************************
+29/03/2026 08:25:59: função internetconectada variavel lSite_InternetConectada=True
+29/03/2026 08:25:59: HttpGetFunc http://www.shotcolor.com.br/GetAtzVersion.php?exeVer=ozs8PTM/&dadoCli=NDg7OD0+Ozg5ozs9QkQ=&modCli=dWd2eGo=
+29/03/2026 08:25:59: HttpGetStrings
+29/03/2026 08:25:59: Erro:001 - teste ok
+
+29/03/2026 08:25:59: sRetornoHttp Erro:001 - teste ok
+
+29/03/2026 08:25:59: ReadyState=1 READYSTATE_INTERACTIVE3
+29/03/2026 08:26:00: ReadyState=1 READYSTATE_INTERACTIVE3
+29/03/2026 08:26:01: 
+<BODY>Object reference not set to an instance of an object.</BODY>
+29/03/2026 08:26:01: função TestaAutenticacaoNoSite teste upload variavel lSite_InternetConectada=False
+29/03/2026 08:26:02: ValidaCNPJ
+29/03/2026 08:26:02: MID
+29/03/2026 08:26:02: VerificaNecessidadeAtualiacao
+29/03/2026 08:26:10: CANS.DBF do AC10000 copiado 14
+29/03/2026 08:26:10: CANS.NTX do AC10000 copiado 14
+29/03/2026 08:26:10: CANS_NOM.NTX do AC10000 copiado 14
+29/03/2026 08:27:12: Dosagem solicitada: 5915
+29/03/2026 08:27:12: Dosando máquina automática...
+29/03/2026 08:27:12: Verificando quantidade de corantes...
+29/03/2026 08:27:12: Carregando parâmetros da plataforma e string da fórmula...
+29/03/2026 08:27:12: Ajustando altura da plataforma para a colocação da embalagem...
+29/03/2026 08:27:12: SetTableHeight: 100
+29/03/2026 08:27:12: Aguardando confirmação da dosagem...
+29/03/2026 08:27:13: Pedido da dosagem confirmada!
+29/03/2026 08:27:17: Dosagem válida: 5915
+29/03/2026 08:27:17: Ajustando altura da plataforma para a dosagem...
+29/03/2026 08:27:17: SetTableHeight: 50
+29/03/2026 08:27:17: Verificando a presença da embalagem...
+29/03/2026 08:27:17: GetStatus.
+29/03/2026 08:27:17: StatusCanPresent.
+29/03/2026 08:27:17: Executando comando de dosagem...
+29/03/2026 08:27:17: 4000
+29/03/2026 08:27:17: 4000
+29/03/2026 08:27:17: 4000
+29/03/2026 08:27:17: 4000
+29/03/2026 08:27:17: 4000
+29/03/2026 08:27:17: 4000
+29/03/2026 08:27:17: 4000
+29/03/2026 08:27:17: 4000
+29/03/2026 08:27:17: 4000
+29/03/2026 08:27:17: 4000
+29/03/2026 08:27:17: 4000
+29/03/2026 08:27:17: 4000
+29/03/2026 08:27:17: c:\shotcolor\formulacorob\formula.dat
+29/03/2026 08:27:17: 11,8.10,7,1.20,1,1.00,10,0.30
+29/03/2026 08:27:17: Localizada embalagem     1
+29/03/2026 08:27:17: Salvou fórmula em c:\shotcolor\formulacorob\formula.dat
+29/03/2026 08:27:17: Vai Executar CDSend.exe
+29/03/2026 08:27:18: CDSend.exe executado
+29/03/2026 08:27:18: Abre Confirmação
+29/03/2026 08:27:19: Aguardando comando OK do Usuário no CorobDriver. Checando C:\wuser\corobdriver\formula.bak (1 segundo)...
+29/03/2026 08:27:20: Aguardando comando OK do Usuário no CorobDriver. Checando C:\wuser\corobdriver\formula.bak (1 segundo)...
+29/03/2026 08:27:21: Aguardando comando OK do Usuário no CorobDriver. Checando C:\wuser\corobdriver\formula.bak (1 segundo)...
+29/03/2026 08:27:22: Aguardando comando OK do Usuário no CorobDriver. Checando C:\wuser\corobdriver\formula.bak (1 segundo)...
+29/03/2026 08:27:23: Aguardando comando OK do Usuário no CorobDriver. Checando C:\wuser\corobdriver\formula.bak (1 segundo)...
+29/03/2026 08:27:24: Aguardando comando OK do Usuário no CorobDriver. Checando C:\wuser\corobdriver\formula.bak (1 segundo)...
+29/03/2026 08:27:25: Aguardando comando OK do Usuário no CorobDriver. Checando C:\wuser\corobdriver\formula.bak (1 segundo)...
+29/03/2026 08:27:25: Minimiza CorobDriver
+29/03/2026 08:27:25: Exception principal:Errodosagem=-1
+29/03/2026 08:27:25: Exception principal:bloco do erro Dif=0 Errodosagem=-1
+29/03/2026 08:27:25: Dosagem interrompida
+Motivo:CorobDriver.exe não está em execução ou
+dosagem sem resposta ou
+operação cancelada pelo usuário
+29/03/2026 08:27:32: Dosagem solicitada: 5915
+29/03/2026 08:27:32: Dosando máquina automática...
+29/03/2026 08:27:32: Verificando quantidade de corantes...
+29/03/2026 08:27:32: Carregando parâmetros da plataforma e string da fórmula...
+29/03/2026 08:27:32: Ajustando altura da plataforma para a colocação da embalagem...
+29/03/2026 08:27:32: SetTableHeight: 100
+29/03/2026 08:27:32: Aguardando confirmação da dosagem...
+29/03/2026 08:27:33: Pedido da dosagem confirmada!
+29/03/2026 08:27:37: Dosagem válida: 5915
+29/03/2026 08:27:37: Ajustando altura da plataforma para a dosagem...
+29/03/2026 08:27:37: SetTableHeight: 50
+29/03/2026 08:27:37: Verificando a presença da embalagem...
+29/03/2026 08:27:37: GetStatus.
+29/03/2026 08:27:37: StatusCanPresent.
+29/03/2026 08:27:37: Executando comando de dosagem...
+29/03/2026 08:27:37: CorobDriver.exe não está em execução. Dosagem interrompida
+29/03/2026 08:27:37: Exception principal:Errodosagem=0
+29/03/2026 08:27:37: Exception principal:bloco do erro Dif=0 Errodosagem=0
+29/03/2026 08:27:37: Dosagem interrompida
+Motivo:Access violation at address 00000000. Read of address 00000000
+29/03/2026 08:28:05: Dosagem solicitada: 5916
+29/03/2026 08:28:05: Dosando máquina automática...
+29/03/2026 08:28:05: Verificando quantidade de corantes...
+29/03/2026 08:28:05: Carregando parâmetros da plataforma e string da fórmula...
+29/03/2026 08:28:05: Ajustando altura da plataforma para a colocação da embalagem...
+29/03/2026 08:28:05: SetTableHeight: 100
+29/03/2026 08:28:05: Aguardando confirmação da dosagem...
+29/03/2026 08:28:07: Pedido da dosagem confirmada!
+29/03/2026 08:28:11: Dosagem válida: 5916
+29/03/2026 08:28:11: Ajustando altura da plataforma para a dosagem...
+29/03/2026 08:28:11: SetTableHeight: 50
+29/03/2026 08:28:11: Verificando a presença da embalagem...
+29/03/2026 08:28:11: GetStatus.
+29/03/2026 08:28:11: StatusCanPresent.
+29/03/2026 08:28:11: Executando comando de dosagem...
+29/03/2026 08:28:11: CorobDriver.exe não está em execução. Dosagem interrompida
+29/03/2026 08:28:11: Exception principal:Errodosagem=0
+29/03/2026 08:28:11: Exception principal:bloco do erro Dif=0 Errodosagem=0
+29/03/2026 08:28:11: Dosagem interrompida
+Motivo:Access violation at address 00000000. Read of address 00000000
+29/03/2026 08:28:40: Dosagem solicitada: 5917
+29/03/2026 08:28:40: Dosando máquina automática...
+29/03/2026 08:28:40: Verificando quantidade de corantes...
+29/03/2026 08:28:40: Carregando parâmetros da plataforma e string da fórmula...
+29/03/2026 08:28:40: Ajustando altura da plataforma para a colocação da embalagem...
+29/03/2026 08:28:40: SetTableHeight: 100
+29/03/2026 08:28:40: Aguardando confirmação da dosagem...
+29/03/2026 08:28:42: Pedido da dosagem confirmada!
+29/03/2026 08:28:46: Dosagem válida: 5917
+29/03/2026 08:28:46: Ajustando altura da plataforma para a dosagem...
+29/03/2026 08:28:46: SetTableHeight: 50
+29/03/2026 08:28:46: Verificando a presença da embalagem...
+29/03/2026 08:28:46: GetStatus.
+29/03/2026 08:28:46: StatusCanPresent.
+29/03/2026 08:28:46: Executando comando de dosagem...
+29/03/2026 08:28:46: CorobDriver.exe não está em execução. Dosagem interrompida
+29/03/2026 08:28:46: Exception principal:Errodosagem=0
+29/03/2026 08:28:46: Exception principal:bloco do erro Dif=0 Errodosagem=0
+29/03/2026 08:28:46: Dosagem interrompida
+Motivo:Invalid variant operation
+29/03/2026 08:28:51: Dosagem solicitada: 5917
+29/03/2026 08:28:51: Dosando máquina automática...
+29/03/2026 08:28:52: Verificando quantidade de corantes...
+29/03/2026 08:28:52: Carregando parâmetros da plataforma e string da fórmula...
+29/03/2026 08:28:52: Ajustando altura da plataforma para a colocação da embalagem...
+29/03/2026 08:28:52: SetTableHeight: 100
+29/03/2026 08:28:52: Aguardando confirmação da dosagem...
+29/03/2026 08:28:53: Pedido da dosagem confirmada!
+29/03/2026 08:28:58: Dosagem válida: 5917
+29/03/2026 08:28:58: Ajustando altura da plataforma para a dosagem...
+29/03/2026 08:28:58: SetTableHeight: 50
+29/03/2026 08:28:58: Verificando a presença da embalagem...
+29/03/2026 08:28:58: GetStatus.
+29/03/2026 08:28:58: StatusCanPresent.
+29/03/2026 08:28:58: Executando comando de dosagem...
+29/03/2026 08:28:58: CorobDriver.exe não está em execução. Dosagem interrompida
+29/03/2026 08:28:58: Exception principal:Errodosagem=0
+29/03/2026 08:28:58: Exception principal:bloco do erro Dif=0 Errodosagem=0
+29/03/2026 08:28:58: Dosagem interrompida
+Motivo:Access violation at address 7265567A. Read of address 7265567A
+29/03/2026 08:29:16: CANS.DBF do AC10000 copiado 14
+29/03/2026 08:29:16: CANS.NTX do AC10000 copiado 14
+29/03/2026 08:29:16: CANS_NOM.NTX do AC10000 copiado 14
+29/03/2026 08:30:01: Dosagem solicitada: 5917
+29/03/2026 08:30:01: Dosando máquina automática...
+29/03/2026 08:30:01: Verificando quantidade de corantes...
+29/03/2026 08:30:01: Carregando parâmetros da plataforma e string da fórmula...
+29/03/2026 08:30:01: Ajustando altura da plataforma para a colocação da embalagem...
+29/03/2026 08:30:01: SetTableHeight: 100
+29/03/2026 08:30:01: Aguardando confirmação da dosagem...
+29/03/2026 08:30:02: Pedido da dosagem confirmada!
+29/03/2026 08:30:08: Dosagem válida: 5917
+29/03/2026 08:30:08: Ajustando altura da plataforma para a dosagem...
+29/03/2026 08:30:08: SetTableHeight: 50
+29/03/2026 08:30:08: Verificando a presença da embalagem...
+29/03/2026 08:30:08: GetStatus.
+29/03/2026 08:30:08: StatusCanPresent.
+29/03/2026 08:30:08: Executando comando de dosagem...
+29/03/2026 08:30:08: 4000
+29/03/2026 08:30:08: 4000
+29/03/2026 08:30:08: 4000
+29/03/2026 08:30:08: 4000
+29/03/2026 08:30:08: 4000
+29/03/2026 08:30:08: 4000
+29/03/2026 08:30:08: 4000
+29/03/2026 08:30:08: 4000
+29/03/2026 08:30:08: 4000
+29/03/2026 08:30:08: 4000
+29/03/2026 08:30:08: 4000
+29/03/2026 08:30:08: 4000
+29/03/2026 08:30:08: c:\shotcolor\formulacorob\formula.dat
+29/03/2026 08:30:08: 11,3.60
+29/03/2026 08:30:08: Localizada embalagem     1
+29/03/2026 08:30:08: Salvou fórmula em c:\shotcolor\formulacorob\formula.dat
+29/03/2026 08:30:08: Vai Executar CDSend.exe
+29/03/2026 08:30:08: CDSend.exe executado
+29/03/2026 08:30:08: Abre Confirmação
+29/03/2026 08:30:09: Aguardando comando OK do Usuário no CorobDriver. Checando C:\wuser\corobdriver\formula.bak (1 segundo)...
+29/03/2026 08:30:10: Aguardando comando OK do Usuário no CorobDriver. Checando C:\wuser\corobdriver\formula.bak (1 segundo)...
+29/03/2026 08:30:11: Aguardando comando OK do Usuário no CorobDriver. Checando C:\wuser\corobdriver\formula.bak (1 segundo)...
+29/03/2026 08:30:12: Aguardando comando OK do Usuário no CorobDriver. Checando C:\wuser\corobdriver\formula.bak (1 segundo)...
+29/03/2026 08:30:13: Aguardando comando OK do Usuário no CorobDriver. Checando C:\wuser\corobdriver\formula.bak (1 segundo)...
+29/03/2026 08:30:14: Aguardando comando OK do Usuário no CorobDriver. Checando C:\wuser\corobdriver\formula.bak (1 segundo)...
+29/03/2026 08:30:15: Aguardando comando OK do Usuário no CorobDriver. Checando C:\wuser\corobdriver\formula.bak (1 segundo)...
+29/03/2026 08:30:16: Aguardando comando OK do Usuário no CorobDriver. Checando C:\wuser\corobdriver\formula.bak (1 segundo)...
+29/03/2026 08:30:17: Aguardando comando OK do Usuário no CorobDriver. Checando C:\wuser\corobdriver\formula.bak (1 segundo)...
+29/03/2026 08:30:18: Aguardando comando OK do Usuário no CorobDriver. Checando C:\wuser\corobdriver\formula.bak (1 segundo)...
+29/03/2026 08:30:18: Minimiza CorobDriver
+29/03/2026 08:30:18: Exception principal:Errodosagem=-1
+29/03/2026 08:30:18: Exception principal:bloco do erro Dif=0 Errodosagem=-1
+29/03/2026 08:30:18: Dosagem interrompida
+Motivo:CorobDriver.exe não está em execução ou
+dosagem sem resposta ou
+operação cancelada pelo usuário
+29/03/2026 08:30:23: Dosagem solicitada: 5917
+29/03/2026 08:30:23: Dosando máquina automática...
+29/03/2026 08:30:23: Verificando quantidade de corantes...
+29/03/2026 08:30:23: Carregando parâmetros da plataforma e string da fórmula...
+29/03/2026 08:30:23: Ajustando altura da plataforma para a colocação da embalagem...
+29/03/2026 08:30:23: SetTableHeight: 100
+29/03/2026 08:30:23: Aguardando confirmação da dosagem...
+29/03/2026 08:30:24: Pedido da dosagem confirmada!
+29/03/2026 08:30:28: Dosagem válida: 5917
+29/03/2026 08:30:28: Ajustando altura da plataforma para a dosagem...
+29/03/2026 08:30:28: SetTableHeight: 50
+29/03/2026 08:30:28: Verificando a presença da embalagem...
+29/03/2026 08:30:28: GetStatus.
+29/03/2026 08:30:28: StatusCanPresent.
+29/03/2026 08:30:28: Executando comando de dosagem...
+29/03/2026 08:30:28: 4000
+29/03/2026 08:30:28: 4000
+29/03/2026 08:30:28: 4000
+29/03/2026 08:30:28: 4000
+29/03/2026 08:30:28: 4000
+29/03/2026 08:30:28: 4000
+29/03/2026 08:30:28: 4000
+29/03/2026 08:30:28: 4000
+29/03/2026 08:30:28: 4000
+29/03/2026 08:30:28: 4000
+29/03/2026 08:30:28: 4000
+29/03/2026 08:30:28: 4000
+29/03/2026 08:30:28: c:\shotcolor\formulacorob\formula.dat
+29/03/2026 08:30:28: 11,3.60
+29/03/2026 08:30:28: Localizada embalagem     1
+29/03/2026 08:30:28: Salvou fórmula em c:\shotcolor\formulacorob\formula.dat
+29/03/2026 08:30:28: Vai Executar CDSend.exe
+29/03/2026 08:30:28: CDSend.exe executado
+29/03/2026 08:30:28: Abre Confirmação
+29/03/2026 08:30:29: Aguardando comando OK do Usuário no CorobDriver. Checando C:\wuser\corobdriver\formula.bak (1 segundo)...
+29/03/2026 08:30:30: Aguardando comando OK do Usuário no CorobDriver. Checando C:\wuser\corobdriver\formula.bak (1 segundo)...
+29/03/2026 08:30:31: Aguardando comando OK do Usuário no CorobDriver. Checando C:\wuser\corobdriver\formula.bak (1 segundo)...
+29/03/2026 08:30:32: Aguardando comando OK do Usuário no CorobDriver. Checando C:\wuser\corobdriver\formula.bak (1 segundo)...
+29/03/2026 08:30:33: Aguardando comando OK do Usuário no CorobDriver. Checando C:\wuser\corobdriver\formula.bak (1 segundo)...
+29/03/2026 08:30:34: Aguardando comando OK do Usuário no CorobDriver. Checando C:\wuser\corobdriver\formula.bak (1 segundo)...
+29/03/2026 08:30:35: Aguardando comando OK do Usuário no CorobDriver. Checando C:\wuser\corobdriver\formula.bak (1 segundo)...
+29/03/2026 08:30:36: Aguardando comando OK do Usuário no CorobDriver. Checando C:\wuser\corobdriver\formula.bak (1 segundo)...
+29/03/2026 08:30:37: Aguardando comando OK do Usuário no CorobDriver. Checando C:\wuser\corobdriver\formula.bak (1 segundo)...
+29/03/2026 08:30:38: Aguardando comando OK do Usuário no CorobDriver. Checando C:\wuser\corobdriver\formula.bak (1 segundo)...
+29/03/2026 08:30:39: Aguardando comando OK do Usuário no CorobDriver. Checando C:\wuser\corobdriver\formula.bak (1 segundo)...
+29/03/2026 08:30:40: Aguardando comando OK do Usuário no CorobDriver. Checando C:\wuser\corobdriver\formula.bak (1 segundo)...
+29/03/2026 08:30:41: Aguardando comando OK do Usuário no CorobDriver. Checando C:\wuser\corobdriver\formula.bak (1 segundo)...
+29/03/2026 08:30:42: Aguardando comando OK do Usuário no CorobDriver. Checando C:\wuser\corobdriver\formula.bak (1 segundo)...
+29/03/2026 08:30:43: Aguardando comando OK do Usuário no CorobDriver. Checando C:\wuser\corobdriver\formula.bak (1 segundo)...
+29/03/2026 08:30:44: Aguardando comando OK do Usuário no CorobDriver. Checando C:\wuser\corobdriver\formula.bak (1 segundo)...
+29/03/2026 08:30:45: Aguardando comando OK do Usuário no CorobDriver. Checando C:\wuser\corobdriver\formula.bak (1 segundo)...
+29/03/2026 08:30:46: Aguardando comando OK do Usuário no CorobDriver. Checando C:\wuser\corobdriver\formula.bak (1 segundo)...
+29/03/2026 08:30:49: Aguardando comando OK do Usuário no CorobDriver. Checando C:\wuser\corobdriver\formula.bak (1 segundo)...
+29/03/2026 08:30:50: Aguardando comando OK do Usuário no CorobDriver. Checando C:\wuser\corobdriver\formula.bak (1 segundo)...
+29/03/2026 08:30:52: Aguardando comando OK do Usuário no CorobDriver. Checando C:\wuser\corobdriver\formula.bak (1 segundo)...
+29/03/2026 08:30:53: Aguardando comando OK do Usuário no CorobDriver. Checando C:\wuser\corobdriver\formula.bak (1 segundo)...
+29/03/2026 08:30:54: Aguardando comando OK do Usuário no CorobDriver. Checando C:\wuser\corobdriver\formula.bak (1 segundo)...
+29/03/2026 08:30:54: Minimiza CorobDriver
+29/03/2026 08:30:54: Exception principal:Errodosagem=-1
+29/03/2026 08:30:54: Exception principal:bloco do erro Dif=0 Errodosagem=-1
+29/03/2026 08:30:54: Dosagem interrompida
+Motivo:CorobDriver.exe não está em execução ou
+dosagem sem resposta ou
+operação cancelada pelo usuário
+29/03/2026 08:30:59: Finalizando a máquina.
+
+
+*******************************************************
+29/03/2026 08:31:02: função internetconectada variavel lSite_InternetConectada=True
+29/03/2026 08:31:02: HttpGetFunc http://www.shotcolor.com.br/GetAtzVersion.php?exeVer=ozs8PTM/&dadoCli=NDg7OD0+Ozg5ozs9QkQ=&modCli=dWd2eGo=
+29/03/2026 08:31:02: HttpGetStrings
+29/03/2026 08:31:02: Erro:001 - teste ok
+
+29/03/2026 08:31:02: sRetornoHttp Erro:001 - teste ok
+
+29/03/2026 08:31:02: ReadyState=1 READYSTATE_INTERACTIVE3
+29/03/2026 08:31:03: ReadyState=1 READYSTATE_INTERACTIVE3
+29/03/2026 08:31:04: 
+<BODY>Object reference not set to an instance of an object.</BODY>
+29/03/2026 08:31:04: função TestaAutenticacaoNoSite teste upload variavel lSite_InternetConectada=False
+29/03/2026 08:31:05: ValidaCNPJ
+29/03/2026 08:31:05: MID
+29/03/2026 08:31:05: VerificaNecessidadeAtualiacao
+29/03/2026 08:31:13: CANS.DBF do AC10000 copiado 14
+29/03/2026 08:31:13: CANS.NTX do AC10000 copiado 14
+29/03/2026 08:31:13: CANS_NOM.NTX do AC10000 copiado 14
+29/03/2026 08:31:27: Dosagem solicitada: 5917
+29/03/2026 08:31:27: Dosando máquina automática...
+29/03/2026 08:31:27: Verificando quantidade de corantes...
+29/03/2026 08:31:27: Carregando parâmetros da plataforma e string da fórmula...
+29/03/2026 08:31:27: Ajustando altura da plataforma para a colocação da embalagem...
+29/03/2026 08:31:27: SetTableHeight: 100
+29/03/2026 08:31:27: Aguardando confirmação da dosagem...
+29/03/2026 08:31:28: Pedido da dosagem confirmada!
+29/03/2026 08:31:33: Dosagem válida: 5917
+29/03/2026 08:31:33: Ajustando altura da plataforma para a dosagem...
+29/03/2026 08:31:33: SetTableHeight: 50
+29/03/2026 08:31:33: Verificando a presença da embalagem...
+29/03/2026 08:31:33: GetStatus.
+29/03/2026 08:31:33: StatusCanPresent.
+29/03/2026 08:31:33: Executando comando de dosagem...
+29/03/2026 08:31:33: 4000
+29/03/2026 08:31:33: 4000
+29/03/2026 08:31:33: 4000
+29/03/2026 08:31:33: 4000
+29/03/2026 08:31:33: 4000
+29/03/2026 08:31:33: 4000
+29/03/2026 08:31:33: 4000
+29/03/2026 08:31:33: 4000
+29/03/2026 08:31:33: 4000
+29/03/2026 08:31:33: 4000
+29/03/2026 08:31:33: 4000
+29/03/2026 08:31:33: 4000
+29/03/2026 08:31:33: c:\shotcolor\formulacorob\formula.dat
+29/03/2026 08:31:33: 11,3.60
+29/03/2026 08:31:33: Localizada embalagem     1
+29/03/2026 08:31:33: Salvou fórmula em c:\shotcolor\formulacorob\formula.dat
+29/03/2026 08:31:33: Vai Executar CDSend.exe
+29/03/2026 08:31:33: CDSend.exe executado
+29/03/2026 08:31:33: Abre Confirmação
+29/03/2026 08:31:34: Aguardando comando OK do Usuário no CorobDriver. Checando C:\wuser\corobdriver\formula.bak (1 segundo)...
+29/03/2026 08:31:35: Aguardando comando OK do Usuário no CorobDriver. Checando C:\wuser\corobdriver\formula.bak (1 segundo)...
+29/03/2026 08:31:36: Aguardando comando OK do Usuário no CorobDriver. Checando C:\wuser\corobdriver\formula.bak (1 segundo)...
+29/03/2026 08:31:37: Aguardando comando OK do Usuário no CorobDriver. Checando C:\wuser\corobdriver\formula.bak (1 segundo)...
+29/03/2026 08:31:38: Aguardando comando OK do Usuário no CorobDriver. Checando C:\wuser\corobdriver\formula.bak (1 segundo)...
+29/03/2026 08:31:39: Aguardando comando OK do Usuário no CorobDriver. Checando C:\wuser\corobdriver\formula.bak (1 segundo)...
+29/03/2026 08:31:40: Aguardando comando OK do Usuário no CorobDriver. Checando C:\wuser\corobdriver\formula.bak (1 segundo)...
+29/03/2026 08:31:41: Aguardando comando OK do Usuário no CorobDriver. Checando C:\wuser\corobdriver\formula.bak (1 segundo)...
+29/03/2026 08:31:42: Aguardando comando OK do Usuário no CorobDriver. Checando C:\wuser\corobdriver\formula.bak (1 segundo)...
+29/03/2026 08:31:43: Aguardando comando OK do Usuário no CorobDriver. Checando C:\wuser\corobdriver\formula.bak (1 segundo)...
+29/03/2026 08:31:44: Aguardando comando OK do Usuário no CorobDriver. Checando C:\wuser\corobdriver\formula.bak (1 segundo)...
+29/03/2026 08:31:45: Aguardando comando OK do Usuário no CorobDriver. Checando C:\wuser\corobdriver\formula.bak (1 segundo)...
+29/03/2026 08:31:46: Aguardando comando OK do Usuário no CorobDriver. Checando C:\wuser\corobdriver\formula.bak (1 segundo)...
+29/03/2026 08:31:47: Aguardando comando OK do Usuário no CorobDriver. Checando C:\wuser\corobdriver\formula.bak (1 segundo)...
+29/03/2026 08:31:48: Aguardando comando OK do Usuário no CorobDriver. Checando C:\wuser\corobdriver\formula.bak (1 segundo)...
+29/03/2026 08:31:49: Aguardando comando OK do Usuário no CorobDriver. Checando C:\wuser\corobdriver\formula.bak (1 segundo)...
+29/03/2026 08:31:50: Aguardando comando OK do Usuário no CorobDriver. Checando C:\wuser\corobdriver\formula.bak (1 segundo)...
+29/03/2026 08:31:51: Aguardando comando OK do Usuário no CorobDriver. Checando C:\wuser\corobdriver\formula.bak (1 segundo)...
+29/03/2026 08:31:52: Aguardando comando OK do Usuário no CorobDriver. Checando C:\wuser\corobdriver\formula.bak (1 segundo)...
+29/03/2026 08:31:53: Aguardando comando OK do Usuário no CorobDriver. Checando C:\wuser\corobdriver\formula.bak (1 segundo)...
+29/03/2026 08:31:54: Aguardando comando OK do Usuário no CorobDriver. Checando C:\wuser\corobdriver\formula.bak (1 segundo)...
+29/03/2026 08:31:55: Aguardando comando OK do Usuário no CorobDriver. Checando C:\wuser\corobdriver\formula.bak (1 segundo)...
+29/03/2026 08:31:56: Aguardando comando OK do Usuário no CorobDriver. Checando C:\wuser\corobdriver\formula.bak (1 segundo)...
+29/03/2026 08:31:57: Aguardando comando OK do Usuário no CorobDriver. Checando C:\wuser\corobdriver\formula.bak (1 segundo)...
+29/03/2026 08:31:58: Aguardando comando OK do Usuário no CorobDriver. Checando C:\wuser\corobdriver\formula.bak (1 segundo)...
+29/03/2026 08:31:59: Aguardando comando OK do Usuário no CorobDriver. Checando C:\wuser\corobdriver\formula.bak (1 segundo)...
+29/03/2026 08:32:00: Aguardando comando OK do Usuário no CorobDriver. Checando C:\wuser\corobdriver\formula.bak (1 segundo)...
+29/03/2026 08:32:01: Aguardando comando OK do Usuário no CorobDriver. Checando C:\wuser\corobdriver\formula.bak (1 segundo)...
+29/03/2026 08:32:02: Aguardando comando OK do Usuário no CorobDriver. Checando C:\wuser\corobdriver\formula.bak (1 segundo)...
+29/03/2026 08:32:03: Aguardando comando OK do Usuário no CorobDriver. Checando C:\wuser\corobdriver\formula.bak (1 segundo)...
+29/03/2026 08:32:06: Aguardando comando OK do Usuário no CorobDriver. Checando C:\wuser\corobdriver\formula.bak (1 segundo)...
+29/03/2026 08:32:06: Minimiza CorobDriver
+29/03/2026 08:32:06: Exception principal:Errodosagem=-1
+29/03/2026 08:32:06: Exception principal:bloco do erro Dif=60 Errodosagem=-1
+29/03/2026 08:32:06: Dosagem interrompida
+Motivo:CorobDriver.exe não está em execução ou
+dosagem sem resposta ou
+operação cancelada pelo usuário
+29/03/2026 08:32:12: Finalizando a máquina.
+
+
+*******************************************************
+29/03/2026 08:37:14: função internetconectada variavel lSite_InternetConectada=True
+29/03/2026 08:37:16: HttpGetFunc http://www.shotcolor.com.br/GetAtzVersion.php?exeVer=ozs8PTM/&dadoCli=NDg7OD0+Ozg5ozs9QkQ=&modCli=dWd2eGo=
+29/03/2026 08:37:16: HttpGetStrings
+29/03/2026 08:37:16: Erro:001 - teste ok
+
+29/03/2026 08:37:16: sRetornoHttp Erro:001 - teste ok
+
+29/03/2026 08:37:17: ReadyState=1 READYSTATE_INTERACTIVE3
+29/03/2026 08:37:18: ReadyState=1 READYSTATE_INTERACTIVE3
+29/03/2026 08:37:19: 
+<BODY>Object reference not set to an instance of an object.</BODY>
+29/03/2026 08:37:19: função TestaAutenticacaoNoSite teste upload variavel lSite_InternetConectada=False
+29/03/2026 08:37:29: ValidaCNPJ
+29/03/2026 08:37:29: MID
+29/03/2026 08:37:29: VerificaNecessidadeAtualiacao
+29/03/2026 08:37:50: CANS.DBF do AC10000 copiado 14
+29/03/2026 08:37:50: CANS.NTX do AC10000 copiado 14
+29/03/2026 08:37:50: CANS_NOM.NTX do AC10000 copiado 14
+29/03/2026 08:40:47: Dosagem solicitada: 5917
+29/03/2026 08:40:47: Dosando máquina automática...
+29/03/2026 08:40:47: Verificando quantidade de corantes...
+29/03/2026 08:40:47: Carregando parâmetros da plataforma e string da fórmula...
+29/03/2026 08:40:47: Ajustando altura da plataforma para a colocação da embalagem...
+29/03/2026 08:40:47: SetTableHeight: 100
+29/03/2026 08:40:47: Aguardando confirmação da dosagem...
+29/03/2026 08:40:49: Pedido da dosagem confirmada!
+29/03/2026 08:40:54: Dosagem válida: 5917
+29/03/2026 08:40:54: Ajustando altura da plataforma para a dosagem...
+29/03/2026 08:40:54: SetTableHeight: 50
+29/03/2026 08:40:54: Verificando a presença da embalagem...
+29/03/2026 08:40:54: GetStatus.
+29/03/2026 08:40:54: StatusCanPresent.
+29/03/2026 08:40:54: Executando comando de dosagem...
+29/03/2026 08:40:54: CorobDriver.exe não está em execução. Dosagem interrompida
+29/03/2026 08:40:54: Exception principal:Errodosagem=0
+29/03/2026 08:40:54: Exception principal:bloco do erro Dif=0 Errodosagem=0
+29/03/2026 08:40:54: Dosagem interrompida
+Motivo:Access violation at address 00000000. Read of address 00000000
+29/03/2026 08:41:37: SetTableHeight: 240
+29/03/2026 08:41:38: SetTableHeight: 0
+29/03/2026 08:41:38: GetStatus.
+29/03/2026 08:41:38: StatusCanPresent.
+29/03/2026 08:41:38: CorobDriver.exe não está em execução. Dosagem interrompida
+29/03/2026 08:41:48: Finalizando a máquina.
+
+
+*******************************************************
+29/03/2026 08:41:50: função internetconectada variavel lSite_InternetConectada=True
+29/03/2026 08:41:50: HttpGetFunc http://www.shotcolor.com.br/GetAtzVersion.php?exeVer=ozs8PTM/&dadoCli=NDg7OD0+Ozg5ozs9QkQ=&modCli=dWd2eGo=
+29/03/2026 08:41:50: HttpGetStrings
+29/03/2026 08:41:50: Erro:001 - teste ok
+
+29/03/2026 08:41:50: sRetornoHttp Erro:001 - teste ok
+
+29/03/2026 08:41:51: ReadyState=1 READYSTATE_INTERACTIVE3
+29/03/2026 08:41:52: ReadyState=1 READYSTATE_INTERACTIVE3
+29/03/2026 08:41:53: 
+<BODY>Object reference not set to an instance of an object.</BODY>
+29/03/2026 08:41:53: função TestaAutenticacaoNoSite teste upload variavel lSite_InternetConectada=False
+29/03/2026 08:41:53: ValidaCNPJ
+29/03/2026 08:41:53: MID
+29/03/2026 08:41:53: VerificaNecessidadeAtualiacao
+29/03/2026 08:42:06: CANS.DBF do AC10000 copiado 14
+29/03/2026 08:42:06: CANS.NTX do AC10000 copiado 14
+29/03/2026 08:42:06: CANS_NOM.NTX do AC10000 copiado 14
+29/03/2026 08:43:53: SetTableHeight: 240
+29/03/2026 08:43:55: SetTableHeight: 0
+29/03/2026 08:43:55: GetStatus.
+29/03/2026 08:43:55: StatusCanPresent.
+29/03/2026 08:43:55: CorobDriver.exe não está em execução. Dosagem interrompida
+29/03/2026 08:44:33: CANS.DBF do AC10000 copiado 14
+29/03/2026 08:44:33: CANS.NTX do AC10000 copiado 14
+29/03/2026 08:44:33: CANS_NOM.NTX do AC10000 copiado 14
+29/03/2026 08:46:12: SetTableHeight: 240
+29/03/2026 08:46:14: SetTableHeight: 0
+29/03/2026 08:46:14: GetStatus.
+29/03/2026 08:46:14: StatusCanPresent.
+29/03/2026 08:46:14: 4000
+29/03/2026 08:46:14: 4000
+29/03/2026 08:46:14: 4000
+29/03/2026 08:46:14: 4000
+29/03/2026 08:46:14: 4000
+29/03/2026 08:46:14: 4000
+29/03/2026 08:46:14: 4000
+29/03/2026 08:46:14: 4000
+29/03/2026 08:46:14: 4000
+29/03/2026 08:46:14: 4000
+29/03/2026 08:46:14: 4000
+29/03/2026 08:46:14: 4000
+29/03/2026 08:46:14: c:\shotcolor\formulacorob\formula.dat
+29/03/2026 08:46:14: 5,10.00
+29/03/2026 08:46:14: Localizada embalagem     1
+29/03/2026 08:46:14: Salvou fórmula em c:\shotcolor\formulacorob\formula.dat
+29/03/2026 08:46:14: Vai Executar CDSend.exe
+29/03/2026 08:46:14: CDSend.exe executado
+29/03/2026 08:46:14: Abre Confirmação
+29/03/2026 08:46:16: Aguardando comando OK do Usuário no CorobDriver. Checando C:\wuser\corobdriver\formula.bak (1 segundo)...
+29/03/2026 08:46:17: Aguardando comando OK do Usuário no CorobDriver. Checando C:\wuser\corobdriver\formula.bak (1 segundo)...
+29/03/2026 08:46:18: Aguardando comando OK do Usuário no CorobDriver. Checando C:\wuser\corobdriver\formula.bak (1 segundo)...
+29/03/2026 08:46:19: Aguardando comando OK do Usuário no CorobDriver. Checando C:\wuser\corobdriver\formula.bak (1 segundo)...
+29/03/2026 08:46:20: Aguardando comando OK do Usuário no CorobDriver. Checando C:\wuser\corobdriver\formula.bak (1 segundo)...
+29/03/2026 08:46:21: Aguardando comando OK do Usuário no CorobDriver. Checando C:\wuser\corobdriver\formula.bak (1 segundo)...
+29/03/2026 08:46:22: Aguardando comando OK do Usuário no CorobDriver. Checando C:\wuser\corobdriver\formula.bak (1 segundo)...
+29/03/2026 08:46:23: Aguardando comando OK do Usuário no CorobDriver. Checando C:\wuser\corobdriver\formula.bak (1 segundo)...
+29/03/2026 08:46:23: Minimiza CorobDriver
+29/03/2026 08:46:47: Dosagem solicitada: 5918
+29/03/2026 08:46:47: Dosando máquina automática...
+29/03/2026 08:46:47: Verificando quantidade de corantes...
+29/03/2026 08:46:47: Carregando parâmetros da plataforma e string da fórmula...
+29/03/2026 08:46:47: Ajustando altura da plataforma para a colocação da embalagem...
+29/03/2026 08:46:47: SetTableHeight: 100
+29/03/2026 08:46:47: Aguardando confirmação da dosagem...
+29/03/2026 08:46:49: Pedido da dosagem confirmada!
+29/03/2026 08:46:51: Dosagem válida: 5918
+29/03/2026 08:46:51: Ajustando altura da plataforma para a dosagem...
+29/03/2026 08:46:51: SetTableHeight: 50
+29/03/2026 08:46:51: Verificando a presença da embalagem...
+29/03/2026 08:46:51: GetStatus.
+29/03/2026 08:46:51: StatusCanPresent.
+29/03/2026 08:46:51: Executando comando de dosagem...
+29/03/2026 08:46:52: 4000
+29/03/2026 08:46:52: 4000
+29/03/2026 08:46:52: 4000
+29/03/2026 08:46:52: 4000
+29/03/2026 08:46:52: 4000
+29/03/2026 08:46:52: 4000
+29/03/2026 08:46:52: 4000
+29/03/2026 08:46:52: 4000
+29/03/2026 08:46:52: 4000
+29/03/2026 08:46:52: 4000
+29/03/2026 08:46:52: 4000
+29/03/2026 08:46:52: 4000
+29/03/2026 08:46:52: c:\shotcolor\formulacorob\formula.dat
+29/03/2026 08:46:52: 11,3.60
+29/03/2026 08:46:52: Localizada embalagem     1
+29/03/2026 08:46:52: Salvou fórmula em c:\shotcolor\formulacorob\formula.dat
+29/03/2026 08:46:52: Vai Executar CDSend.exe
+29/03/2026 08:46:52: CDSend.exe executado
+29/03/2026 08:46:52: Abre Confirmação
+29/03/2026 08:46:53: Aguardando comando OK do Usuário no CorobDriver. Checando C:\wuser\corobdriver\formula.bak (1 segundo)...
+29/03/2026 08:46:54: Aguardando comando OK do Usuário no CorobDriver. Checando C:\wuser\corobdriver\formula.bak (1 segundo)...
+29/03/2026 08:46:55: Aguardando comando OK do Usuário no CorobDriver. Checando C:\wuser\corobdriver\formula.bak (1 segundo)...
+29/03/2026 08:46:56: Aguardando comando OK do Usuário no CorobDriver. Checando C:\wuser\corobdriver\formula.bak (1 segundo)...
+29/03/2026 08:46:57: Aguardando comando OK do Usuário no CorobDriver. Checando C:\wuser\corobdriver\formula.bak (1 segundo)...
+29/03/2026 08:46:58: Aguardando comando OK do Usuário no CorobDriver. Checando C:\wuser\corobdriver\formula.bak (1 segundo)...
+29/03/2026 08:46:59: Aguardando comando OK do Usuário no CorobDriver. Checando C:\wuser\corobdriver\formula.bak (1 segundo)...
+29/03/2026 08:46:59: Minimiza CorobDriver
+29/03/2026 08:46:59: Exception principal:Errodosagem=-1
+29/03/2026 08:46:59: Exception principal:bloco do erro Dif=0 Errodosagem=-1
+29/03/2026 08:46:59: Dosagem interrompidaMotivo:CorobDriver.exe não está em execução oudosagem sem resposta ouoperação cancelada pelo usuário
+29/03/2026 11:45:50: função internetconectada variavel lSite_InternetConectada=True
+29/03/2026 11:45:50: HttpGetFunc http://www.shotcolor.com.br/GetAtzVersion.php?exeVer=ozs8PTM/&dadoCli=NDg7OD0+Ozg5ozs9QkQ=&modCli=dWd2eGo=
+29/03/2026 11:45:50: HttpGetStrings
+29/03/2026 11:45:50: Erro:001 - teste ok
+
+29/03/2026 11:45:50: sRetornoHttp Erro:001 - teste ok
+
+29/03/2026 11:45:50: HttpGetStrings
+29/03/2026 11:45:51: <!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <title>Shotcolor</title>
+  <base href="/" />
+
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <link rel="icon" type="image/x-icon" href="favicon.ico" />
+  <link href="https://fonts.googleapis.com/css?family=Roboto:300,400,500&display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/icon?family=Material+Icons" rel="stylesheet">
+<link rel="stylesheet" href="styles.d3ef18498514bff582eb.css"></head>
+<body>
+  <app-root></app-root>
+<script src="runtime-es2015.00a1d898fe9540cdfc2a.js" type="module"></script><script src="runtime-es5.00a1d898fe9540cdfc2a.js" nomodule defer></script><script src="polyfills-es5.196c0fa068e76d1cc044.js" nomodule defer></script><script src="polyfills-es2015.7d48e6b26d37d7ca52a8.js" type="module"></script><script src="main-es2015.858e06d58722e635546e.js" type="module"></script><script src="main-es5.858e06d58722e635546e.js" nomodule defer></script></body>
+</html>
+
+29/03/2026 11:45:51: Nova tentativa de registro de conexão <!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <title>Shotcolor</title>
+  <base href="/" />
+
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <link rel="icon" type="image/x-icon" href="favicon.ico" />
+  <link href="https://fonts.googleapis.com/css?family=Roboto:300,400,500&display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/icon?family=Material+Icons" rel="stylesheet">
+<link rel="stylesheet" href="styles.d3ef18498514bff582eb.css"></head>
+<body>
+  <app-root></app-root>
+<script src="runtime-es2015.00a1d898fe9540cdfc2a.js" type="module"></script><script src="runtime-es5.00a1d898fe9540cdfc2a.js" nomodule defer></script><script src="polyfills-es5.196c0fa068e76d1cc044.js" nomodule defer></script><script src="polyfills-es2015.7d48e6b26d37d7ca52a8.js" type="module"></script><script src="main-es2015.858e06d58722e635546e.js" type="module"></script><script src="main-es5.858e06d58722e635546e.js" nomodule defer></script></body>
+</html>
+
+29/03/2026 14:45:50: função internetconectada variavel lSite_InternetConectada=True
+29/03/2026 14:45:50: HttpGetFunc http://www.shotcolor.com.br/GetAtzVersion.php?exeVer=ozs8PTM/&dadoCli=NDg7OD0+Ozg5ozs9QkQ=&modCli=dWd2eGo=
+29/03/2026 14:45:50: HttpGetStrings
+29/03/2026 14:45:50: Erro:001 - teste ok
+
+29/03/2026 14:45:50: sRetornoHttp Erro:001 - teste ok
+
+29/03/2026 14:45:50: HttpGetStrings
+29/03/2026 14:45:50: <!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <title>Shotcolor</title>
+  <base href="/" />
+
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <link rel="icon" type="image/x-icon" href="favicon.ico" />
+  <link href="https://fonts.googleapis.com/css?family=Roboto:300,400,500&display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/icon?family=Material+Icons" rel="stylesheet">
+<link rel="stylesheet" href="styles.d3ef18498514bff582eb.css"></head>
+<body>
+  <app-root></app-root>
+<script src="runtime-es2015.00a1d898fe9540cdfc2a.js" type="module"></script><script src="runtime-es5.00a1d898fe9540cdfc2a.js" nomodule defer></script><script src="polyfills-es5.196c0fa068e76d1cc044.js" nomodule defer></script><script src="polyfills-es2015.7d48e6b26d37d7ca52a8.js" type="module"></script><script src="main-es2015.858e06d58722e635546e.js" type="module"></script><script src="main-es5.858e06d58722e635546e.js" nomodule defer></script></body>
+</html>
+
+29/03/2026 14:45:50: Nova tentativa de registro de conexão <!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <title>Shotcolor</title>
+  <base href="/" />
+
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <link rel="icon" type="image/x-icon" href="favicon.ico" />
+  <link href="https://fonts.googleapis.com/css?family=Roboto:300,400,500&display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/icon?family=Material+Icons" rel="stylesheet">
+<link rel="stylesheet" href="styles.d3ef18498514bff582eb.css"></head>
+<body>
+  <app-root></app-root>
+<script src="runtime-es2015.00a1d898fe9540cdfc2a.js" type="module"></script><script src="runtime-es5.00a1d898fe9540cdfc2a.js" nomodule defer></script><script src="polyfills-es5.196c0fa068e76d1cc044.js" nomodule defer></script><script src="polyfills-es2015.7d48e6b26d37d7ca52a8.js" type="module"></script><script src="main-es2015.858e06d58722e635546e.js" type="module"></script><script src="main-es5.858e06d58722e635546e.js" nomodule defer></script></body>
+</html>
+
+29/03/2026 14:49:17: Finalizando a máquina.

@@ -1,0 +1,91 @@
+
+
+*******************************************************
+07/03/2026 10:46:47: função internetconectada variavel lSite_InternetConectada=True
+07/03/2026 10:46:47: HttpGetFunc http://www.shotcolor.com.br/GetAtzVersion.php?exeVer=ozs8PTM/&dadoCli=NDg7OD0+Ozg5ozs9QkQ=&modCli=dWd2eGo=
+07/03/2026 10:46:47: HttpGetStrings
+07/03/2026 10:46:47: Erro:001 - teste ok
+
+07/03/2026 10:46:47: sRetornoHttp Erro:001 - teste ok
+
+07/03/2026 10:46:47: ReadyState=1 READYSTATE_INTERACTIVE3
+07/03/2026 10:46:48: ReadyState=1 READYSTATE_INTERACTIVE3
+07/03/2026 10:46:49: 
+<BODY>Object reference not set to an instance of an object.</BODY>
+07/03/2026 10:46:49: função TestaAutenticacaoNoSite teste upload variavel lSite_InternetConectada=False
+07/03/2026 10:46:50: ValidaCNPJ
+07/03/2026 10:46:50: MID
+07/03/2026 10:46:50: VerificaNecessidadeAtualiacao
+
+
+*******************************************************
+07/03/2026 10:47:08: (API TLS12: HttpGetFunc http://www.shotcolor.com.br/GetAtzVersion.php?exeVer=ozs8PTM/&dadoCli=NDg7OD0+Ozg5ozs9QkQ=&modCli=dWd2eGo=
+07/03/2026 10:47:08: (API TLS12: Erro:001 - teste ok
+07/03/2026 10:47:08: (API TLS12: sRetornoHttp Erro:001 - teste ok
+07/03/2026 10:47:08: (API TLS12: Iniciou upload
+07/03/2026 10:47:08: (API TLS12: Falha no upload do arquivo. Object reference not set to an instance of an object.
+07/03/2026 10:47:08: (API TLS12: função TestaAutenticacaoNoSite teste upload=False
+
+
+*******************************************************
+07/03/2026 10:47:16: função internetconectada variavel lSite_InternetConectada=True
+07/03/2026 10:47:16: HttpGetFunc http://www.shotcolor.com.br/GetAtzVersion.php?exeVer=ozs8PTM/&dadoCli=NDg7OD0+Ozg5ozs9QkQ=&modCli=dWd2eGo=
+07/03/2026 10:47:16: HttpGetStrings
+07/03/2026 10:47:17: Erro:001 - teste ok
+
+07/03/2026 10:47:17: sRetornoHttp Erro:001 - teste ok
+
+07/03/2026 10:47:17: ReadyState=1 READYSTATE_INTERACTIVE3
+07/03/2026 10:47:18: ReadyState=1 READYSTATE_INTERACTIVE3
+07/03/2026 10:47:19: 
+<BODY>Object reference not set to an instance of an object.</BODY>
+07/03/2026 10:47:19: função TestaAutenticacaoNoSite teste upload variavel lSite_InternetConectada=False
+07/03/2026 10:47:19: ValidaCNPJ
+07/03/2026 10:47:19: MID
+07/03/2026 10:47:19: VerificaNecessidadeAtualiacao
+07/03/2026 10:47:24: CANS.DBF do AC10000 copiado 14
+07/03/2026 10:47:24: CANS.NTX do AC10000 copiado 14
+07/03/2026 10:47:24: CANS_NOM.NTX do AC10000 copiado 14
+07/03/2026 13:49:07: função internetconectada variavel lSite_InternetConectada=True
+07/03/2026 13:49:07: HttpGetFunc http://www.shotcolor.com.br/GetAtzVersion.php?exeVer=ozs8PTM/&dadoCli=NDg7OD0+Ozg5ozs9QkQ=&modCli=dWd2eGo=
+07/03/2026 13:49:07: HttpGetStrings
+07/03/2026 13:49:07: Erro:001 - teste ok
+
+07/03/2026 13:49:07: sRetornoHttp Erro:001 - teste ok
+
+07/03/2026 13:49:07: HttpGetStrings
+07/03/2026 13:49:07: <!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <title>Shotcolor</title>
+  <base href="/" />
+
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <link rel="icon" type="image/x-icon" href="favicon.ico" />
+  <link href="https://fonts.googleapis.com/css?family=Roboto:300,400,500&display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/icon?family=Material+Icons" rel="stylesheet">
+<link rel="stylesheet" href="styles.d3ef18498514bff582eb.css"></head>
+<body>
+  <app-root></app-root>
+<script src="runtime-es2015.00a1d898fe9540cdfc2a.js" type="module"></script><script src="runtime-es5.00a1d898fe9540cdfc2a.js" nomodule defer></script><script src="polyfills-es5.196c0fa068e76d1cc044.js" nomodule defer></script><script src="polyfills-es2015.7d48e6b26d37d7ca52a8.js" type="module"></script><script src="main-es2015.858e06d58722e635546e.js" type="module"></script><script src="main-es5.858e06d58722e635546e.js" nomodule defer></script></body>
+</html>
+
+07/03/2026 13:49:07: Nova tentativa de registro de conexão <!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <title>Shotcolor</title>
+  <base href="/" />
+
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <link rel="icon" type="image/x-icon" href="favicon.ico" />
+  <link href="https://fonts.googleapis.com/css?family=Roboto:300,400,500&display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/icon?family=Material+Icons" rel="stylesheet">
+<link rel="stylesheet" href="styles.d3ef18498514bff582eb.css"></head>
+<body>
+  <app-root></app-root>
+<script src="runtime-es2015.00a1d898fe9540cdfc2a.js" type="module"></script><script src="runtime-es5.00a1d898fe9540cdfc2a.js" nomodule defer></script><script src="polyfills-es5.196c0fa068e76d1cc044.js" nomodule defer></script><script src="polyfills-es2015.7d48e6b26d37d7ca52a8.js" type="module"></script><script src="main-es2015.858e06d58722e635546e.js" type="module"></script><script src="main-es5.858e06d58722e635546e.js" nomodule defer></script></body>
+</html>
+
+07/03/2026 15:21:53: Finalizando a máquina.

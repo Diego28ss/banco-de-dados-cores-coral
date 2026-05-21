@@ -1,0 +1,57 @@
+
+
+*******************************************************
+04/10/2025 08:02:04: função internetconectada variavel lSite_InternetConectada=True
+04/10/2025 08:02:04: HttpGetFunc http://www.shotcolor.com.br/GetAtzVersion.php?exeVer=ozs8PTM/&dadoCli=NDg7OD0+Ozg5ozs9QkQ=&modCli=dWd2eGo=
+04/10/2025 08:02:04: HttpGetStrings
+04/10/2025 08:02:05: Erro:001 - teste ok
+
+04/10/2025 08:02:05: sRetornoHttp Erro:001 - teste ok
+
+04/10/2025 08:02:05: ReadyState=1 READYSTATE_INTERACTIVE3
+04/10/2025 08:02:06: ReadyState=1 READYSTATE_INTERACTIVE3
+04/10/2025 08:02:07: 
+<BODY>Object reference not set to an instance of an object.</BODY>
+04/10/2025 08:02:07: função TestaAutenticacaoNoSite teste upload variavel lSite_InternetConectada=False
+04/10/2025 08:02:07: ValidaCNPJ
+04/10/2025 08:02:07: MID
+04/10/2025 08:02:07: VerificaNecessidadeAtualiacao
+
+
+*******************************************************
+04/10/2025 08:02:19: (API TLS12: HttpGetFunc http://www.shotcolor.com.br/GetAtzVersion.php?exeVer=ozs8PTM/&dadoCli=NDg7OD0+Ozg5ozs9QkQ=&modCli=dWd2eGo=
+04/10/2025 08:02:19: (API TLS12: Erro:001 - teste ok
+04/10/2025 08:02:19: (API TLS12: sRetornoHttp Erro:001 - teste ok
+04/10/2025 08:02:19: (API TLS12: Iniciou upload
+04/10/2025 08:02:19: (API TLS12: Falha no upload do arquivo. Object reference not set to an instance of an object.
+04/10/2025 08:02:19: (API TLS12: função TestaAutenticacaoNoSite teste upload=False
+04/10/2025 11:02:20: (API TLS12: HttpGetFunc http://www.shotcolor.com.br/GetAtzVersion.php?exeVer=ozs8PTM/&dadoCli=NDg7OD0+Ozg5ozs9QkQ=&modCli=dWd2eGo=
+04/10/2025 11:02:20: (API TLS12: Erro:001 - teste ok
+04/10/2025 11:02:20: (API TLS12: sRetornoHttp Erro:001 - teste ok
+04/10/2025 11:02:20: (API TLS12: Iniciou upload
+04/10/2025 11:02:20: (API TLS12: Falha no upload do arquivo. Object reference not set to an instance of an object.
+04/10/2025 11:02:20: (API TLS12: função TestaAutenticacaoNoSite teste upload=False
+04/10/2025 14:02:20: (API TLS12: HttpGetFunc http://www.shotcolor.com.br/GetAtzVersion.php?exeVer=ozs8PTM/&dadoCli=NDg7OD0+Ozg5ozs9QkQ=&modCli=dWd2eGo=
+04/10/2025 14:02:20: (API TLS12: Erro:001 - teste ok
+04/10/2025 14:02:20: (API TLS12: sRetornoHttp Erro:001 - teste ok
+04/10/2025 14:02:20: (API TLS12: Iniciou upload
+04/10/2025 14:02:21: (API TLS12: Falha no upload do arquivo. Object reference not set to an instance of an object.
+04/10/2025 14:02:21: (API TLS12: função TestaAutenticacaoNoSite teste upload=False
+04/10/2025 17:02:21: (API TLS12: HttpGetFunc http://www.shotcolor.com.br/GetAtzVersion.php?exeVer=ozs8PTM/&dadoCli=NDg7OD0+Ozg5ozs9QkQ=&modCli=dWd2eGo=
+04/10/2025 17:02:22: (API TLS12: Erro:001 - teste ok
+04/10/2025 17:02:22: (API TLS12: sRetornoHttp Erro:001 - teste ok
+04/10/2025 17:02:22: (API TLS12: Iniciou upload
+04/10/2025 17:02:22: (API TLS12: Falha no upload do arquivo. Object reference not set to an instance of an object.
+04/10/2025 17:02:22: (API TLS12: função TestaAutenticacaoNoSite teste upload=False
+04/10/2025 20:02:22: (API TLS12: HttpGetFunc http://www.shotcolor.com.br/GetAtzVersion.php?exeVer=ozs8PTM/&dadoCli=NDg7OD0+Ozg5ozs9QkQ=&modCli=dWd2eGo=
+04/10/2025 20:02:22: (API TLS12: Erro:001 - teste ok
+04/10/2025 20:02:22: (API TLS12: sRetornoHttp Erro:001 - teste ok
+04/10/2025 20:02:22: (API TLS12: Iniciou upload
+04/10/2025 20:02:22: (API TLS12: Falha no upload do arquivo. Object reference not set to an instance of an object.
+04/10/2025 20:02:22: (API TLS12: função TestaAutenticacaoNoSite teste upload=False
+04/10/2025 23:02:22: (API TLS12: HttpGetFunc http://www.shotcolor.com.br/GetAtzVersion.php?exeVer=ozs8PTM/&dadoCli=NDg7OD0+Ozg5ozs9QkQ=&modCli=dWd2eGo=
+04/10/2025 23:02:23: (API TLS12: Erro:001 - teste ok
+04/10/2025 23:02:23: (API TLS12: sRetornoHttp Erro:001 - teste ok
+04/10/2025 23:02:23: (API TLS12: Iniciou upload
+04/10/2025 23:02:23: (API TLS12: Falha no upload do arquivo. Object reference not set to an instance of an object.
+04/10/2025 23:02:23: (API TLS12: função TestaAutenticacaoNoSite teste upload=False

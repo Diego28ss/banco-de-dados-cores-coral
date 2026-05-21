@@ -1,0 +1,2072 @@
+
+
+*******************************************************
+08/08/2025 11:08:21: fun��o internetconectada variavel lSite_InternetConectada=True
+08/08/2025 11:08:21: HttpGetFunc http://www.shotcolor.com.br/GetAtzVersion.php?exeVer=ozs8PTM/&dadoCli=&modCli=dWd2eGo=
+08/08/2025 11:08:21: HttpGetStrings
+08/08/2025 11:08:21: Erro:001 - teste ok
+
+08/08/2025 11:08:21: sRetornoHttp Erro:001 - teste ok
+
+08/08/2025 11:10:32: ValidaCNPJ
+08/08/2025 11:10:32: WEB
+08/08/2025 11:10:32: VerificaNecessidadeAtualiacao
+08/08/2025 11:10:32: HttpGetFunc http://www.shotcolor.com.br/GetAtzVersion.php?exeVer=ozMxNg==&dadoCli=NDg7OD0+Ozg5ozs9QkQ=&modCli=ZXF6cnF1aGw=&valida=NTQzOTs2OD47Qw==&remanescentes=ozI=&vwindows=&vnet=NTA7MjU/NztA
+08/08/2025 11:10:32: HttpGetStrings
+08/08/2025 11:10:32: <!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <title>Shotcolor</title>
+  <base href="/" />
+
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <link rel="icon" type="image/x-icon" href="favicon.ico" />
+  <link href="https://fonts.googleapis.com/css?family=Roboto:300,400,500&display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/icon?family=Material+Icons" rel="stylesheet">
+<link rel="stylesheet" href="styles.d3ef18498514bff582eb.css"></head>
+<body>
+  <app-root></app-root>
+<script src="runtime-es2015.00a1d898fe9540cdfc2a.js" type="module"></script><script src="runtime-es5.00a1d898fe9540cdfc2a.js" nomodule defer></script><script src="polyfills-es5.196c0fa068e76d1cc044.js" nomodule defer></script><script src="polyfills-es2015.7d48e6b26d37d7ca52a8.js" type="module"></script><script src="main-es2015.1dd88e86eb05347fe255.js" type="module"></script><script src="main-es5.1dd88e86eb05347fe255.js" nomodule defer></script></body>
+</html>
+
+08/08/2025 11:10:32: <!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <title>Shotcolor</title>
+  <base href="/" />
+
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <link rel="icon" type="image/x-icon" href="favicon.ico" />
+  <link href="https://fonts.googleapis.com/css?family=Roboto:300,400,500&display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/icon?family=Material+Icons" rel="stylesheet">
+<link rel="stylesheet" href="styles.d3ef18498514bff582eb.css"></head>
+<body>
+  <app-root></app-root>
+<script src="runtime-es2015.00a1d898fe9540cdfc2a.js" type="module"></script><script src="runtime-es5.00a1d898fe9540cdfc2a.js" nomodule defer></script><script src="polyfills-es5.196c0fa068e76d1cc044.js" nomodule defer></script><script src="polyfills-es2015.7d48e6b26d37d7ca52a8.js" type="module"></script><script src="main-es2015.1dd88e86eb05347fe255.js" type="module"></script><script src="main-es5.1dd88e86eb05347fe255.js" nomodule defer></script></body>
+</html>
+
+
+
+*******************************************************
+08/08/2025 11:10:39: fun��o internetconectada variavel lSite_InternetConectada=True
+08/08/2025 11:10:39: HttpGetFunc http://www.shotcolor.com.br/GetAtzVersion.php?exeVer=ozs8PTM/&dadoCli=NDg7OD0+Ozg5ozs9QkQ=&modCli=dWd2eGo=
+08/08/2025 11:10:39: HttpGetStrings
+08/08/2025 11:10:39: Erro:001 - teste ok
+
+08/08/2025 11:10:39: sRetornoHttp Erro:001 - teste ok
+
+08/08/2025 11:11:55: ValidaCNPJ
+08/08/2025 11:11:55: WEB
+08/08/2025 11:11:55: VerificaNecessidadeAtualiacao
+08/08/2025 11:11:55: HttpGetFunc http://www.shotcolor.com.br/GetAtzVersion.php?exeVer=ozMxNg==&dadoCli=NDg7OD0+Ozg5ozs9QkQ=&modCli=ZXF6cnF1aGw=&valida=NTQzOTs2OD47Qw==&remanescentes=ozI=&vwindows=&vnet=NTA7MjU/NztA
+08/08/2025 11:11:55: HttpGetStrings
+08/08/2025 11:11:55: <!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <title>Shotcolor</title>
+  <base href="/" />
+
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <link rel="icon" type="image/x-icon" href="favicon.ico" />
+  <link href="https://fonts.googleapis.com/css?family=Roboto:300,400,500&display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/icon?family=Material+Icons" rel="stylesheet">
+<link rel="stylesheet" href="styles.d3ef18498514bff582eb.css"></head>
+<body>
+  <app-root></app-root>
+<script src="runtime-es2015.00a1d898fe9540cdfc2a.js" type="module"></script><script src="runtime-es5.00a1d898fe9540cdfc2a.js" nomodule defer></script><script src="polyfills-es5.196c0fa068e76d1cc044.js" nomodule defer></script><script src="polyfills-es2015.7d48e6b26d37d7ca52a8.js" type="module"></script><script src="main-es2015.1dd88e86eb05347fe255.js" type="module"></script><script src="main-es5.1dd88e86eb05347fe255.js" nomodule defer></script></body>
+</html>
+
+08/08/2025 11:11:55: <!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <title>Shotcolor</title>
+  <base href="/" />
+
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <link rel="icon" type="image/x-icon" href="favicon.ico" />
+  <link href="https://fonts.googleapis.com/css?family=Roboto:300,400,500&display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/icon?family=Material+Icons" rel="stylesheet">
+<link rel="stylesheet" href="styles.d3ef18498514bff582eb.css"></head>
+<body>
+  <app-root></app-root>
+<script src="runtime-es2015.00a1d898fe9540cdfc2a.js" type="module"></script><script src="runtime-es5.00a1d898fe9540cdfc2a.js" nomodule defer></script><script src="polyfills-es5.196c0fa068e76d1cc044.js" nomodule defer></script><script src="polyfills-es2015.7d48e6b26d37d7ca52a8.js" type="module"></script><script src="main-es2015.1dd88e86eb05347fe255.js" type="module"></script><script src="main-es5.1dd88e86eb05347fe255.js" nomodule defer></script></body>
+</html>
+
+
+
+*******************************************************
+08/08/2025 11:11:58: fun��o internetconectada variavel lSite_InternetConectada=True
+08/08/2025 11:11:58: HttpGetFunc http://www.shotcolor.com.br/GetAtzVersion.php?exeVer=ozs8PTM/&dadoCli=NDg7OD0+Ozg5ozs9QkQ=&modCli=dWd2eGo=
+08/08/2025 11:11:59: HttpGetStrings
+08/08/2025 11:11:59: Erro:001 - teste ok
+
+08/08/2025 11:11:59: sRetornoHttp Erro:001 - teste ok
+
+08/08/2025 11:12:41: ValidaCNPJ
+08/08/2025 11:12:41: WEB
+08/08/2025 11:12:41: VerificaNecessidadeAtualiacao
+08/08/2025 11:12:41: HttpGetFunc http://www.shotcolor.com.br/GetAtzVersion.php?exeVer=ozMxNg==&dadoCli=NDg7OD0+Ozg5ozs9QkQ=&modCli=ZXF6cnF1aGw=&valida=NTQzOTs2OD47Qw==&remanescentes=ozI=&vwindows=&vnet=NTA7MjU/NztA
+08/08/2025 11:12:41: HttpGetStrings
+08/08/2025 11:12:41: <!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <title>Shotcolor</title>
+  <base href="/" />
+
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <link rel="icon" type="image/x-icon" href="favicon.ico" />
+  <link href="https://fonts.googleapis.com/css?family=Roboto:300,400,500&display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/icon?family=Material+Icons" rel="stylesheet">
+<link rel="stylesheet" href="styles.d3ef18498514bff582eb.css"></head>
+<body>
+  <app-root></app-root>
+<script src="runtime-es2015.00a1d898fe9540cdfc2a.js" type="module"></script><script src="runtime-es5.00a1d898fe9540cdfc2a.js" nomodule defer></script><script src="polyfills-es5.196c0fa068e76d1cc044.js" nomodule defer></script><script src="polyfills-es2015.7d48e6b26d37d7ca52a8.js" type="module"></script><script src="main-es2015.1dd88e86eb05347fe255.js" type="module"></script><script src="main-es5.1dd88e86eb05347fe255.js" nomodule defer></script></body>
+</html>
+
+08/08/2025 11:12:41: <!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <title>Shotcolor</title>
+  <base href="/" />
+
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <link rel="icon" type="image/x-icon" href="favicon.ico" />
+  <link href="https://fonts.googleapis.com/css?family=Roboto:300,400,500&display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/icon?family=Material+Icons" rel="stylesheet">
+<link rel="stylesheet" href="styles.d3ef18498514bff582eb.css"></head>
+<body>
+  <app-root></app-root>
+<script src="runtime-es2015.00a1d898fe9540cdfc2a.js" type="module"></script><script src="runtime-es5.00a1d898fe9540cdfc2a.js" nomodule defer></script><script src="polyfills-es5.196c0fa068e76d1cc044.js" nomodule defer></script><script src="polyfills-es2015.7d48e6b26d37d7ca52a8.js" type="module"></script><script src="main-es2015.1dd88e86eb05347fe255.js" type="module"></script><script src="main-es5.1dd88e86eb05347fe255.js" nomodule defer></script></body>
+</html>
+
+08/08/2025 11:13:20: Erro: Imp Emergencial INSERT INTO CONECTOR (keyuser,address) VALUES ('92523449801',1);;
+SQL Error: ERRO:  duplicar valor da chave viola a restrição de unicidade "conector_pkey"
+DETAIL:  Chave (keyuser)=(92523449801) já existe.
+08/08/2025 11:13:20: Erro: Imp Emergencial INSERT INTO CONECTOR (keyuser,address) VALUES ('74898459895',1);;
+SQL Error: ERRO:  duplicar valor da chave viola a restrição de unicidade "conector_pkey"
+DETAIL:  Chave (keyuser)=(74898459895) já existe.
+08/08/2025 11:13:20: Erro: Imp Emergencial INSERT INTO CONECTOR (keyuser,address) VALUES ('95798443902',1);;
+SQL Error: ERRO:  duplicar valor da chave viola a restrição de unicidade "conector_pkey"
+DETAIL:  Chave (keyuser)=(95798443902) já existe.
+08/08/2025 11:13:20: Erro: Imp Emergencial INSERT INTO CONECTOR (keyuser,address) VALUES ('01901416191',1);;
+SQL Error: ERRO:  duplicar valor da chave viola a restrição de unicidade "conector_pkey"
+DETAIL:  Chave (keyuser)=(01901416191) já existe.
+08/08/2025 11:13:20: Erro: Imp Emergencial INSERT INTO CONECTOR (keyuser,address) VALUES ('49546409877',1);;
+SQL Error: ERRO:  duplicar valor da chave viola a restrição de unicidade "conector_pkey"
+DETAIL:  Chave (keyuser)=(49546409877) já existe.
+08/08/2025 11:13:20: Erro: Imp Emergencial INSERT INTO CONECTOR (keyuser,address) VALUES ('01907414384',1);;
+SQL Error: ERRO:  duplicar valor da chave viola a restrição de unicidade "conector_pkey"
+DETAIL:  Chave (keyuser)=(01907414384) já existe.
+08/08/2025 11:13:20: Erro: Imp Emergencial INSERT INTO CONECTOR (keyuser,address) VALUES ('48764413570',1);;
+SQL Error: ERRO:  duplicar valor da chave viola a restrição de unicidade "conector_pkey"
+DETAIL:  Chave (keyuser)=(48764413570) já existe.
+08/08/2025 11:13:20: Erro: Imp Emergencial INSERT INTO CONECTOR (keyuser,address) VALUES ('01905409860',1);;
+SQL Error: ERRO:  duplicar valor da chave viola a restrição de unicidade "conector_pkey"
+DETAIL:  Chave (keyuser)=(01905409860) já existe.
+08/08/2025 11:13:20: Erro: Imp Emergencial INSERT INTO CONECTOR (keyuser,address) VALUES ('40023411470',1);;
+SQL Error: ERRO:  duplicar valor da chave viola a restrição de unicidade "conector_pkey"
+DETAIL:  Chave (keyuser)=(40023411470) já existe.
+08/08/2025 11:13:20: Erro: Imp Emergencial INSERT INTO CONECTOR (keyuser,address) VALUES ('74898442978',1);;
+SQL Error: ERRO:  duplicar valor da chave viola a restrição de unicidade "conector_pkey"
+DETAIL:  Chave (keyuser)=(74898442978) já existe.
+08/08/2025 11:13:20: Erro: Imp Emergencial INSERT INTO CONECTOR (keyuser,address) VALUES ('06963416377',1);;
+SQL Error: ERRO:  duplicar valor da chave viola a restrição de unicidade "conector_pkey"
+DETAIL:  Chave (keyuser)=(06963416377) já existe.
+08/08/2025 11:13:20: Erro: Imp Emergencial INSERT INTO CONECTOR (keyuser,address) VALUES ('01906414233',1);;
+SQL Error: ERRO:  duplicar valor da chave viola a restrição de unicidade "conector_pkey"
+DETAIL:  Chave (keyuser)=(01906414233) já existe.
+08/08/2025 11:13:20: Erro: Imp Emergencial INSERT INTO CONECTOR (keyuser,address) VALUES ('40338412177',1);;
+SQL Error: ERRO:  duplicar valor da chave viola a restrição de unicidade "conector_pkey"
+DETAIL:  Chave (keyuser)=(40338412177) já existe.
+08/08/2025 11:13:20: Erro: Imp Emergencial INSERT INTO CONECTOR (keyuser,address) VALUES ('74850442180',1);;
+SQL Error: ERRO:  duplicar valor da chave viola a restrição de unicidade "conector_pkey"
+DETAIL:  Chave (keyuser)=(74850442180) já existe.
+08/08/2025 11:13:21: Erro: Imp Emergencial INSERT INTO CONECTOR (keyuser,address) VALUES ('03704441807',1);;
+SQL Error: ERRO:  duplicar valor da chave viola a restrição de unicidade "conector_pkey"
+DETAIL:  Chave (keyuser)=(03704441807) já existe.
+08/08/2025 11:13:21: Erro: Imp Emergencial INSERT INTO CONECTOR (keyuser,address) VALUES ('74892443395',1);;
+SQL Error: ERRO:  duplicar valor da chave viola a restrição de unicidade "conector_pkey"
+DETAIL:  Chave (keyuser)=(74892443395) já existe.
+08/08/2025 11:13:21: Erro: Imp Emergencial INSERT INTO CONECTOR (keyuser,address) VALUES ('42498415370',1);;
+SQL Error: ERRO:  duplicar valor da chave viola a restrição de unicidade "conector_pkey"
+DETAIL:  Chave (keyuser)=(42498415370) já existe.
+08/08/2025 11:13:21: Erro: Imp Emergencial INSERT INTO CONECTOR (keyuser,address) VALUES ('01252',5);;
+SQL Error: ERRO:  duplicar valor da chave viola a restrição de unicidade "conector_pkey"
+DETAIL:  Chave (keyuser)=(01252) já existe.
+08/08/2025 11:13:21: Erro: Imp Emergencial INSERT INTO CONECTOR (keyuser,address) VALUES ('40805408970',1);;
+SQL Error: ERRO:  duplicar valor da chave viola a restrição de unicidade "conector_pkey"
+DETAIL:  Chave (keyuser)=(40805408970) já existe.
+08/08/2025 11:13:21: Erro: Imp Emergencial INSERT INTO CONECTOR (keyuser,address) VALUES ('74896459691',1);;
+SQL Error: ERRO:  duplicar valor da chave viola a restrição de unicidade "conector_pkey"
+DETAIL:  Chave (keyuser)=(74896459691) já existe.
+08/08/2025 11:13:21: Erro: Imp Emergencial INSERT INTO CONECTOR (keyuser,address) VALUES ('78018407477',1);;
+SQL Error: ERRO:  duplicar valor da chave viola a restrição de unicidade "conector_pkey"
+DETAIL:  Chave (keyuser)=(78018407477) já existe.
+08/08/2025 11:13:21: Erro: Imp Emergencial INSERT INTO CONECTOR (keyuser,address) VALUES ('01901411554',1);;
+SQL Error: ERRO:  duplicar valor da chave viola a restrição de unicidade "conector_pkey"
+DETAIL:  Chave (keyuser)=(01901411554) já existe.
+08/08/2025 11:13:21: Erro: Imp Emergencial INSERT INTO CONECTOR (keyuser,address) VALUES ('78753408877',1);;
+SQL Error: ERRO:  duplicar valor da chave viola a restrição de unicidade "conector_pkey"
+DETAIL:  Chave (keyuser)=(78753408877) já existe.
+08/08/2025 11:13:21: Erro: Imp Emergencial INSERT INTO CONECTOR (keyuser,address) VALUES ('01908409506',1);;
+SQL Error: ERRO:  duplicar valor da chave viola a restrição de unicidade "conector_pkey"
+DETAIL:  Chave (keyuser)=(01908409506) já existe.
+08/08/2025 11:13:21: Erro: Imp Emergencial INSERT INTO CONECTOR (keyuser,address) VALUES ('81658441207',1);;
+SQL Error: ERRO:  duplicar valor da chave viola a restrição de unicidade "conector_pkey"
+DETAIL:  Chave (keyuser)=(81658441207) já existe.
+08/08/2025 11:13:21: Erro: Imp Emergencial INSERT INTO CONECTOR (keyuser,address) VALUES ('34713455307',1);;
+SQL Error: ERRO:  duplicar valor da chave viola a restrição de unicidade "conector_pkey"
+DETAIL:  Chave (keyuser)=(34713455307) já existe.
+08/08/2025 11:13:21: Erro: Imp Emergencial INSERT INTO CONECTOR (keyuser,address) VALUES ('74899444033',1);;
+SQL Error: ERRO:  duplicar valor da chave viola a restrição de unicidade "conector_pkey"
+DETAIL:  Chave (keyuser)=(74899444033) já existe.
+08/08/2025 11:13:21: Erro: Imp Emergencial INSERT INTO CONECTOR (keyuser,address) VALUES ('48129448207',1);;
+SQL Error: ERRO:  duplicar valor da chave viola a restrição de unicidade "conector_pkey"
+DETAIL:  Chave (keyuser)=(48129448207) já existe.
+08/08/2025 11:13:21: Erro: Imp Emergencial INSERT INTO CONECTOR (keyuser,address) VALUES ('74890453170',1);;
+SQL Error: ERRO:  duplicar valor da chave viola a restrição de unicidade "conector_pkey"
+DETAIL:  Chave (keyuser)=(74890453170) já existe.
+08/08/2025 11:13:21: Erro: Imp Emergencial INSERT INTO CONECTOR (keyuser,address) VALUES ('74263417477',1);;
+SQL Error: ERRO:  duplicar valor da chave viola a restrição de unicidade "conector_pkey"
+DETAIL:  Chave (keyuser)=(74263417477) já existe.
+08/08/2025 11:13:21: Erro: Imp Emergencial INSERT INTO CONECTOR (keyuser,address) VALUES ('01905408027',1);;
+SQL Error: ERRO:  duplicar valor da chave viola a restrição de unicidade "conector_pkey"
+DETAIL:  Chave (keyuser)=(01905408027) já existe.
+08/08/2025 11:13:21: Erro: Imp Emergencial INSERT INTO CONECTOR (keyuser,address) VALUES ('86413414377',1);;
+SQL Error: ERRO:  duplicar valor da chave viola a restrição de unicidade "conector_pkey"
+DETAIL:  Chave (keyuser)=(86413414377) já existe.
+08/08/2025 11:13:21: Erro: Imp Emergencial INSERT INTO CONECTOR (keyuser,address) VALUES ('74896459932',1);;
+SQL Error: ERRO:  duplicar valor da chave viola a restrição de unicidade "conector_pkey"
+DETAIL:  Chave (keyuser)=(74896459932) já existe.
+08/08/2025 11:13:21: Erro: Imp Emergencial INSERT INTO CONECTOR (keyuser,address) VALUES ('84575409877',1);;
+SQL Error: ERRO:  duplicar valor da chave viola a restrição de unicidade "conector_pkey"
+DETAIL:  Chave (keyuser)=(84575409877) já existe.
+08/08/2025 11:13:21: Erro: Imp Emergencial INSERT INTO CONECTOR (keyuser,address) VALUES ('74866441803',1);;
+SQL Error: ERRO:  duplicar valor da chave viola a restrição de unicidade "conector_pkey"
+DETAIL:  Chave (keyuser)=(74866441803) já existe.
+08/08/2025 11:13:21: Erro: Imp Emergencial INSERT INTO CONECTOR (keyuser,address) VALUES ('86500442507',1);;
+SQL Error: ERRO:  duplicar valor da chave viola a restrição de unicidade "conector_pkey"
+DETAIL:  Chave (keyuser)=(86500442507) já existe.
+08/08/2025 11:13:21: Erro: Imp Emergencial INSERT INTO CONECTOR (keyuser,address) VALUES ('74859455648',1);;
+SQL Error: ERRO:  duplicar valor da chave viola a restrição de unicidade "conector_pkey"
+DETAIL:  Chave (keyuser)=(74859455648) já existe.
+08/08/2025 11:13:21: Erro: Imp Emergencial INSERT INTO CONECTOR (keyuser,address) VALUES ('01902414139',1);;
+SQL Error: ERRO:  duplicar valor da chave viola a restrição de unicidade "conector_pkey"
+DETAIL:  Chave (keyuser)=(01902414139) já existe.
+08/08/2025 11:13:21: Erro: Imp Emergencial INSERT INTO CONECTOR (keyuser,address) VALUES ('88706459007',1);;
+SQL Error: ERRO:  duplicar valor da chave viola a restrição de unicidade "conector_pkey"
+DETAIL:  Chave (keyuser)=(88706459007) já existe.
+08/08/2025 11:13:21: Erro: Imp Emergencial INSERT INTO CONECTOR (keyuser,address) VALUES ('01901411296',1);;
+SQL Error: ERRO:  duplicar valor da chave viola a restrição de unicidade "conector_pkey"
+DETAIL:  Chave (keyuser)=(01901411296) já existe.
+08/08/2025 11:13:21: Erro: Imp Emergencial INSERT INTO CONECTOR (keyuser,address) VALUES ('35442455507',1);;
+SQL Error: ERRO:  duplicar valor da chave viola a restrição de unicidade "conector_pkey"
+DETAIL:  Chave (keyuser)=(35442455507) já existe.
+08/08/2025 11:13:21: Erro: Imp Emergencial INSERT INTO CONECTOR (keyuser,address) VALUES ('01907407647',1);;
+SQL Error: ERRO:  duplicar valor da chave viola a restrição de unicidade "conector_pkey"
+DETAIL:  Chave (keyuser)=(01907407647) já existe.
+08/08/2025 11:13:21: Erro: Imp Emergencial INSERT INTO CONECTOR (keyuser,address) VALUES ('01901411222',1);;
+SQL Error: ERRO:  duplicar valor da chave viola a restrição de unicidade "conector_pkey"
+DETAIL:  Chave (keyuser)=(01901411222) já existe.
+08/08/2025 11:13:21: Erro: Imp Emergencial INSERT INTO CONECTOR (keyuser,address) VALUES ('71388413670',1);;
+SQL Error: ERRO:  duplicar valor da chave viola a restrição de unicidade "conector_pkey"
+DETAIL:  Chave (keyuser)=(71388413670) já existe.
+08/08/2025 11:13:21: Erro: Imp Emergencial INSERT INTO CONECTOR (keyuser,address) VALUES ('01903416493',1);;
+SQL Error: ERRO:  duplicar valor da chave viola a restrição de unicidade "conector_pkey"
+DETAIL:  Chave (keyuser)=(01903416493) já existe.
+08/08/2025 11:13:21: Erro: Imp Emergencial INSERT INTO CONECTOR (keyuser,address) VALUES ('27384414877',1);;
+SQL Error: ERRO:  duplicar valor da chave viola a restrição de unicidade "conector_pkey"
+DETAIL:  Chave (keyuser)=(27384414877) já existe.
+08/08/2025 11:13:21: Erro: Imp Emergencial INSERT INTO CONECTOR (keyuser,address) VALUES ('74899455661',1);;
+SQL Error: ERRO:  duplicar valor da chave viola a restrição de unicidade "conector_pkey"
+DETAIL:  Chave (keyuser)=(74899455661) já existe.
+08/08/2025 11:13:21: Erro: Imp Emergencial INSERT INTO CONECTOR (keyuser,address) VALUES ('90758443007',1);;
+SQL Error: ERRO:  duplicar valor da chave viola a restrição de unicidade "conector_pkey"
+DETAIL:  Chave (keyuser)=(90758443007) já existe.
+08/08/2025 11:13:21: Erro: Imp Emergencial INSERT INTO CONECTOR (keyuser,address) VALUES ('74898447333',1);;
+SQL Error: ERRO:  duplicar valor da chave viola a restrição de unicidade "conector_pkey"
+DETAIL:  Chave (keyuser)=(74898447333) já existe.
+08/08/2025 11:13:21: Erro: Imp Emergencial INSERT INTO CONECTOR (keyuser,address) VALUES ('01913407075',1);;
+SQL Error: ERRO:  duplicar valor da chave viola a restrição de unicidade "conector_pkey"
+DETAIL:  Chave (keyuser)=(01913407075) já existe.
+08/08/2025 11:13:21: Erro: Imp Emergencial INSERT INTO CONECTOR (keyuser,address) VALUES ('72064416777',1);;
+SQL Error: ERRO:  duplicar valor da chave viola a restrição de unicidade "conector_pkey"
+DETAIL:  Chave (keyuser)=(72064416777) já existe.
+08/08/2025 11:13:21: Erro: Imp Emergencial INSERT INTO CONECTOR (keyuser,address) VALUES ('01909414498',1);;
+SQL Error: ERRO:  duplicar valor da chave viola a restrição de unicidade "conector_pkey"
+DETAIL:  Chave (keyuser)=(01909414498) já existe.
+08/08/2025 11:13:21: Erro: Imp Emergencial INSERT INTO CONECTOR (keyuser,address) VALUES ('79583440007',1);;
+SQL Error: ERRO:  duplicar valor da chave viola a restrição de unicidade "conector_pkey"
+DETAIL:  Chave (keyuser)=(79583440007) já existe.
+08/08/2025 11:13:21: Erro: Imp Emergencial INSERT INTO CONECTOR (keyuser,address) VALUES ('74897459408',1);;
+SQL Error: ERRO:  duplicar valor da chave viola a restrição de unicidade "conector_pkey"
+DETAIL:  Chave (keyuser)=(74897459408) já existe.
+08/08/2025 11:13:21: Erro: Imp Emergencial INSERT INTO CONECTOR (keyuser,address) VALUES ('47200447607',1);;
+SQL Error: ERRO:  duplicar valor da chave viola a restrição de unicidade "conector_pkey"
+DETAIL:  Chave (keyuser)=(47200447607) já existe.
+08/08/2025 11:13:21: Erro: Imp Emergencial INSERT INTO CONECTOR (keyuser,address) VALUES ('74892441657',1);;
+SQL Error: ERRO:  duplicar valor da chave viola a restrição de unicidade "conector_pkey"
+DETAIL:  Chave (keyuser)=(74892441657) já existe.
+08/08/2025 11:13:21: Erro: Imp Emergencial INSERT INTO CONECTOR (keyuser,address) VALUES ('51405407577',1);;
+SQL Error: ERRO:  duplicar valor da chave viola a restrição de unicidade "conector_pkey"
+DETAIL:  Chave (keyuser)=(51405407577) já existe.
+08/08/2025 11:13:21: Erro: Imp Emergencial INSERT INTO CONECTOR (keyuser,address) VALUES ('01913407650',1);;
+SQL Error: ERRO:  duplicar valor da chave viola a restrição de unicidade "conector_pkey"
+DETAIL:  Chave (keyuser)=(01913407650) já existe.
+08/08/2025 11:13:21: Erro: Imp Emergencial INSERT INTO CONECTOR (keyuser,address) VALUES ('91106441007',1);;
+SQL Error: ERRO:  duplicar valor da chave viola a restrição de unicidade "conector_pkey"
+DETAIL:  Chave (keyuser)=(91106441007) já existe.
+08/08/2025 11:13:21: Erro: Imp Emergencial INSERT INTO CONECTOR (keyuser,address) VALUES ('74890442625',1);;
+SQL Error: ERRO:  duplicar valor da chave viola a restrição de unicidade "conector_pkey"
+DETAIL:  Chave (keyuser)=(74890442625) já existe.
+08/08/2025 11:13:21: Erro: Imp Emergencial INSERT INTO CONECTOR (keyuser,address) VALUES ('90557449807',1);;
+SQL Error: ERRO:  duplicar valor da chave viola a restrição de unicidade "conector_pkey"
+DETAIL:  Chave (keyuser)=(90557449807) já existe.
+08/08/2025 11:13:21: Erro: Imp Emergencial INSERT INTO CONECTOR (keyuser,address) VALUES ('74897459181',1);;
+SQL Error: ERRO:  duplicar valor da chave viola a restrição de unicidade "conector_pkey"
+DETAIL:  Chave (keyuser)=(74897459181) já existe.
+08/08/2025 11:13:21: Erro: Imp Emergencial INSERT INTO CONECTOR (keyuser,address) VALUES ('01905414503',1);;
+SQL Error: ERRO:  duplicar valor da chave viola a restrição de unicidade "conector_pkey"
+DETAIL:  Chave (keyuser)=(01905414503) já existe.
+08/08/2025 11:13:21: Erro: Imp Emergencial INSERT INTO CONECTOR (keyuser,address) VALUES ('72952453607',1);;
+SQL Error: ERRO:  duplicar valor da chave viola a restrição de unicidade "conector_pkey"
+DETAIL:  Chave (keyuser)=(72952453607) já existe.
+08/08/2025 11:13:21: Erro: Imp Emergencial INSERT INTO CONECTOR (keyuser,address) VALUES ('74859441509',1);;
+SQL Error: ERRO:  duplicar valor da chave viola a restrição de unicidade "conector_pkey"
+DETAIL:  Chave (keyuser)=(74859441509) já existe.
+08/08/2025 11:13:21: Erro: Imp Emergencial INSERT INTO CONECTOR (keyuser,address) VALUES ('71187443807',1);;
+SQL Error: ERRO:  duplicar valor da chave viola a restrição de unicidade "conector_pkey"
+DETAIL:  Chave (keyuser)=(71187443807) já existe.
+08/08/2025 11:13:21: Erro: Imp Emergencial INSERT INTO CONECTOR (keyuser,address) VALUES ('01900407513',1);;
+SQL Error: ERRO:  duplicar valor da chave viola a restrição de unicidade "conector_pkey"
+DETAIL:  Chave (keyuser)=(01900407513) já existe.
+08/08/2025 11:13:21: Erro: Imp Emergencial INSERT INTO CONECTOR (keyuser,address) VALUES ('36467444807',1);;
+SQL Error: ERRO:  duplicar valor da chave viola a restrição de unicidade "conector_pkey"
+DETAIL:  Chave (keyuser)=(36467444807) já existe.
+08/08/2025 11:13:21: Erro: Imp Emergencial INSERT INTO CONECTOR (keyuser,address) VALUES ('97722455702',1);;
+SQL Error: ERRO:  duplicar valor da chave viola a restrição de unicidade "conector_pkey"
+DETAIL:  Chave (keyuser)=(97722455702) já existe.
+08/08/2025 11:13:21: Erro: Imp Emergencial INSERT INTO CONECTOR (keyuser,address) VALUES ('01943408882',1);;
+SQL Error: ERRO:  duplicar valor da chave viola a restrição de unicidade "conector_pkey"
+DETAIL:  Chave (keyuser)=(01943408882) já existe.
+08/08/2025 11:13:21: Erro: Imp Emergencial INSERT INTO CONECTOR (keyuser,address) VALUES ('69006415877',1);;
+SQL Error: ERRO:  duplicar valor da chave viola a restrição de unicidade "conector_pkey"
+DETAIL:  Chave (keyuser)=(69006415877) já existe.
+08/08/2025 11:13:21: Erro: Imp Emergencial INSERT INTO CONECTOR (keyuser,address) VALUES ('74896448445',1);;
+SQL Error: ERRO:  duplicar valor da chave viola a restrição de unicidade "conector_pkey"
+DETAIL:  Chave (keyuser)=(74896448445) já existe.
+08/08/2025 11:13:21: Erro: Imp Emergencial INSERT INTO CONECTOR (keyuser,address) VALUES ('49158414577',1);;
+SQL Error: ERRO:  duplicar valor da chave viola a restrição de unicidade "conector_pkey"
+DETAIL:  Chave (keyuser)=(49158414577) já existe.
+08/08/2025 11:13:22: Erro: Imp Emergencial INSERT INTO CONECTOR (keyuser,address) VALUES ('74890440786',1);;
+SQL Error: ERRO:  duplicar valor da chave viola a restrição de unicidade "conector_pkey"
+DETAIL:  Chave (keyuser)=(74890440786) já existe.
+08/08/2025 11:13:22: Erro: Imp Emergencial INSERT INTO CONECTOR (keyuser,address) VALUES ('11605407477',1);;
+SQL Error: ERRO:  duplicar valor da chave viola a restrição de unicidade "conector_pkey"
+DETAIL:  Chave (keyuser)=(11605407477) já existe.
+08/08/2025 11:13:22: Erro: Imp Emergencial INSERT INTO CONECTOR (keyuser,address) VALUES ('01900407502',1);;
+SQL Error: ERRO:  duplicar valor da chave viola a restrição de unicidade "conector_pkey"
+DETAIL:  Chave (keyuser)=(01900407502) já existe.
+08/08/2025 11:13:22: Erro: Imp Emergencial INSERT INTO CONECTOR (keyuser,address) VALUES ('74880459976',1);;
+SQL Error: ERRO:  duplicar valor da chave viola a restrição de unicidade "conector_pkey"
+DETAIL:  Chave (keyuser)=(74880459976) já existe.
+08/08/2025 11:13:22: Erro: Imp Emergencial INSERT INTO CONECTOR (keyuser,address) VALUES ('18406447907',1);;
+SQL Error: ERRO:  duplicar valor da chave viola a restrição de unicidade "conector_pkey"
+DETAIL:  Chave (keyuser)=(18406447907) já existe.
+08/08/2025 11:13:22: Erro: Imp Emergencial INSERT INTO CONECTOR (keyuser,address) VALUES ('01907407696',1);;
+SQL Error: ERRO:  duplicar valor da chave viola a restrição de unicidade "conector_pkey"
+DETAIL:  Chave (keyuser)=(01907407696) já existe.
+08/08/2025 11:13:22: Erro: Imp Emergencial INSERT INTO CONECTOR (keyuser,address) VALUES ('32658441407',1);;
+SQL Error: ERRO:  duplicar valor da chave viola a restrição de unicidade "conector_pkey"
+DETAIL:  Chave (keyuser)=(32658441407) já existe.
+08/08/2025 11:13:22: Erro: Imp Emergencial INSERT INTO CONECTOR (keyuser,address) VALUES ('01943417913',1);;
+SQL Error: ERRO:  duplicar valor da chave viola a restrição de unicidade "conector_pkey"
+DETAIL:  Chave (keyuser)=(01943417913) já existe.
+08/08/2025 11:13:22: Erro: Imp Emergencial INSERT INTO CONECTOR (keyuser,address) VALUES ('33012407577',1);;
+SQL Error: ERRO:  duplicar valor da chave viola a restrição de unicidade "conector_pkey"
+DETAIL:  Chave (keyuser)=(33012407577) já existe.
+08/08/2025 11:13:22: Erro: Imp Emergencial INSERT INTO CONECTOR (keyuser,address) VALUES ('74899443390',1);;
+SQL Error: ERRO:  duplicar valor da chave viola a restrição de unicidade "conector_pkey"
+DETAIL:  Chave (keyuser)=(74899443390) já existe.
+08/08/2025 11:13:22: Erro: Imp Emergencial INSERT INTO CONECTOR (keyuser,address) VALUES ('74896442414',1);;
+SQL Error: ERRO:  duplicar valor da chave viola a restrição de unicidade "conector_pkey"
+DETAIL:  Chave (keyuser)=(74896442414) já existe.
+08/08/2025 11:13:22: Erro: Imp Emergencial INSERT INTO CONECTOR (keyuser,address) VALUES ('74892441594',1);;
+SQL Error: ERRO:  duplicar valor da chave viola a restrição de unicidade "conector_pkey"
+DETAIL:  Chave (keyuser)=(74892441594) já existe.
+08/08/2025 11:13:22: Erro: Imp Emergencial INSERT INTO CONECTOR (keyuser,address) VALUES ('01906407426',1);;
+SQL Error: ERRO:  duplicar valor da chave viola a restrição de unicidade "conector_pkey"
+DETAIL:  Chave (keyuser)=(01906407426) já existe.
+08/08/2025 11:13:22: Erro: Imp Emergencial INSERT INTO CONECTOR (keyuser,address) VALUES ('01902414672',1);;
+SQL Error: ERRO:  duplicar valor da chave viola a restrição de unicidade "conector_pkey"
+DETAIL:  Chave (keyuser)=(01902414672) já existe.
+08/08/2025 11:13:22: Erro: Imp Emergencial INSERT INTO CONECTOR (keyuser,address) VALUES ('02157',5);;
+SQL Error: ERRO:  duplicar valor da chave viola a restrição de unicidade "conector_pkey"
+DETAIL:  Chave (keyuser)=(02157) já existe.
+08/08/2025 11:13:22: Erro: Imp Emergencial INSERT INTO CONECTOR (keyuser,address) VALUES ('01906417603',1);;
+SQL Error: ERRO:  duplicar valor da chave viola a restrição de unicidade "conector_pkey"
+DETAIL:  Chave (keyuser)=(01906417603) já existe.
+08/08/2025 11:13:22: Erro: Imp Emergencial INSERT INTO CONECTOR (keyuser,address) VALUES ('01913407754',1);;
+SQL Error: ERRO:  duplicar valor da chave viola a restrição de unicidade "conector_pkey"
+DETAIL:  Chave (keyuser)=(01913407754) já existe.
+08/08/2025 11:13:22: Erro: Imp Emergencial INSERT INTO CONECTOR (keyuser,address) VALUES ('74897447327',1);;
+SQL Error: ERRO:  duplicar valor da chave viola a restrição de unicidade "conector_pkey"
+DETAIL:  Chave (keyuser)=(74897447327) já existe.
+08/08/2025 11:13:22: Erro: Imp Emergencial INSERT INTO CONECTOR (keyuser,address) VALUES ('74892441512',1);;
+SQL Error: ERRO:  duplicar valor da chave viola a restrição de unicidade "conector_pkey"
+DETAIL:  Chave (keyuser)=(74892441512) já existe.
+08/08/2025 11:13:22: Erro: Imp Emergencial INSERT INTO CONECTOR (keyuser,address) VALUES ('01909414400',1);;
+SQL Error: ERRO:  duplicar valor da chave viola a restrição de unicidade "conector_pkey"
+DETAIL:  Chave (keyuser)=(01909414400) já existe.
+08/08/2025 11:13:22: Erro: Imp Emergencial INSERT INTO CONECTOR (keyuser,address) VALUES ('01943414824',1);;
+SQL Error: ERRO:  duplicar valor da chave viola a restrição de unicidade "conector_pkey"
+DETAIL:  Chave (keyuser)=(01943414824) já existe.
+08/08/2025 11:13:22: Erro: Imp Emergencial INSERT INTO CONECTOR (keyuser,address) VALUES ('05000',5);;
+SQL Error: ERRO:  duplicar valor da chave viola a restrição de unicidade "conector_pkey"
+DETAIL:  Chave (keyuser)=(05000) já existe.
+08/08/2025 11:13:22: Erro: Imp Emergencial INSERT INTO CONECTOR (keyuser,address) VALUES ('74890443049',1);;
+SQL Error: ERRO:  duplicar valor da chave viola a restrição de unicidade "conector_pkey"
+DETAIL:  Chave (keyuser)=(74890443049) já existe.
+08/08/2025 11:13:22: Erro: Imp Emergencial INSERT INTO CONECTOR (keyuser,address) VALUES ('01900407467',1);;
+SQL Error: ERRO:  duplicar valor da chave viola a restrição de unicidade "conector_pkey"
+DETAIL:  Chave (keyuser)=(01900407467) já existe.
+08/08/2025 11:13:22: Erro: Imp Emergencial INSERT INTO CONECTOR (keyuser,address) VALUES ('01901419103',1);;
+SQL Error: ERRO:  duplicar valor da chave viola a restrição de unicidade "conector_pkey"
+DETAIL:  Chave (keyuser)=(01901419103) já existe.
+08/08/2025 11:13:22: Erro: Imp Emergencial INSERT INTO CONECTOR (keyuser,address) VALUES ('74899448658',1);;
+SQL Error: ERRO:  duplicar valor da chave viola a restrição de unicidade "conector_pkey"
+DETAIL:  Chave (keyuser)=(74899448658) já existe.
+08/08/2025 11:13:22: Erro: Imp Emergencial INSERT INTO CONECTOR (keyuser,address) VALUES ('01909414845',1);;
+SQL Error: ERRO:  duplicar valor da chave viola a restrição de unicidade "conector_pkey"
+DETAIL:  Chave (keyuser)=(01909414845) já existe.
+08/08/2025 11:13:22: Erro: Imp Emergencial INSERT INTO CONECTOR (keyuser,address) VALUES ('74897459199',1);;
+SQL Error: ERRO:  duplicar valor da chave viola a restrição de unicidade "conector_pkey"
+DETAIL:  Chave (keyuser)=(74897459199) já existe.
+08/08/2025 11:13:22: Erro: Imp Emergencial INSERT INTO CONECTOR (keyuser,address) VALUES ('74899455644',1);;
+SQL Error: ERRO:  duplicar valor da chave viola a restrição de unicidade "conector_pkey"
+DETAIL:  Chave (keyuser)=(74899455644) já existe.
+08/08/2025 11:13:22: Erro: Imp Emergencial INSERT INTO CONECTOR (keyuser,address) VALUES ('74899455473',1);;
+SQL Error: ERRO:  duplicar valor da chave viola a restrição de unicidade "conector_pkey"
+DETAIL:  Chave (keyuser)=(74899455473) já existe.
+08/08/2025 11:13:22: Erro: Imp Emergencial INSERT INTO CONECTOR (keyuser,address) VALUES ('74895459893',1);;
+SQL Error: ERRO:  duplicar valor da chave viola a restrição de unicidade "conector_pkey"
+DETAIL:  Chave (keyuser)=(74895459893) já existe.
+08/08/2025 11:13:22: Erro: Imp Emergencial INSERT INTO CONECTOR (keyuser,address) VALUES ('74899448475',1);;
+SQL Error: ERRO:  duplicar valor da chave viola a restrição de unicidade "conector_pkey"
+DETAIL:  Chave (keyuser)=(74899448475) já existe.
+08/08/2025 11:13:22: Erro: Imp Emergencial INSERT INTO CONECTOR (keyuser,address) VALUES ('01907407694',1);;
+SQL Error: ERRO:  duplicar valor da chave viola a restrição de unicidade "conector_pkey"
+DETAIL:  Chave (keyuser)=(01907407694) já existe.
+08/08/2025 11:13:22: Erro: Imp Emergencial INSERT INTO CONECTOR (keyuser,address) VALUES ('01903417970',1);;
+SQL Error: ERRO:  duplicar valor da chave viola a restrição de unicidade "conector_pkey"
+DETAIL:  Chave (keyuser)=(01903417970) já existe.
+08/08/2025 11:13:22: Erro: Imp Emergencial INSERT INTO CONECTOR (keyuser,address) VALUES ('01902407184',1);;
+SQL Error: ERRO:  duplicar valor da chave viola a restrição de unicidade "conector_pkey"
+DETAIL:  Chave (keyuser)=(01902407184) já existe.
+08/08/2025 11:13:22: Erro: Imp Emergencial INSERT INTO CONECTOR (keyuser,address) VALUES ('01903417914',1);;
+SQL Error: ERRO:  duplicar valor da chave viola a restrição de unicidade "conector_pkey"
+DETAIL:  Chave (keyuser)=(01903417914) já existe.
+08/08/2025 11:13:22: Erro: Imp Emergencial INSERT INTO CONECTOR (keyuser,address) VALUES ('74896459688',1);;
+SQL Error: ERRO:  duplicar valor da chave viola a restrição de unicidade "conector_pkey"
+DETAIL:  Chave (keyuser)=(74896459688) já existe.
+08/08/2025 11:13:22: Erro: Imp Emergencial INSERT INTO CONECTOR (keyuser,address) VALUES ('04178',5);;
+SQL Error: ERRO:  duplicar valor da chave viola a restrição de unicidade "conector_pkey"
+DETAIL:  Chave (keyuser)=(04178) já existe.
+08/08/2025 11:13:22: Erro: Imp Emergencial INSERT INTO CONECTOR (keyuser,address) VALUES ('01907407024',1);;
+SQL Error: ERRO:  duplicar valor da chave viola a restrição de unicidade "conector_pkey"
+DETAIL:  Chave (keyuser)=(01907407024) já existe.
+08/08/2025 11:13:22: Erro: Imp Emergencial INSERT INTO CONECTOR (keyuser,address) VALUES ('01902407189',1);;
+SQL Error: ERRO:  duplicar valor da chave viola a restrição de unicidade "conector_pkey"
+DETAIL:  Chave (keyuser)=(01902407189) já existe.
+08/08/2025 11:13:22: Erro: Imp Emergencial INSERT INTO CONECTOR (keyuser,address) VALUES ('74897459198',1);;
+SQL Error: ERRO:  duplicar valor da chave viola a restrição de unicidade "conector_pkey"
+DETAIL:  Chave (keyuser)=(74897459198) já existe.
+08/08/2025 11:13:22: Erro: Imp Emergencial INSERT INTO CONECTOR (keyuser,address) VALUES ('01948414171',1);;
+SQL Error: ERRO:  duplicar valor da chave viola a restrição de unicidade "conector_pkey"
+DETAIL:  Chave (keyuser)=(01948414171) já existe.
+08/08/2025 11:13:22: Erro: Imp Emergencial INSERT INTO CONECTOR (keyuser,address) VALUES ('01913407287',1);;
+SQL Error: ERRO:  duplicar valor da chave viola a restrição de unicidade "conector_pkey"
+DETAIL:  Chave (keyuser)=(01913407287) já existe.
+08/08/2025 11:13:22: Erro: Imp Emergencial INSERT INTO CONECTOR (keyuser,address) VALUES ('01909414837',1);;
+SQL Error: ERRO:  duplicar valor da chave viola a restrição de unicidade "conector_pkey"
+DETAIL:  Chave (keyuser)=(01909414837) já existe.
+08/08/2025 11:13:22: Erro: Imp Emergencial INSERT INTO CONECTOR (keyuser,address) VALUES ('74859455555',1);;
+SQL Error: ERRO:  duplicar valor da chave viola a restrição de unicidade "conector_pkey"
+DETAIL:  Chave (keyuser)=(74859455555) já existe.
+08/08/2025 11:13:22: Erro: Imp Emergencial INSERT INTO CONECTOR (keyuser,address) VALUES ('01903408175',1);;
+SQL Error: ERRO:  duplicar valor da chave viola a restrição de unicidade "conector_pkey"
+DETAIL:  Chave (keyuser)=(01903408175) já existe.
+08/08/2025 11:13:22: Erro: Imp Emergencial INSERT INTO CONECTOR (keyuser,address) VALUES ('01943408288',1);;
+SQL Error: ERRO:  duplicar valor da chave viola a restrição de unicidade "conector_pkey"
+DETAIL:  Chave (keyuser)=(01943408288) já existe.
+08/08/2025 11:13:22: Erro: Imp Emergencial INSERT INTO CONECTOR (keyuser,address) VALUES ('74899447993',1);;
+SQL Error: ERRO:  duplicar valor da chave viola a restrição de unicidade "conector_pkey"
+DETAIL:  Chave (keyuser)=(74899447993) já existe.
+08/08/2025 11:13:22: Erro: Imp Emergencial INSERT INTO CONECTOR (keyuser,address) VALUES ('01900414567',1);;
+SQL Error: ERRO:  duplicar valor da chave viola a restrição de unicidade "conector_pkey"
+DETAIL:  Chave (keyuser)=(01900414567) já existe.
+08/08/2025 11:13:22: Erro: Imp Emergencial INSERT INTO CONECTOR (keyuser,address) VALUES ('74897459424',1);;
+SQL Error: ERRO:  duplicar valor da chave viola a restrição de unicidade "conector_pkey"
+DETAIL:  Chave (keyuser)=(74897459424) já existe.
+08/08/2025 11:13:22: Erro: Imp Emergencial INSERT INTO CONECTOR (keyuser,address) VALUES ('10315',5);;
+SQL Error: ERRO:  duplicar valor da chave viola a restrição de unicidade "conector_pkey"
+DETAIL:  Chave (keyuser)=(10315) já existe.
+08/08/2025 11:13:22: Erro: Imp Emergencial INSERT INTO CONECTOR (keyuser,address) VALUES ('01900415037',1);;
+SQL Error: ERRO:  duplicar valor da chave viola a restrição de unicidade "conector_pkey"
+DETAIL:  Chave (keyuser)=(01900415037) já existe.
+08/08/2025 11:13:22: Erro: Imp Emergencial INSERT INTO CONECTOR (keyuser,address) VALUES ('01943414874',1);;
+SQL Error: ERRO:  duplicar valor da chave viola a restrição de unicidade "conector_pkey"
+DETAIL:  Chave (keyuser)=(01943414874) já existe.
+08/08/2025 11:13:22: Erro: Imp Emergencial INSERT INTO CONECTOR (keyuser,address) VALUES ('01905416799',1);;
+SQL Error: ERRO:  duplicar valor da chave viola a restrição de unicidade "conector_pkey"
+DETAIL:  Chave (keyuser)=(01905416799) já existe.
+08/08/2025 11:13:22: Erro: Imp Emergencial INSERT INTO CONECTOR (keyuser,address) VALUES ('01901411468',1);;
+SQL Error: ERRO:  duplicar valor da chave viola a restrição de unicidade "conector_pkey"
+DETAIL:  Chave (keyuser)=(01901411468) já existe.
+08/08/2025 11:13:22: Erro: Imp Emergencial INSERT INTO CONECTOR (keyuser,address) VALUES ('11110',5);;
+SQL Error: ERRO:  duplicar valor da chave viola a restrição de unicidade "conector_pkey"
+DETAIL:  Chave (keyuser)=(11110) já existe.
+08/08/2025 11:13:22: Erro: Imp Emergencial INSERT INTO CONECTOR (keyuser,address) VALUES ('09000',5);;
+SQL Error: ERRO:  duplicar valor da chave viola a restrição de unicidade "conector_pkey"
+DETAIL:  Chave (keyuser)=(09000) já existe.
+08/08/2025 11:13:23: Erro: Imp Emergencial INSERT INTO CONECTOR (keyuser,address) VALUES ('74896448874',1);;
+SQL Error: ERRO:  duplicar valor da chave viola a restrição de unicidade "conector_pkey"
+DETAIL:  Chave (keyuser)=(74896448874) já existe.
+08/08/2025 11:13:23: Erro: Imp Emergencial INSERT INTO CONECTOR (keyuser,address) VALUES ('74897459191',1);;
+SQL Error: ERRO:  duplicar valor da chave viola a restrição de unicidade "conector_pkey"
+DETAIL:  Chave (keyuser)=(74897459191) já existe.
+08/08/2025 11:13:23: Erro: Imp Emergencial INSERT INTO CONECTOR (keyuser,address) VALUES ('12173',5);;
+SQL Error: ERRO:  duplicar valor da chave viola a restrição de unicidade "conector_pkey"
+DETAIL:  Chave (keyuser)=(12173) já existe.
+08/08/2025 11:13:23: Erro: Imp Emergencial INSERT INTO CONECTOR (keyuser,address) VALUES ('74893441016',1);;
+SQL Error: ERRO:  duplicar valor da chave viola a restrição de unicidade "conector_pkey"
+DETAIL:  Chave (keyuser)=(74893441016) já existe.
+08/08/2025 11:13:23: Erro: Imp Emergencial INSERT INTO CONECTOR (keyuser,address) VALUES ('01907407661',1);;
+SQL Error: ERRO:  duplicar valor da chave viola a restrição de unicidade "conector_pkey"
+DETAIL:  Chave (keyuser)=(01907407661) já existe.
+08/08/2025 11:13:23: Erro: Imp Emergencial INSERT INTO CONECTOR (keyuser,address) VALUES ('01948414109',1);;
+SQL Error: ERRO:  duplicar valor da chave viola a restrição de unicidade "conector_pkey"
+DETAIL:  Chave (keyuser)=(01948414109) já existe.
+08/08/2025 11:13:23: Erro: Imp Emergencial INSERT INTO CONECTOR (keyuser,address) VALUES ('06018',5);;
+SQL Error: ERRO:  duplicar valor da chave viola a restrição de unicidade "conector_pkey"
+DETAIL:  Chave (keyuser)=(06018) já existe.
+08/08/2025 11:13:23: Erro: Imp Emergencial INSERT INTO CONECTOR (keyuser,address) VALUES ('01948414198',1);;
+SQL Error: ERRO:  duplicar valor da chave viola a restrição de unicidade "conector_pkey"
+DETAIL:  Chave (keyuser)=(01948414198) já existe.
+08/08/2025 11:13:23: Erro: Imp Emergencial INSERT INTO CONECTOR (keyuser,address) VALUES ('74898447117',1);;
+SQL Error: ERRO:  duplicar valor da chave viola a restrição de unicidade "conector_pkey"
+DETAIL:  Chave (keyuser)=(74898447117) já existe.
+08/08/2025 11:13:23: Erro: Imp Emergencial INSERT INTO CONECTOR (keyuser,address) VALUES ('74898448719',1);;
+SQL Error: ERRO:  duplicar valor da chave viola a restrição de unicidade "conector_pkey"
+DETAIL:  Chave (keyuser)=(74898448719) já existe.
+08/08/2025 11:13:23: Erro: Imp Emergencial INSERT INTO CONECTOR (keyuser,address) VALUES ('07000',5);;
+SQL Error: ERRO:  duplicar valor da chave viola a restrição de unicidade "conector_pkey"
+DETAIL:  Chave (keyuser)=(07000) já existe.
+08/08/2025 11:13:23: Erro: Imp Emergencial INSERT INTO CONECTOR (keyuser,address) VALUES ('74893441075',1);;
+SQL Error: ERRO:  duplicar valor da chave viola a restrição de unicidade "conector_pkey"
+DETAIL:  Chave (keyuser)=(74893441075) já existe.
+08/08/2025 11:13:23: Erro: Imp Emergencial INSERT INTO CONECTOR (keyuser,address) VALUES ('74893441068',1);;
+SQL Error: ERRO:  duplicar valor da chave viola a restrição de unicidade "conector_pkey"
+DETAIL:  Chave (keyuser)=(74893441068) já existe.
+08/08/2025 11:13:23: Erro: Imp Emergencial INSERT INTO CONECTOR (keyuser,address) VALUES ('74895459810',1);;
+SQL Error: ERRO:  duplicar valor da chave viola a restrição de unicidade "conector_pkey"
+DETAIL:  Chave (keyuser)=(74895459810) já existe.
+08/08/2025 11:13:23: Erro: Imp Emergencial INSERT INTO CONECTOR (keyuser,address) VALUES ('74859441783',1);;
+SQL Error: ERRO:  duplicar valor da chave viola a restrição de unicidade "conector_pkey"
+DETAIL:  Chave (keyuser)=(74859441783) já existe.
+08/08/2025 11:13:23: Erro: Imp Emergencial INSERT INTO CONECTOR (keyuser,address) VALUES ('74899440239',1);;
+SQL Error: ERRO:  duplicar valor da chave viola a restrição de unicidade "conector_pkey"
+DETAIL:  Chave (keyuser)=(74899440239) já existe.
+08/08/2025 11:13:23: Erro: Imp Emergencial INSERT INTO CONECTOR (keyuser,address) VALUES ('74859441533',1);;
+SQL Error: ERRO:  duplicar valor da chave viola a restrição de unicidade "conector_pkey"
+DETAIL:  Chave (keyuser)=(74859441533) já existe.
+08/08/2025 11:13:23: Erro: Imp Emergencial INSERT INTO CONECTOR (keyuser,address) VALUES ('01901411508',1);;
+SQL Error: ERRO:  duplicar valor da chave viola a restrição de unicidade "conector_pkey"
+DETAIL:  Chave (keyuser)=(01901411508) já existe.
+08/08/2025 11:13:23: Erro: Imp Emergencial INSERT INTO CONECTOR (keyuser,address) VALUES ('01901411462',1);;
+SQL Error: ERRO:  duplicar valor da chave viola a restrição de unicidade "conector_pkey"
+DETAIL:  Chave (keyuser)=(01901411462) já existe.
+08/08/2025 11:13:23: Erro: Imp Emergencial INSERT INTO CONECTOR (keyuser,address) VALUES ('74899447954',1);;
+SQL Error: ERRO:  duplicar valor da chave viola a restrição de unicidade "conector_pkey"
+DETAIL:  Chave (keyuser)=(74899447954) já existe.
+08/08/2025 11:13:23: Erro: Imp Emergencial INSERT INTO CONECTOR (keyuser,address) VALUES ('74859441526',1);;
+SQL Error: ERRO:  duplicar valor da chave viola a restrição de unicidade "conector_pkey"
+DETAIL:  Chave (keyuser)=(74859441526) já existe.
+08/08/2025 11:13:23: Erro: Imp Emergencial INSERT INTO CONECTOR (keyuser,address) VALUES ('74898449084',1);;
+SQL Error: ERRO:  duplicar valor da chave viola a restrição de unicidade "conector_pkey"
+DETAIL:  Chave (keyuser)=(74898449084) já existe.
+08/08/2025 11:13:23: Erro: Imp Emergencial INSERT INTO CONECTOR (keyuser,address) VALUES ('01903411716',1);;
+SQL Error: ERRO:  duplicar valor da chave viola a restrição de unicidade "conector_pkey"
+DETAIL:  Chave (keyuser)=(01903411716) já existe.
+08/08/2025 11:13:23: Erro: Imp Emergencial INSERT INTO CONECTOR (keyuser,address) VALUES ('74898449083',1);;
+SQL Error: ERRO:  duplicar valor da chave viola a restrição de unicidade "conector_pkey"
+DETAIL:  Chave (keyuser)=(74898449083) já existe.
+08/08/2025 11:13:23: Erro: Imp Emergencial INSERT INTO CONECTOR (keyuser,address) VALUES ('74890440908',1);;
+SQL Error: ERRO:  duplicar valor da chave viola a restrição de unicidade "conector_pkey"
+DETAIL:  Chave (keyuser)=(74890440908) já existe.
+08/08/2025 11:13:23: Erro: Imp Emergencial INSERT INTO CONECTOR (keyuser,address) VALUES ('01903411710',1);;
+SQL Error: ERRO:  duplicar valor da chave viola a restrição de unicidade "conector_pkey"
+DETAIL:  Chave (keyuser)=(01903411710) já existe.
+08/08/2025 11:13:23: Erro: Imp Emergencial INSERT INTO CONECTOR (keyuser,address) VALUES ('01901411571',1);;
+SQL Error: ERRO:  duplicar valor da chave viola a restrição de unicidade "conector_pkey"
+DETAIL:  Chave (keyuser)=(01901411571) já existe.
+08/08/2025 11:13:23: Erro: Imp Emergencial INSERT INTO CONECTOR (keyuser,address) VALUES ('01903412561',1);;
+SQL Error: ERRO:  duplicar valor da chave viola a restrição de unicidade "conector_pkey"
+DETAIL:  Chave (keyuser)=(01903412561) já existe.
+08/08/2025 11:13:23: Erro: Imp Emergencial INSERT INTO CONECTOR (keyuser,address) VALUES ('74899440352',1);;
+SQL Error: ERRO:  duplicar valor da chave viola a restrição de unicidade "conector_pkey"
+DETAIL:  Chave (keyuser)=(74899440352) já existe.
+08/08/2025 11:13:23: Erro: Imp Emergencial INSERT INTO CONECTOR (keyuser,address) VALUES ('01903411700',1);;
+SQL Error: ERRO:  duplicar valor da chave viola a restrição de unicidade "conector_pkey"
+DETAIL:  Chave (keyuser)=(01903411700) já existe.
+08/08/2025 11:13:23: Erro: Imp Emergencial INSERT INTO CONECTOR (keyuser,address) VALUES ('74899440223',1);;
+SQL Error: ERRO:  duplicar valor da chave viola a restrição de unicidade "conector_pkey"
+DETAIL:  Chave (keyuser)=(74899440223) já existe.
+08/08/2025 11:13:23: Erro: Imp Emergencial INSERT INTO CONECTOR (keyuser,address) VALUES ('01903411712',1);;
+SQL Error: ERRO:  duplicar valor da chave viola a restrição de unicidade "conector_pkey"
+DETAIL:  Chave (keyuser)=(01903411712) já existe.
+08/08/2025 11:13:23: Erro: Imp Emergencial INSERT INTO CONECTOR (keyuser,address) VALUES ('01903411706',1);;
+SQL Error: ERRO:  duplicar valor da chave viola a restrição de unicidade "conector_pkey"
+DETAIL:  Chave (keyuser)=(01903411706) já existe.
+08/08/2025 11:13:23: Erro: Imp Emergencial INSERT INTO CONECTOR (keyuser,address) VALUES ('74899440244',1);;
+SQL Error: ERRO:  duplicar valor da chave viola a restrição de unicidade "conector_pkey"
+DETAIL:  Chave (keyuser)=(74899440244) já existe.
+08/08/2025 11:13:23: Erro: Imp Emergencial INSERT INTO CONECTOR (keyuser,address) VALUES ('74895459116',1);;
+SQL Error: ERRO:  duplicar valor da chave viola a restrição de unicidade "conector_pkey"
+DETAIL:  Chave (keyuser)=(74895459116) já existe.
+08/08/2025 11:13:23: Erro: Imp Emergencial INSERT INTO CONECTOR (keyuser,address) VALUES ('74894441912',1);;
+SQL Error: ERRO:  duplicar valor da chave viola a restrição de unicidade "conector_pkey"
+DETAIL:  Chave (keyuser)=(74894441912) já existe.
+08/08/2025 11:13:23: Erro: Imp Emergencial INSERT INTO CONECTOR (keyuser,address) VALUES ('01903411779',1);;
+SQL Error: ERRO:  duplicar valor da chave viola a restrição de unicidade "conector_pkey"
+DETAIL:  Chave (keyuser)=(01903411779) já existe.
+08/08/2025 11:13:23: Erro: Imp Emergencial INSERT INTO CONECTOR (keyuser,address) VALUES ('01903411720',1);;
+SQL Error: ERRO:  duplicar valor da chave viola a restrição de unicidade "conector_pkey"
+DETAIL:  Chave (keyuser)=(01903411720) já existe.
+08/08/2025 11:13:23: Erro: Imp Emergencial INSERT INTO CONECTOR (keyuser,address) VALUES ('74859441543',1);;
+SQL Error: ERRO:  duplicar valor da chave viola a restrição de unicidade "conector_pkey"
+DETAIL:  Chave (keyuser)=(74859441543) já existe.
+08/08/2025 11:13:23: Erro: Imp Emergencial INSERT INTO CONECTOR (keyuser,address) VALUES ('01902414138',1);;
+SQL Error: ERRO:  duplicar valor da chave viola a restrição de unicidade "conector_pkey"
+DETAIL:  Chave (keyuser)=(01902414138) já existe.
+08/08/2025 11:13:23: Erro: Imp Emergencial INSERT INTO CONECTOR (keyuser,address) VALUES ('01903411737',1);;
+SQL Error: ERRO:  duplicar valor da chave viola a restrição de unicidade "conector_pkey"
+DETAIL:  Chave (keyuser)=(01903411737) já existe.
+08/08/2025 11:13:23: Erro: Imp Emergencial INSERT INTO CONECTOR (keyuser,address) VALUES ('01906407252',1);;
+SQL Error: ERRO:  duplicar valor da chave viola a restrição de unicidade "conector_pkey"
+DETAIL:  Chave (keyuser)=(01906407252) já existe.
+08/08/2025 11:13:23: Erro: Imp Emergencial INSERT INTO CONECTOR (keyuser,address) VALUES ('01943414871',1);;
+SQL Error: ERRO:  duplicar valor da chave viola a restrição de unicidade "conector_pkey"
+DETAIL:  Chave (keyuser)=(01943414871) já existe.
+08/08/2025 11:13:23: Erro: Imp Emergencial INSERT INTO CONECTOR (keyuser,address) VALUES ('74859441255',1);;
+SQL Error: ERRO:  duplicar valor da chave viola a restrição de unicidade "conector_pkey"
+DETAIL:  Chave (keyuser)=(74859441255) já existe.
+08/08/2025 11:13:23: Erro: Imp Emergencial INSERT INTO CONECTOR (keyuser,address) VALUES ('74850441838',1);;
+SQL Error: ERRO:  duplicar valor da chave viola a restrição de unicidade "conector_pkey"
+DETAIL:  Chave (keyuser)=(74850441838) já existe.
+08/08/2025 11:13:23: Erro: Imp Emergencial INSERT INTO CONECTOR (keyuser,address) VALUES ('74859441522',1);;
+SQL Error: ERRO:  duplicar valor da chave viola a restrição de unicidade "conector_pkey"
+DETAIL:  Chave (keyuser)=(74859441522) já existe.
+08/08/2025 11:13:23: Erro: Imp Emergencial INSERT INTO CONECTOR (keyuser,address) VALUES ('01901419598',1);;
+SQL Error: ERRO:  duplicar valor da chave viola a restrição de unicidade "conector_pkey"
+DETAIL:  Chave (keyuser)=(01901419598) já existe.
+08/08/2025 11:13:23: Erro: Imp Emergencial INSERT INTO CONECTOR (keyuser,address) VALUES ('01941414217',1);;
+SQL Error: ERRO:  duplicar valor da chave viola a restrição de unicidade "conector_pkey"
+DETAIL:  Chave (keyuser)=(01941414217) já existe.
+08/08/2025 11:13:23: Erro: Imp Emergencial INSERT INTO CONECTOR (keyuser,address) VALUES ('74890443867',1);;
+SQL Error: ERRO:  duplicar valor da chave viola a restrição de unicidade "conector_pkey"
+DETAIL:  Chave (keyuser)=(74890443867) já existe.
+08/08/2025 11:13:23: Erro: Imp Emergencial INSERT INTO CONECTOR (keyuser,address) VALUES ('74850441834',1);;
+SQL Error: ERRO:  duplicar valor da chave viola a restrição de unicidade "conector_pkey"
+DETAIL:  Chave (keyuser)=(74850441834) já existe.
+08/08/2025 11:13:23: Erro: Imp Emergencial INSERT INTO CONECTOR (keyuser,address) VALUES ('74898449098',1);;
+SQL Error: ERRO:  duplicar valor da chave viola a restrição de unicidade "conector_pkey"
+DETAIL:  Chave (keyuser)=(74898449098) já existe.
+08/08/2025 11:13:23: Erro: Imp Emergencial INSERT INTO CONECTOR (keyuser,address) VALUES ('01904414534',1);;
+SQL Error: ERRO:  duplicar valor da chave viola a restrição de unicidade "conector_pkey"
+DETAIL:  Chave (keyuser)=(01904414534) já existe.
+08/08/2025 11:13:23: Erro: Imp Emergencial INSERT INTO CONECTOR (keyuser,address) VALUES ('01903411969',1);;
+SQL Error: ERRO:  duplicar valor da chave viola a restrição de unicidade "conector_pkey"
+DETAIL:  Chave (keyuser)=(01903411969) já existe.
+08/08/2025 11:13:23: Erro: Imp Emergencial INSERT INTO CONECTOR (keyuser,address) VALUES ('74897459174',1);;
+SQL Error: ERRO:  duplicar valor da chave viola a restrição de unicidade "conector_pkey"
+DETAIL:  Chave (keyuser)=(74897459174) já existe.
+08/08/2025 11:13:23: Erro: Imp Emergencial INSERT INTO CONECTOR (keyuser,address) VALUES ('74850441836',1);;
+SQL Error: ERRO:  duplicar valor da chave viola a restrição de unicidade "conector_pkey"
+DETAIL:  Chave (keyuser)=(74850441836) já existe.
+08/08/2025 11:13:23: Erro: Imp Emergencial INSERT INTO CONECTOR (keyuser,address) VALUES ('74895459875',1);;
+SQL Error: ERRO:  duplicar valor da chave viola a restrição de unicidade "conector_pkey"
+DETAIL:  Chave (keyuser)=(74895459875) já existe.
+08/08/2025 11:13:23: Erro: Imp Emergencial INSERT INTO CONECTOR (keyuser,address) VALUES ('74894441992',1);;
+SQL Error: ERRO:  duplicar valor da chave viola a restrição de unicidade "conector_pkey"
+DETAIL:  Chave (keyuser)=(74894441992) já existe.
+08/08/2025 11:13:23: Erro: Imp Emergencial INSERT INTO CONECTOR (keyuser,address) VALUES ('01941414218',1);;
+SQL Error: ERRO:  duplicar valor da chave viola a restrição de unicidade "conector_pkey"
+DETAIL:  Chave (keyuser)=(01941414218) já existe.
+08/08/2025 11:13:23: Erro: Imp Emergencial INSERT INTO CONECTOR (keyuser,address) VALUES ('74850441831',1);;
+SQL Error: ERRO:  duplicar valor da chave viola a restrição de unicidade "conector_pkey"
+DETAIL:  Chave (keyuser)=(74850441831) já existe.
+08/08/2025 11:13:23: Erro: Imp Emergencial INSERT INTO CONECTOR (keyuser,address) VALUES ('08500',5);;
+SQL Error: ERRO:  duplicar valor da chave viola a restrição de unicidade "conector_pkey"
+DETAIL:  Chave (keyuser)=(08500) já existe.
+08/08/2025 11:13:23: Erro: Imp Emergencial INSERT INTO CONECTOR (keyuser,address) VALUES ('01904414540',1);;
+SQL Error: ERRO:  duplicar valor da chave viola a restrição de unicidade "conector_pkey"
+DETAIL:  Chave (keyuser)=(01904414540) já existe.
+08/08/2025 11:13:24: Erro: Imp Emergencial INSERT INTO CONECTOR (keyuser,address) VALUES ('01901409665',1);;
+SQL Error: ERRO:  duplicar valor da chave viola a restrição de unicidade "conector_pkey"
+DETAIL:  Chave (keyuser)=(01901409665) já existe.
+08/08/2025 11:13:24: Erro: Imp Emergencial INSERT INTO CONECTOR (keyuser,address) VALUES ('74894441951',1);;
+SQL Error: ERRO:  duplicar valor da chave viola a restrição de unicidade "conector_pkey"
+DETAIL:  Chave (keyuser)=(74894441951) já existe.
+08/08/2025 11:13:24: Erro: Imp Emergencial INSERT INTO CONECTOR (keyuser,address) VALUES ('74894441917',1);;
+SQL Error: ERRO:  duplicar valor da chave viola a restrição de unicidade "conector_pkey"
+DETAIL:  Chave (keyuser)=(74894441917) já existe.
+08/08/2025 11:13:24: Erro: Imp Emergencial INSERT INTO CONECTOR (keyuser,address) VALUES ('01906407632',1);;
+SQL Error: ERRO:  duplicar valor da chave viola a restrição de unicidade "conector_pkey"
+DETAIL:  Chave (keyuser)=(01906407632) já existe.
+08/08/2025 11:13:32: CANS.DBF do Generico copiado 0
+08/08/2025 11:13:32: CANS.NTX do Generico copiado 0
+08/08/2025 11:13:32: CANS_NOM.NTX do Generico copiado 0
+08/08/2025 11:13:35: Finalizando a m�quina.
+
+
+*******************************************************
+08/08/2025 11:13:38: fun��o internetconectada variavel lSite_InternetConectada=True
+08/08/2025 11:13:38: HttpGetFunc http://www.shotcolor.com.br/GetAtzVersion.php?exeVer=ozs8PTM/&dadoCli=NDg7OD0+Ozg5ozs9QkQ=&modCli=dWd2eGo=
+08/08/2025 11:13:39: HttpGetStrings
+08/08/2025 11:13:39: Erro:001 - teste ok
+
+08/08/2025 11:13:39: sRetornoHttp Erro:001 - teste ok
+
+08/08/2025 11:13:40: ReadyState=1 READYSTATE_INTERACTIVE3
+08/08/2025 11:13:41: ReadyState=1 READYSTATE_INTERACTIVE3
+08/08/2025 11:13:43: 
+<BODY>Object reference not set to an instance of an object.</BODY>
+08/08/2025 11:13:43: fun��o TestaAutenticacaoNoSite teste upload variavel lSite_InternetConectada=False
+08/08/2025 11:13:43: ValidaCNPJ
+08/08/2025 11:13:43: MID
+08/08/2025 11:13:43: VerificaNecessidadeAtualiacao
+08/08/2025 11:13:56: CANS.DBF do AC10000 copiado 14
+08/08/2025 11:13:56: CANS.NTX do AC10000 copiado 14
+08/08/2025 11:13:56: CANS_NOM.NTX do AC10000 copiado 14
+08/08/2025 11:16:13: Ver. Niveis Canister para abastecimento
+08/08/2025 11:16:13: Ver. APC
+08/08/2025 11:16:13: Show Autentica EAN
+08/08/2025 11:16:25: Autentica EAN OK
+08/08/2025 11:16:25: Add. 946
+08/08/2025 11:16:25: Movimenta Estoque
+08/08/2025 11:16:25: Update Corantes
+08/08/2025 11:16:25: Update Corantes 2
+08/08/2025 11:16:25: Commit
+08/08/2025 11:16:28: Ver. Niveis Canister para abastecimento
+08/08/2025 11:16:28: Ver. APC
+08/08/2025 11:16:28: Show Autentica EAN
+08/08/2025 11:16:42: Autentica EAN OK
+08/08/2025 11:16:42: Add. 946
+08/08/2025 11:16:42: Movimenta Estoque
+08/08/2025 11:16:42: Update Corantes
+08/08/2025 11:16:42: Update Corantes 2
+08/08/2025 11:16:42: Commit
+08/08/2025 11:16:45: Ver. Niveis Canister para abastecimento
+08/08/2025 11:16:45: Ver. APC
+08/08/2025 11:16:45: Show Autentica EAN
+08/08/2025 11:17:04: Autentica EAN OK
+08/08/2025 11:17:04: Add. 946
+08/08/2025 11:17:04: Movimenta Estoque
+08/08/2025 11:17:04: Update Corantes
+08/08/2025 11:17:04: Update Corantes 2
+08/08/2025 11:17:04: Commit
+08/08/2025 11:17:05: Ver. Niveis Canister para abastecimento
+08/08/2025 11:17:05: Ver. APC
+08/08/2025 11:17:06: Show Autentica EAN
+08/08/2025 11:17:18: Autentica EAN OK
+08/08/2025 11:17:18: Add. 946
+08/08/2025 11:17:18: Movimenta Estoque
+08/08/2025 11:17:18: Update Corantes
+08/08/2025 11:17:18: Update Corantes 2
+08/08/2025 11:17:18: Commit
+08/08/2025 11:17:21: Ver. Niveis Canister para abastecimento
+08/08/2025 11:17:21: Ver. APC
+08/08/2025 11:17:21: Show Autentica EAN
+08/08/2025 11:17:35: Autentica EAN OK
+08/08/2025 11:17:35: Add. 946
+08/08/2025 11:17:35: Movimenta Estoque
+08/08/2025 11:17:35: Update Corantes
+08/08/2025 11:17:35: Update Corantes 2
+08/08/2025 11:17:35: Commit
+08/08/2025 11:17:37: Ver. Niveis Canister para abastecimento
+08/08/2025 11:17:37: Ver. APC
+08/08/2025 11:17:37: Show Autentica EAN
+08/08/2025 11:17:49: Autentica EAN OK
+08/08/2025 11:17:49: Add. 946
+08/08/2025 11:17:49: Movimenta Estoque
+08/08/2025 11:17:49: Update Corantes
+08/08/2025 11:17:49: Update Corantes 2
+08/08/2025 11:17:49: Commit
+08/08/2025 11:17:51: Ver. Niveis Canister para abastecimento
+08/08/2025 11:17:51: Ver. APC
+08/08/2025 11:17:51: Show Autentica EAN
+08/08/2025 11:18:06: Autentica EAN OK
+08/08/2025 11:18:06: Add. 946
+08/08/2025 11:18:06: Movimenta Estoque
+08/08/2025 11:18:06: Update Corantes
+08/08/2025 11:18:06: Update Corantes 2
+08/08/2025 11:18:06: Commit
+08/08/2025 11:18:07: Ver. Niveis Canister para abastecimento
+08/08/2025 11:18:07: Ver. APC
+08/08/2025 11:18:08: Show Autentica EAN
+08/08/2025 11:18:21: Autentica EAN OK
+08/08/2025 11:18:21: Add. 946
+08/08/2025 11:18:21: Movimenta Estoque
+08/08/2025 11:18:21: Update Corantes
+08/08/2025 11:18:21: Update Corantes 2
+08/08/2025 11:18:21: Commit
+08/08/2025 11:18:24: Ver. Niveis Canister para abastecimento
+08/08/2025 11:18:24: Ver. APC
+08/08/2025 11:18:24: Show Autentica EAN
+08/08/2025 11:18:38: Autentica EAN OK
+08/08/2025 11:18:38: Add. 946
+08/08/2025 11:18:38: Movimenta Estoque
+08/08/2025 11:18:38: Update Corantes
+08/08/2025 11:18:38: Update Corantes 2
+08/08/2025 11:18:38: Commit
+08/08/2025 11:18:39: Ver. Niveis Canister para abastecimento
+08/08/2025 11:18:39: Ver. APC
+08/08/2025 11:18:39: Show Autentica EAN
+08/08/2025 11:19:14: Autentica EAN OK
+08/08/2025 11:19:14: Add. 946
+08/08/2025 11:19:14: Movimenta Estoque
+08/08/2025 11:19:14: Update Corantes
+08/08/2025 11:19:14: Update Corantes 2
+08/08/2025 11:19:14: Commit
+08/08/2025 11:19:17: Ver. Niveis Canister para abastecimento
+08/08/2025 11:19:17: Ver. APC
+08/08/2025 11:19:17: Show Autentica EAN
+08/08/2025 11:19:45: Autentica EAN OK
+08/08/2025 11:19:45: Add. 946
+08/08/2025 11:19:45: Movimenta Estoque
+08/08/2025 11:19:45: Update Corantes
+08/08/2025 11:19:45: Update Corantes 2
+08/08/2025 11:19:45: Commit
+08/08/2025 11:19:47: Ver. Niveis Canister para abastecimento
+08/08/2025 11:19:47: Ver. APC
+08/08/2025 11:19:47: Show Autentica EAN
+08/08/2025 11:19:58: Autentica EAN OK
+08/08/2025 11:19:58: Add. 946
+08/08/2025 11:19:58: Movimenta Estoque
+08/08/2025 11:19:58: Update Corantes
+08/08/2025 11:19:58: Update Corantes 2
+08/08/2025 11:19:58: Commit
+08/08/2025 11:20:01: Ver. Niveis Canister para abastecimento
+08/08/2025 11:20:01: Ver. APC
+08/08/2025 11:20:01: Show Autentica EAN
+08/08/2025 11:20:14: Autentica EAN OK
+08/08/2025 11:20:14: Add. 946
+08/08/2025 11:20:14: Movimenta Estoque
+08/08/2025 11:20:14: Update Corantes
+08/08/2025 11:20:14: Update Corantes 2
+08/08/2025 11:20:14: Commit
+08/08/2025 11:20:16: Ver. Niveis Canister para abastecimento
+08/08/2025 11:20:16: Ver. APC
+08/08/2025 11:20:16: Show Autentica EAN
+08/08/2025 11:20:27: Autentica EAN OK
+08/08/2025 11:20:27: Add. 946
+08/08/2025 11:20:27: Movimenta Estoque
+08/08/2025 11:20:27: Update Corantes
+08/08/2025 11:20:27: Update Corantes 2
+08/08/2025 11:20:27: Commit
+08/08/2025 11:20:29: Ver. Niveis Canister para abastecimento
+08/08/2025 11:20:29: Ver. APC
+08/08/2025 11:20:29: Show Autentica EAN
+08/08/2025 11:20:48: Autentica EAN OK
+08/08/2025 11:20:48: Add. 946
+08/08/2025 11:20:48: Movimenta Estoque
+08/08/2025 11:20:48: Update Corantes
+08/08/2025 11:20:48: Update Corantes 2
+08/08/2025 11:20:48: Commit
+08/08/2025 11:20:50: Ver. Niveis Canister para abastecimento
+08/08/2025 11:20:50: Ver. APC
+08/08/2025 11:20:50: Show Autentica EAN
+08/08/2025 11:21:00: Autentica EAN OK
+08/08/2025 11:21:00: Add. 946
+08/08/2025 11:21:00: Movimenta Estoque
+08/08/2025 11:21:00: Update Corantes
+08/08/2025 11:21:00: Update Corantes 2
+08/08/2025 11:21:00: Commit
+08/08/2025 11:21:03: Ver. Niveis Canister para abastecimento
+08/08/2025 11:21:03: Ver. APC
+08/08/2025 11:21:03: Show Autentica EAN
+08/08/2025 11:21:15: Autentica EAN OK
+08/08/2025 11:21:15: Add. 946
+08/08/2025 11:21:15: Movimenta Estoque
+08/08/2025 11:21:15: Update Corantes
+08/08/2025 11:21:15: Update Corantes 2
+08/08/2025 11:21:15: Commit
+08/08/2025 11:21:17: Ver. Niveis Canister para abastecimento
+08/08/2025 11:21:17: Ver. APC
+08/08/2025 11:21:17: Show Autentica EAN
+08/08/2025 11:21:29: Autentica EAN OK
+08/08/2025 11:21:29: Add. 946
+08/08/2025 11:21:29: Movimenta Estoque
+08/08/2025 11:21:29: Update Corantes
+08/08/2025 11:21:29: Update Corantes 2
+08/08/2025 11:21:29: Commit
+08/08/2025 11:21:36: Ver. Niveis Canister para abastecimento
+08/08/2025 11:21:36: Ver. APC
+08/08/2025 11:21:36: Show Autentica EAN
+08/08/2025 11:21:48: Autentica EAN OK
+08/08/2025 11:21:48: Add. 946
+08/08/2025 11:21:48: Movimenta Estoque
+08/08/2025 11:21:48: Update Corantes
+08/08/2025 11:21:48: Update Corantes 2
+08/08/2025 11:21:48: Commit
+08/08/2025 11:21:49: Ver. Niveis Canister para abastecimento
+08/08/2025 11:21:49: Ver. APC
+08/08/2025 11:21:49: Show Autentica EAN
+08/08/2025 11:22:00: Autentica EAN OK
+08/08/2025 11:22:00: Add. 946
+08/08/2025 11:22:00: Movimenta Estoque
+08/08/2025 11:22:00: Update Corantes
+08/08/2025 11:22:00: Update Corantes 2
+08/08/2025 11:22:00: Commit
+08/08/2025 11:22:03: Ver. Niveis Canister para abastecimento
+08/08/2025 11:22:03: Ver. APC
+08/08/2025 11:22:03: Show Autentica EAN
+08/08/2025 11:22:18: Autentica EAN OK
+08/08/2025 11:22:18: Add. 946
+08/08/2025 11:22:18: Movimenta Estoque
+08/08/2025 11:22:18: Update Corantes
+08/08/2025 11:22:18: Update Corantes 2
+08/08/2025 11:22:18: Commit
+08/08/2025 11:22:19: Ver. Niveis Canister para abastecimento
+08/08/2025 11:22:19: Ver. APC
+08/08/2025 11:22:19: Show Autentica EAN
+08/08/2025 11:22:52: Autentica EAN OK
+08/08/2025 11:22:52: Add. 946
+08/08/2025 11:22:52: Movimenta Estoque
+08/08/2025 11:22:52: Update Corantes
+08/08/2025 11:22:52: Update Corantes 2
+08/08/2025 11:22:52: Commit
+08/08/2025 11:23:18: SetTableHeight: 240
+08/08/2025 11:23:20: SetTableHeight: 0
+08/08/2025 11:23:20: GetStatus.
+08/08/2025 11:23:20: StatusCanPresent.
+08/08/2025 11:23:20: 4000
+08/08/2025 11:23:20: 4000
+08/08/2025 11:23:20: 4000
+08/08/2025 11:23:20: 4000
+08/08/2025 11:23:20: 4000
+08/08/2025 11:23:20: 4000
+08/08/2025 11:23:20: 4000
+08/08/2025 11:23:20: 4000
+08/08/2025 11:23:20: 4000
+08/08/2025 11:23:20: 4000
+08/08/2025 11:23:20: 4000
+08/08/2025 11:23:20: 4000
+08/08/2025 11:23:20: c:\shotcolor\formulacorob\formula.dat
+08/08/2025 11:23:20: 11,10.00
+08/08/2025 11:23:20: Localizada embalagem     1
+08/08/2025 11:23:20: Salvou f�rmula em c:\shotcolor\formulacorob\formula.dat
+08/08/2025 11:23:20: Vai Executar CDSend.exe
+08/08/2025 11:23:21: CDSend.exe executado
+08/08/2025 11:23:21: Abre Confirma��o
+08/08/2025 11:23:22: Aguardando comando OK do Usu�rio no CorobDriver. Checando C:\wuser\corobdriver\formula.bak (1 segundo)...
+08/08/2025 11:23:23: Aguardando comando OK do Usu�rio no CorobDriver. Checando C:\wuser\corobdriver\formula.bak (1 segundo)...
+08/08/2025 11:23:24: Aguardando comando OK do Usu�rio no CorobDriver. Checando C:\wuser\corobdriver\formula.bak (1 segundo)...
+08/08/2025 11:23:25: Aguardando comando OK do Usu�rio no CorobDriver. Checando C:\wuser\corobdriver\formula.bak (1 segundo)...
+08/08/2025 11:23:26: Aguardando comando OK do Usu�rio no CorobDriver. Checando C:\wuser\corobdriver\formula.bak (1 segundo)...
+08/08/2025 11:23:27: Aguardando comando OK do Usu�rio no CorobDriver. Checando C:\wuser\corobdriver\formula.bak (1 segundo)...
+08/08/2025 11:23:28: Aguardando comando OK do Usu�rio no CorobDriver. Checando C:\wuser\corobdriver\formula.bak (1 segundo)...
+08/08/2025 11:23:29: Aguardando comando OK do Usu�rio no CorobDriver. Checando C:\wuser\corobdriver\formula.bak (1 segundo)...
+08/08/2025 11:23:30: Aguardando comando OK do Usu�rio no CorobDriver. Checando C:\wuser\corobdriver\formula.bak (1 segundo)...
+08/08/2025 11:23:31: Aguardando comando OK do Usu�rio no CorobDriver. Checando C:\wuser\corobdriver\formula.bak (1 segundo)...
+08/08/2025 11:23:32: Aguardando comando OK do Usu�rio no CorobDriver. Checando C:\wuser\corobdriver\formula.bak (1 segundo)...
+08/08/2025 11:23:33: Aguardando comando OK do Usu�rio no CorobDriver. Checando C:\wuser\corobdriver\formula.bak (1 segundo)...
+08/08/2025 11:23:34: Aguardando comando OK do Usu�rio no CorobDriver. Checando C:\wuser\corobdriver\formula.bak (1 segundo)...
+08/08/2025 11:23:35: Aguardando comando OK do Usu�rio no CorobDriver. Checando C:\wuser\corobdriver\formula.bak (1 segundo)...
+08/08/2025 11:23:36: Aguardando comando OK do Usu�rio no CorobDriver. Checando C:\wuser\corobdriver\formula.bak (1 segundo)...
+08/08/2025 11:23:37: Aguardando comando OK do Usu�rio no CorobDriver. Checando C:\wuser\corobdriver\formula.bak (1 segundo)...
+08/08/2025 11:23:37: Minimiza CorobDriver
+08/08/2025 11:24:01: Dosagem solicitada: 5496
+08/08/2025 11:24:01: Dosando m�quina autom�tica...
+08/08/2025 11:24:01: Verificando quantidade de corantes...
+08/08/2025 11:24:01: Carregando par�metros da plataforma e string da f�rmula...
+08/08/2025 11:24:01: Ajustando altura da plataforma para a coloca��o da embalagem...
+08/08/2025 11:24:01: SetTableHeight: 100
+08/08/2025 11:24:01: Aguardando confirma��o da dosagem...
+08/08/2025 11:24:02: Pedido da dosagem confirmada!
+08/08/2025 11:24:06: Dosagem v�lida: 5496
+08/08/2025 11:24:06: Ajustando altura da plataforma para a dosagem...
+08/08/2025 11:24:06: SetTableHeight: 50
+08/08/2025 11:24:06: Verificando a presen�a da embalagem...
+08/08/2025 11:24:06: GetStatus.
+08/08/2025 11:24:06: StatusCanPresent.
+08/08/2025 11:24:06: Executando comando de dosagem...
+08/08/2025 11:24:07: 4000
+08/08/2025 11:24:07: 4000
+08/08/2025 11:24:07: 4000
+08/08/2025 11:24:07: 4000
+08/08/2025 11:24:07: 4000
+08/08/2025 11:24:07: 4000
+08/08/2025 11:24:07: 4000
+08/08/2025 11:24:07: 4000
+08/08/2025 11:24:07: 4000
+08/08/2025 11:24:07: 4000
+08/08/2025 11:24:07: 4000
+08/08/2025 11:24:07: 4000
+08/08/2025 11:24:07: c:\shotcolor\formulacorob\formula.dat
+08/08/2025 11:24:07: 7,7.80,11,3.40,8,2.50
+08/08/2025 11:24:07: Localizada embalagem     1
+08/08/2025 11:24:07: Salvou f�rmula em c:\shotcolor\formulacorob\formula.dat
+08/08/2025 11:24:07: Vai Executar CDSend.exe
+08/08/2025 11:24:07: CDSend.exe executado
+08/08/2025 11:24:07: Abre Confirma��o
+08/08/2025 11:24:08: Aguardando comando OK do Usu�rio no CorobDriver. Checando C:\wuser\corobdriver\formula.bak (1 segundo)...
+08/08/2025 11:24:09: Aguardando comando OK do Usu�rio no CorobDriver. Checando C:\wuser\corobdriver\formula.bak (1 segundo)...
+08/08/2025 11:24:10: Aguardando comando OK do Usu�rio no CorobDriver. Checando C:\wuser\corobdriver\formula.bak (1 segundo)...
+08/08/2025 11:24:11: Aguardando comando OK do Usu�rio no CorobDriver. Checando C:\wuser\corobdriver\formula.bak (1 segundo)...
+08/08/2025 11:24:12: Aguardando comando OK do Usu�rio no CorobDriver. Checando C:\wuser\corobdriver\formula.bak (1 segundo)...
+08/08/2025 11:24:13: Aguardando comando OK do Usu�rio no CorobDriver. Checando C:\wuser\corobdriver\formula.bak (1 segundo)...
+08/08/2025 11:24:14: Aguardando comando OK do Usu�rio no CorobDriver. Checando C:\wuser\corobdriver\formula.bak (1 segundo)...
+08/08/2025 11:24:15: Aguardando comando OK do Usu�rio no CorobDriver. Checando C:\wuser\corobdriver\formula.bak (1 segundo)...
+08/08/2025 11:24:16: Aguardando comando OK do Usu�rio no CorobDriver. Checando C:\wuser\corobdriver\formula.bak (1 segundo)...
+08/08/2025 11:24:17: Aguardando comando OK do Usu�rio no CorobDriver. Checando C:\wuser\corobdriver\formula.bak (1 segundo)...
+08/08/2025 11:24:18: Aguardando comando OK do Usu�rio no CorobDriver. Checando C:\wuser\corobdriver\formula.bak (1 segundo)...
+08/08/2025 11:24:19: Aguardando comando OK do Usu�rio no CorobDriver. Checando C:\wuser\corobdriver\formula.bak (1 segundo)...
+08/08/2025 11:24:20: Aguardando comando OK do Usu�rio no CorobDriver. Checando C:\wuser\corobdriver\formula.bak (1 segundo)...
+08/08/2025 11:24:21: Aguardando comando OK do Usu�rio no CorobDriver. Checando C:\wuser\corobdriver\formula.bak (1 segundo)...
+08/08/2025 11:24:21: Minimiza CorobDriver
+08/08/2025 11:24:21: Baixando estoque da base 681...
+08/08/2025 11:24:21: Baixando estoque dos corantes 7...
+08/08/2025 11:24:21: Baixando estoque dos corantes 11...
+08/08/2025 11:24:21: Baixando estoque dos corantes 8...
+08/08/2025 11:24:31: Baixando fila de dosagem...
+08/08/2025 11:25:33: Dosagem solicitada: 5497
+08/08/2025 11:25:33: Dosando m�quina autom�tica...
+08/08/2025 11:25:33: Verificando quantidade de corantes...
+08/08/2025 11:25:33: Carregando par�metros da plataforma e string da f�rmula...
+08/08/2025 11:25:33: Ajustando altura da plataforma para a coloca��o da embalagem...
+08/08/2025 11:25:34: SetTableHeight: 100
+08/08/2025 11:25:34: Aguardando confirma��o da dosagem...
+08/08/2025 11:25:35: Pedido da dosagem confirmada!
+08/08/2025 11:25:42: Dosagem v�lida: 5497
+08/08/2025 11:25:42: Ajustando altura da plataforma para a dosagem...
+08/08/2025 11:25:42: SetTableHeight: 50
+08/08/2025 11:25:42: Verificando a presen�a da embalagem...
+08/08/2025 11:25:43: GetStatus.
+08/08/2025 11:25:43: StatusCanPresent.
+08/08/2025 11:25:43: Executando comando de dosagem...
+08/08/2025 11:25:43: 4000
+08/08/2025 11:25:43: 4000
+08/08/2025 11:25:43: 4000
+08/08/2025 11:25:43: 4000
+08/08/2025 11:25:43: 4000
+08/08/2025 11:25:43: 4000
+08/08/2025 11:25:43: 4000
+08/08/2025 11:25:43: 4000
+08/08/2025 11:25:43: 4000
+08/08/2025 11:25:43: 4000
+08/08/2025 11:25:43: 4000
+08/08/2025 11:25:43: 4000
+08/08/2025 11:25:43: c:\shotcolor\formulacorob\formula.dat
+08/08/2025 11:25:43: 7,7.80,11,3.40,8,2.50
+08/08/2025 11:25:43: Localizada embalagem     1
+08/08/2025 11:25:43: Salvou f�rmula em c:\shotcolor\formulacorob\formula.dat
+08/08/2025 11:25:43: Vai Executar CDSend.exe
+08/08/2025 11:25:43: CDSend.exe executado
+08/08/2025 11:25:43: Abre Confirma��o
+08/08/2025 11:25:44: Aguardando comando OK do Usu�rio no CorobDriver. Checando C:\wuser\corobdriver\formula.bak (1 segundo)...
+08/08/2025 11:25:45: Aguardando comando OK do Usu�rio no CorobDriver. Checando C:\wuser\corobdriver\formula.bak (1 segundo)...
+08/08/2025 11:25:46: Aguardando comando OK do Usu�rio no CorobDriver. Checando C:\wuser\corobdriver\formula.bak (1 segundo)...
+08/08/2025 11:25:47: Aguardando comando OK do Usu�rio no CorobDriver. Checando C:\wuser\corobdriver\formula.bak (1 segundo)...
+08/08/2025 11:25:48: Aguardando comando OK do Usu�rio no CorobDriver. Checando C:\wuser\corobdriver\formula.bak (1 segundo)...
+08/08/2025 11:25:49: Aguardando comando OK do Usu�rio no CorobDriver. Checando C:\wuser\corobdriver\formula.bak (1 segundo)...
+08/08/2025 11:25:50: Aguardando comando OK do Usu�rio no CorobDriver. Checando C:\wuser\corobdriver\formula.bak (1 segundo)...
+08/08/2025 11:25:51: Aguardando comando OK do Usu�rio no CorobDriver. Checando C:\wuser\corobdriver\formula.bak (1 segundo)...
+08/08/2025 11:25:52: Aguardando comando OK do Usu�rio no CorobDriver. Checando C:\wuser\corobdriver\formula.bak (1 segundo)...
+08/08/2025 11:25:53: Aguardando comando OK do Usu�rio no CorobDriver. Checando C:\wuser\corobdriver\formula.bak (1 segundo)...
+08/08/2025 11:25:54: Aguardando comando OK do Usu�rio no CorobDriver. Checando C:\wuser\corobdriver\formula.bak (1 segundo)...
+08/08/2025 11:25:55: Aguardando comando OK do Usu�rio no CorobDriver. Checando C:\wuser\corobdriver\formula.bak (1 segundo)...
+08/08/2025 11:25:56: Aguardando comando OK do Usu�rio no CorobDriver. Checando C:\wuser\corobdriver\formula.bak (1 segundo)...
+08/08/2025 11:25:57: Aguardando comando OK do Usu�rio no CorobDriver. Checando C:\wuser\corobdriver\formula.bak (1 segundo)...
+08/08/2025 11:25:58: Aguardando comando OK do Usu�rio no CorobDriver. Checando C:\wuser\corobdriver\formula.bak (1 segundo)...
+08/08/2025 11:25:59: Aguardando comando OK do Usu�rio no CorobDriver. Checando C:\wuser\corobdriver\formula.bak (1 segundo)...
+08/08/2025 11:26:00: Aguardando comando OK do Usu�rio no CorobDriver. Checando C:\wuser\corobdriver\formula.bak (1 segundo)...
+08/08/2025 11:26:00: Minimiza CorobDriver
+08/08/2025 11:26:00: Baixando estoque da base 681...
+08/08/2025 11:26:00: Baixando estoque dos corantes 7...
+08/08/2025 11:26:00: Baixando estoque dos corantes 11...
+08/08/2025 11:26:00: Baixando estoque dos corantes 8...
+08/08/2025 11:26:10: Baixando fila de dosagem...
+08/08/2025 11:28:45: SetTableHeight: 240
+08/08/2025 11:28:47: SetTableHeight: 0
+08/08/2025 11:28:47: GetStatus.
+08/08/2025 11:28:47: StatusCanPresent.
+08/08/2025 11:28:47: 4000
+08/08/2025 11:28:47: 4000
+08/08/2025 11:28:47: 4000
+08/08/2025 11:28:47: 4000
+08/08/2025 11:28:47: 4000
+08/08/2025 11:28:47: 4000
+08/08/2025 11:28:47: 4000
+08/08/2025 11:28:47: 4000
+08/08/2025 11:28:47: 4000
+08/08/2025 11:28:47: 4000
+08/08/2025 11:28:47: 4000
+08/08/2025 11:28:47: 4000
+08/08/2025 11:28:47: c:\shotcolor\formulacorob\formula.dat
+08/08/2025 11:28:47: 9,10.00
+08/08/2025 11:28:47: Localizada embalagem     1
+08/08/2025 11:28:47: Salvou f�rmula em c:\shotcolor\formulacorob\formula.dat
+08/08/2025 11:28:47: Vai Executar CDSend.exe
+08/08/2025 11:28:47: CDSend.exe executado
+08/08/2025 11:28:47: Abre Confirma��o
+08/08/2025 11:28:48: Aguardando comando OK do Usu�rio no CorobDriver. Checando C:\wuser\corobdriver\formula.bak (1 segundo)...
+08/08/2025 11:28:49: Aguardando comando OK do Usu�rio no CorobDriver. Checando C:\wuser\corobdriver\formula.bak (1 segundo)...
+08/08/2025 11:28:50: Aguardando comando OK do Usu�rio no CorobDriver. Checando C:\wuser\corobdriver\formula.bak (1 segundo)...
+08/08/2025 11:28:51: Aguardando comando OK do Usu�rio no CorobDriver. Checando C:\wuser\corobdriver\formula.bak (1 segundo)...
+08/08/2025 11:28:52: Aguardando comando OK do Usu�rio no CorobDriver. Checando C:\wuser\corobdriver\formula.bak (1 segundo)...
+08/08/2025 11:28:53: Aguardando comando OK do Usu�rio no CorobDriver. Checando C:\wuser\corobdriver\formula.bak (1 segundo)...
+08/08/2025 11:28:54: Aguardando comando OK do Usu�rio no CorobDriver. Checando C:\wuser\corobdriver\formula.bak (1 segundo)...
+08/08/2025 11:28:55: Aguardando comando OK do Usu�rio no CorobDriver. Checando C:\wuser\corobdriver\formula.bak (1 segundo)...
+08/08/2025 11:28:56: Aguardando comando OK do Usu�rio no CorobDriver. Checando C:\wuser\corobdriver\formula.bak (1 segundo)...
+08/08/2025 11:28:57: Aguardando comando OK do Usu�rio no CorobDriver. Checando C:\wuser\corobdriver\formula.bak (1 segundo)...
+08/08/2025 11:28:58: Aguardando comando OK do Usu�rio no CorobDriver. Checando C:\wuser\corobdriver\formula.bak (1 segundo)...
+08/08/2025 11:28:59: Aguardando comando OK do Usu�rio no CorobDriver. Checando C:\wuser\corobdriver\formula.bak (1 segundo)...
+08/08/2025 11:29:00: Aguardando comando OK do Usu�rio no CorobDriver. Checando C:\wuser\corobdriver\formula.bak (1 segundo)...
+08/08/2025 11:29:01: Aguardando comando OK do Usu�rio no CorobDriver. Checando C:\wuser\corobdriver\formula.bak (1 segundo)...
+08/08/2025 11:29:02: Aguardando comando OK do Usu�rio no CorobDriver. Checando C:\wuser\corobdriver\formula.bak (1 segundo)...
+08/08/2025 11:29:02: Minimiza CorobDriver
+08/08/2025 11:30:08: SetTableHeight: 240
+08/08/2025 11:30:16: SetTableHeight: 0
+08/08/2025 11:30:16: GetStatus.
+08/08/2025 11:30:16: StatusCanPresent.
+08/08/2025 11:30:16: 4000
+08/08/2025 11:30:16: 4000
+08/08/2025 11:30:16: 4000
+08/08/2025 11:30:16: 4000
+08/08/2025 11:30:16: 4000
+08/08/2025 11:30:16: 4000
+08/08/2025 11:30:16: 4000
+08/08/2025 11:30:16: 4000
+08/08/2025 11:30:16: 4000
+08/08/2025 11:30:16: 4000
+08/08/2025 11:30:16: 4000
+08/08/2025 11:30:16: 4000
+08/08/2025 11:30:16: c:\shotcolor\formulacorob\formula.dat
+08/08/2025 11:30:16: 8,10.00
+08/08/2025 11:30:16: Localizada embalagem     1
+08/08/2025 11:30:16: Salvou f�rmula em c:\shotcolor\formulacorob\formula.dat
+08/08/2025 11:30:16: Vai Executar CDSend.exe
+08/08/2025 11:30:17: CDSend.exe executado
+08/08/2025 11:30:17: Abre Confirma��o
+08/08/2025 11:30:18: Aguardando comando OK do Usu�rio no CorobDriver. Checando C:\wuser\corobdriver\formula.bak (1 segundo)...
+08/08/2025 11:30:19: Aguardando comando OK do Usu�rio no CorobDriver. Checando C:\wuser\corobdriver\formula.bak (1 segundo)...
+08/08/2025 11:30:20: Aguardando comando OK do Usu�rio no CorobDriver. Checando C:\wuser\corobdriver\formula.bak (1 segundo)...
+08/08/2025 11:30:21: Aguardando comando OK do Usu�rio no CorobDriver. Checando C:\wuser\corobdriver\formula.bak (1 segundo)...
+08/08/2025 11:30:22: Aguardando comando OK do Usu�rio no CorobDriver. Checando C:\wuser\corobdriver\formula.bak (1 segundo)...
+08/08/2025 11:30:23: Aguardando comando OK do Usu�rio no CorobDriver. Checando C:\wuser\corobdriver\formula.bak (1 segundo)...
+08/08/2025 11:30:24: Aguardando comando OK do Usu�rio no CorobDriver. Checando C:\wuser\corobdriver\formula.bak (1 segundo)...
+08/08/2025 11:30:25: Aguardando comando OK do Usu�rio no CorobDriver. Checando C:\wuser\corobdriver\formula.bak (1 segundo)...
+08/08/2025 11:30:26: Aguardando comando OK do Usu�rio no CorobDriver. Checando C:\wuser\corobdriver\formula.bak (1 segundo)...
+08/08/2025 11:30:27: Aguardando comando OK do Usu�rio no CorobDriver. Checando C:\wuser\corobdriver\formula.bak (1 segundo)...
+08/08/2025 11:30:28: Aguardando comando OK do Usu�rio no CorobDriver. Checando C:\wuser\corobdriver\formula.bak (1 segundo)...
+08/08/2025 11:30:29: Aguardando comando OK do Usu�rio no CorobDriver. Checando C:\wuser\corobdriver\formula.bak (1 segundo)...
+08/08/2025 11:30:30: Aguardando comando OK do Usu�rio no CorobDriver. Checando C:\wuser\corobdriver\formula.bak (1 segundo)...
+08/08/2025 11:30:31: Aguardando comando OK do Usu�rio no CorobDriver. Checando C:\wuser\corobdriver\formula.bak (1 segundo)...
+08/08/2025 11:30:32: Aguardando comando OK do Usu�rio no CorobDriver. Checando C:\wuser\corobdriver\formula.bak (1 segundo)...
+08/08/2025 11:30:33: Aguardando comando OK do Usu�rio no CorobDriver. Checando C:\wuser\corobdriver\formula.bak (1 segundo)...
+08/08/2025 11:30:34: Aguardando comando OK do Usu�rio no CorobDriver. Checando C:\wuser\corobdriver\formula.bak (1 segundo)...
+08/08/2025 11:30:35: Aguardando comando OK do Usu�rio no CorobDriver. Checando C:\wuser\corobdriver\formula.bak (1 segundo)...
+08/08/2025 11:30:36: Aguardando comando OK do Usu�rio no CorobDriver. Checando C:\wuser\corobdriver\formula.bak (1 segundo)...
+08/08/2025 11:30:37: Aguardando comando OK do Usu�rio no CorobDriver. Checando C:\wuser\corobdriver\formula.bak (1 segundo)...
+08/08/2025 11:30:38: Aguardando comando OK do Usu�rio no CorobDriver. Checando C:\wuser\corobdriver\formula.bak (1 segundo)...
+08/08/2025 11:30:39: Aguardando comando OK do Usu�rio no CorobDriver. Checando C:\wuser\corobdriver\formula.bak (1 segundo)...
+08/08/2025 11:30:40: Aguardando comando OK do Usu�rio no CorobDriver. Checando C:\wuser\corobdriver\formula.bak (1 segundo)...
+08/08/2025 11:30:41: Aguardando comando OK do Usu�rio no CorobDriver. Checando C:\wuser\corobdriver\formula.bak (1 segundo)...
+08/08/2025 11:30:42: Aguardando comando OK do Usu�rio no CorobDriver. Checando C:\wuser\corobdriver\formula.bak (1 segundo)...
+08/08/2025 11:30:43: Aguardando comando OK do Usu�rio no CorobDriver. Checando C:\wuser\corobdriver\formula.bak (1 segundo)...
+08/08/2025 11:30:44: Aguardando comando OK do Usu�rio no CorobDriver. Checando C:\wuser\corobdriver\formula.bak (1 segundo)...
+08/08/2025 11:30:45: Aguardando comando OK do Usu�rio no CorobDriver. Checando C:\wuser\corobdriver\formula.bak (1 segundo)...
+08/08/2025 11:30:46: Aguardando comando OK do Usu�rio no CorobDriver. Checando C:\wuser\corobdriver\formula.bak (1 segundo)...
+08/08/2025 11:30:46: Minimiza CorobDriver
+08/08/2025 11:31:22: SetTableHeight: 240
+08/08/2025 11:31:24: SetTableHeight: 0
+08/08/2025 11:31:24: GetStatus.
+08/08/2025 11:31:24: StatusCanPresent.
+08/08/2025 11:31:24: 4000
+08/08/2025 11:31:24: 4000
+08/08/2025 11:31:24: 4000
+08/08/2025 11:31:24: 4000
+08/08/2025 11:31:24: 4000
+08/08/2025 11:31:24: 4000
+08/08/2025 11:31:24: 4000
+08/08/2025 11:31:24: 4000
+08/08/2025 11:31:24: 4000
+08/08/2025 11:31:24: 4000
+08/08/2025 11:31:24: 4000
+08/08/2025 11:31:24: 4000
+08/08/2025 11:31:24: c:\shotcolor\formulacorob\formula.dat
+08/08/2025 11:31:24: 7,10.00
+08/08/2025 11:31:24: Localizada embalagem     1
+08/08/2025 11:31:24: Salvou f�rmula em c:\shotcolor\formulacorob\formula.dat
+08/08/2025 11:31:24: Vai Executar CDSend.exe
+08/08/2025 11:31:24: CDSend.exe executado
+08/08/2025 11:31:24: Abre Confirma��o
+08/08/2025 11:31:26: Aguardando comando OK do Usu�rio no CorobDriver. Checando C:\wuser\corobdriver\formula.bak (1 segundo)...
+08/08/2025 11:31:27: Aguardando comando OK do Usu�rio no CorobDriver. Checando C:\wuser\corobdriver\formula.bak (1 segundo)...
+08/08/2025 11:31:28: Aguardando comando OK do Usu�rio no CorobDriver. Checando C:\wuser\corobdriver\formula.bak (1 segundo)...
+08/08/2025 11:31:29: Aguardando comando OK do Usu�rio no CorobDriver. Checando C:\wuser\corobdriver\formula.bak (1 segundo)...
+08/08/2025 11:31:30: Aguardando comando OK do Usu�rio no CorobDriver. Checando C:\wuser\corobdriver\formula.bak (1 segundo)...
+08/08/2025 11:31:31: Aguardando comando OK do Usu�rio no CorobDriver. Checando C:\wuser\corobdriver\formula.bak (1 segundo)...
+08/08/2025 11:31:32: Aguardando comando OK do Usu�rio no CorobDriver. Checando C:\wuser\corobdriver\formula.bak (1 segundo)...
+08/08/2025 11:31:33: Aguardando comando OK do Usu�rio no CorobDriver. Checando C:\wuser\corobdriver\formula.bak (1 segundo)...
+08/08/2025 11:31:34: Aguardando comando OK do Usu�rio no CorobDriver. Checando C:\wuser\corobdriver\formula.bak (1 segundo)...
+08/08/2025 11:31:35: Aguardando comando OK do Usu�rio no CorobDriver. Checando C:\wuser\corobdriver\formula.bak (1 segundo)...
+08/08/2025 11:31:36: Aguardando comando OK do Usu�rio no CorobDriver. Checando C:\wuser\corobdriver\formula.bak (1 segundo)...
+08/08/2025 11:31:37: Aguardando comando OK do Usu�rio no CorobDriver. Checando C:\wuser\corobdriver\formula.bak (1 segundo)...
+08/08/2025 11:31:38: Aguardando comando OK do Usu�rio no CorobDriver. Checando C:\wuser\corobdriver\formula.bak (1 segundo)...
+08/08/2025 11:31:39: Aguardando comando OK do Usu�rio no CorobDriver. Checando C:\wuser\corobdriver\formula.bak (1 segundo)...
+08/08/2025 11:31:40: Aguardando comando OK do Usu�rio no CorobDriver. Checando C:\wuser\corobdriver\formula.bak (1 segundo)...
+08/08/2025 11:31:41: Aguardando comando OK do Usu�rio no CorobDriver. Checando C:\wuser\corobdriver\formula.bak (1 segundo)...
+08/08/2025 11:31:42: Aguardando comando OK do Usu�rio no CorobDriver. Checando C:\wuser\corobdriver\formula.bak (1 segundo)...
+08/08/2025 11:31:43: Aguardando comando OK do Usu�rio no CorobDriver. Checando C:\wuser\corobdriver\formula.bak (1 segundo)...
+08/08/2025 11:31:44: Aguardando comando OK do Usu�rio no CorobDriver. Checando C:\wuser\corobdriver\formula.bak (1 segundo)...
+08/08/2025 11:31:45: Aguardando comando OK do Usu�rio no CorobDriver. Checando C:\wuser\corobdriver\formula.bak (1 segundo)...
+08/08/2025 11:31:46: Aguardando comando OK do Usu�rio no CorobDriver. Checando C:\wuser\corobdriver\formula.bak (1 segundo)...
+08/08/2025 11:31:47: Aguardando comando OK do Usu�rio no CorobDriver. Checando C:\wuser\corobdriver\formula.bak (1 segundo)...
+08/08/2025 11:31:48: Aguardando comando OK do Usu�rio no CorobDriver. Checando C:\wuser\corobdriver\formula.bak (1 segundo)...
+08/08/2025 11:31:49: Aguardando comando OK do Usu�rio no CorobDriver. Checando C:\wuser\corobdriver\formula.bak (1 segundo)...
+08/08/2025 11:31:49: Minimiza CorobDriver
+08/08/2025 11:32:11: SetTableHeight: 240
+08/08/2025 11:32:13: SetTableHeight: 0
+08/08/2025 11:32:13: GetStatus.
+08/08/2025 11:32:13: StatusCanPresent.
+08/08/2025 11:32:13: 4000
+08/08/2025 11:32:13: 4000
+08/08/2025 11:32:13: 4000
+08/08/2025 11:32:13: 4000
+08/08/2025 11:32:13: 4000
+08/08/2025 11:32:13: 4000
+08/08/2025 11:32:13: 4000
+08/08/2025 11:32:13: 4000
+08/08/2025 11:32:13: 4000
+08/08/2025 11:32:13: 4000
+08/08/2025 11:32:13: 4000
+08/08/2025 11:32:13: 4000
+08/08/2025 11:32:13: c:\shotcolor\formulacorob\formula.dat
+08/08/2025 11:32:13: 6,10.00
+08/08/2025 11:32:13: Localizada embalagem     1
+08/08/2025 11:32:13: Salvou f�rmula em c:\shotcolor\formulacorob\formula.dat
+08/08/2025 11:32:13: Vai Executar CDSend.exe
+08/08/2025 11:32:13: CDSend.exe executado
+08/08/2025 11:32:13: Abre Confirma��o
+08/08/2025 11:32:14: Aguardando comando OK do Usu�rio no CorobDriver. Checando C:\wuser\corobdriver\formula.bak (1 segundo)...
+08/08/2025 11:32:15: Aguardando comando OK do Usu�rio no CorobDriver. Checando C:\wuser\corobdriver\formula.bak (1 segundo)...
+08/08/2025 11:32:16: Aguardando comando OK do Usu�rio no CorobDriver. Checando C:\wuser\corobdriver\formula.bak (1 segundo)...
+08/08/2025 11:32:17: Aguardando comando OK do Usu�rio no CorobDriver. Checando C:\wuser\corobdriver\formula.bak (1 segundo)...
+08/08/2025 11:32:18: Aguardando comando OK do Usu�rio no CorobDriver. Checando C:\wuser\corobdriver\formula.bak (1 segundo)...
+08/08/2025 11:32:19: Aguardando comando OK do Usu�rio no CorobDriver. Checando C:\wuser\corobdriver\formula.bak (1 segundo)...
+08/08/2025 11:32:20: Aguardando comando OK do Usu�rio no CorobDriver. Checando C:\wuser\corobdriver\formula.bak (1 segundo)...
+08/08/2025 11:32:21: Aguardando comando OK do Usu�rio no CorobDriver. Checando C:\wuser\corobdriver\formula.bak (1 segundo)...
+08/08/2025 11:32:22: Aguardando comando OK do Usu�rio no CorobDriver. Checando C:\wuser\corobdriver\formula.bak (1 segundo)...
+08/08/2025 11:32:23: Aguardando comando OK do Usu�rio no CorobDriver. Checando C:\wuser\corobdriver\formula.bak (1 segundo)...
+08/08/2025 11:32:24: Aguardando comando OK do Usu�rio no CorobDriver. Checando C:\wuser\corobdriver\formula.bak (1 segundo)...
+08/08/2025 11:32:25: Aguardando comando OK do Usu�rio no CorobDriver. Checando C:\wuser\corobdriver\formula.bak (1 segundo)...
+08/08/2025 11:32:26: Aguardando comando OK do Usu�rio no CorobDriver. Checando C:\wuser\corobdriver\formula.bak (1 segundo)...
+08/08/2025 11:32:27: Aguardando comando OK do Usu�rio no CorobDriver. Checando C:\wuser\corobdriver\formula.bak (1 segundo)...
+08/08/2025 11:32:28: Aguardando comando OK do Usu�rio no CorobDriver. Checando C:\wuser\corobdriver\formula.bak (1 segundo)...
+08/08/2025 11:32:28: Minimiza CorobDriver
+08/08/2025 11:34:48: SetTableHeight: 240
+08/08/2025 11:34:50: SetTableHeight: 0
+08/08/2025 11:34:50: GetStatus.
+08/08/2025 11:34:50: StatusCanPresent.
+08/08/2025 11:34:50: 4000
+08/08/2025 11:34:50: 4000
+08/08/2025 11:34:50: 4000
+08/08/2025 11:34:50: 4000
+08/08/2025 11:34:50: 4000
+08/08/2025 11:34:50: 4000
+08/08/2025 11:34:50: 4000
+08/08/2025 11:34:50: 4000
+08/08/2025 11:34:50: 4000
+08/08/2025 11:34:50: 4000
+08/08/2025 11:34:50: 4000
+08/08/2025 11:34:50: 4000
+08/08/2025 11:34:50: c:\shotcolor\formulacorob\formula.dat
+08/08/2025 11:34:50: 6,20.00
+08/08/2025 11:34:50: Localizada embalagem     1
+08/08/2025 11:34:50: Salvou f�rmula em c:\shotcolor\formulacorob\formula.dat
+08/08/2025 11:34:50: Vai Executar CDSend.exe
+08/08/2025 11:34:50: CDSend.exe executado
+08/08/2025 11:34:50: Abre Confirma��o
+08/08/2025 11:34:52: Aguardando comando OK do Usu�rio no CorobDriver. Checando C:\wuser\corobdriver\formula.bak (1 segundo)...
+08/08/2025 11:34:53: Aguardando comando OK do Usu�rio no CorobDriver. Checando C:\wuser\corobdriver\formula.bak (1 segundo)...
+08/08/2025 11:34:54: Aguardando comando OK do Usu�rio no CorobDriver. Checando C:\wuser\corobdriver\formula.bak (1 segundo)...
+08/08/2025 11:34:55: Aguardando comando OK do Usu�rio no CorobDriver. Checando C:\wuser\corobdriver\formula.bak (1 segundo)...
+08/08/2025 11:34:56: Aguardando comando OK do Usu�rio no CorobDriver. Checando C:\wuser\corobdriver\formula.bak (1 segundo)...
+08/08/2025 11:34:57: Aguardando comando OK do Usu�rio no CorobDriver. Checando C:\wuser\corobdriver\formula.bak (1 segundo)...
+08/08/2025 11:34:58: Aguardando comando OK do Usu�rio no CorobDriver. Checando C:\wuser\corobdriver\formula.bak (1 segundo)...
+08/08/2025 11:34:59: Aguardando comando OK do Usu�rio no CorobDriver. Checando C:\wuser\corobdriver\formula.bak (1 segundo)...
+08/08/2025 11:35:00: Aguardando comando OK do Usu�rio no CorobDriver. Checando C:\wuser\corobdriver\formula.bak (1 segundo)...
+08/08/2025 11:35:01: Aguardando comando OK do Usu�rio no CorobDriver. Checando C:\wuser\corobdriver\formula.bak (1 segundo)...
+08/08/2025 11:35:02: Aguardando comando OK do Usu�rio no CorobDriver. Checando C:\wuser\corobdriver\formula.bak (1 segundo)...
+08/08/2025 11:35:03: Aguardando comando OK do Usu�rio no CorobDriver. Checando C:\wuser\corobdriver\formula.bak (1 segundo)...
+08/08/2025 11:35:04: Aguardando comando OK do Usu�rio no CorobDriver. Checando C:\wuser\corobdriver\formula.bak (1 segundo)...
+08/08/2025 11:35:05: Aguardando comando OK do Usu�rio no CorobDriver. Checando C:\wuser\corobdriver\formula.bak (1 segundo)...
+08/08/2025 11:35:06: Aguardando comando OK do Usu�rio no CorobDriver. Checando C:\wuser\corobdriver\formula.bak (1 segundo)...
+08/08/2025 11:35:07: Aguardando comando OK do Usu�rio no CorobDriver. Checando C:\wuser\corobdriver\formula.bak (1 segundo)...
+08/08/2025 11:35:08: Aguardando comando OK do Usu�rio no CorobDriver. Checando C:\wuser\corobdriver\formula.bak (1 segundo)...
+08/08/2025 11:35:09: Aguardando comando OK do Usu�rio no CorobDriver. Checando C:\wuser\corobdriver\formula.bak (1 segundo)...
+08/08/2025 11:35:10: Aguardando comando OK do Usu�rio no CorobDriver. Checando C:\wuser\corobdriver\formula.bak (1 segundo)...
+08/08/2025 11:35:10: Minimiza CorobDriver
+08/08/2025 11:35:27: SetTableHeight: 240
+08/08/2025 11:35:28: SetTableHeight: 0
+08/08/2025 11:35:28: GetStatus.
+08/08/2025 11:35:28: StatusCanPresent.
+08/08/2025 11:35:28: 4000
+08/08/2025 11:35:28: 4000
+08/08/2025 11:35:28: 4000
+08/08/2025 11:35:28: 4000
+08/08/2025 11:35:28: 4000
+08/08/2025 11:35:28: 4000
+08/08/2025 11:35:28: 4000
+08/08/2025 11:35:28: 4000
+08/08/2025 11:35:28: 4000
+08/08/2025 11:35:28: 4000
+08/08/2025 11:35:28: 4000
+08/08/2025 11:35:28: 4000
+08/08/2025 11:35:28: c:\shotcolor\formulacorob\formula.dat
+08/08/2025 11:35:28: 6,40.00
+08/08/2025 11:35:28: Localizada embalagem     1
+08/08/2025 11:35:28: Salvou f�rmula em c:\shotcolor\formulacorob\formula.dat
+08/08/2025 11:35:28: Vai Executar CDSend.exe
+08/08/2025 11:35:29: CDSend.exe executado
+08/08/2025 11:35:29: Abre Confirma��o
+08/08/2025 11:35:30: Aguardando comando OK do Usu�rio no CorobDriver. Checando C:\wuser\corobdriver\formula.bak (1 segundo)...
+08/08/2025 11:35:31: Aguardando comando OK do Usu�rio no CorobDriver. Checando C:\wuser\corobdriver\formula.bak (1 segundo)...
+08/08/2025 11:35:32: Aguardando comando OK do Usu�rio no CorobDriver. Checando C:\wuser\corobdriver\formula.bak (1 segundo)...
+08/08/2025 11:35:33: Aguardando comando OK do Usu�rio no CorobDriver. Checando C:\wuser\corobdriver\formula.bak (1 segundo)...
+08/08/2025 11:35:34: Aguardando comando OK do Usu�rio no CorobDriver. Checando C:\wuser\corobdriver\formula.bak (1 segundo)...
+08/08/2025 11:35:35: Aguardando comando OK do Usu�rio no CorobDriver. Checando C:\wuser\corobdriver\formula.bak (1 segundo)...
+08/08/2025 11:35:36: Aguardando comando OK do Usu�rio no CorobDriver. Checando C:\wuser\corobdriver\formula.bak (1 segundo)...
+08/08/2025 11:35:37: Aguardando comando OK do Usu�rio no CorobDriver. Checando C:\wuser\corobdriver\formula.bak (1 segundo)...
+08/08/2025 11:35:38: Aguardando comando OK do Usu�rio no CorobDriver. Checando C:\wuser\corobdriver\formula.bak (1 segundo)...
+08/08/2025 11:35:39: Aguardando comando OK do Usu�rio no CorobDriver. Checando C:\wuser\corobdriver\formula.bak (1 segundo)...
+08/08/2025 11:35:40: Aguardando comando OK do Usu�rio no CorobDriver. Checando C:\wuser\corobdriver\formula.bak (1 segundo)...
+08/08/2025 11:35:41: Aguardando comando OK do Usu�rio no CorobDriver. Checando C:\wuser\corobdriver\formula.bak (1 segundo)...
+08/08/2025 11:35:42: Aguardando comando OK do Usu�rio no CorobDriver. Checando C:\wuser\corobdriver\formula.bak (1 segundo)...
+08/08/2025 11:35:43: Aguardando comando OK do Usu�rio no CorobDriver. Checando C:\wuser\corobdriver\formula.bak (1 segundo)...
+08/08/2025 11:35:44: Aguardando comando OK do Usu�rio no CorobDriver. Checando C:\wuser\corobdriver\formula.bak (1 segundo)...
+08/08/2025 11:35:44: Minimiza CorobDriver
+08/08/2025 11:35:59: SetTableHeight: 240
+08/08/2025 11:36:01: SetTableHeight: 0
+08/08/2025 11:36:01: GetStatus.
+08/08/2025 11:36:01: StatusCanPresent.
+08/08/2025 11:36:01: 4000
+08/08/2025 11:36:01: 4000
+08/08/2025 11:36:01: 4000
+08/08/2025 11:36:01: 4000
+08/08/2025 11:36:01: 4000
+08/08/2025 11:36:01: 4000
+08/08/2025 11:36:01: 4000
+08/08/2025 11:36:01: 4000
+08/08/2025 11:36:01: 4000
+08/08/2025 11:36:01: 4000
+08/08/2025 11:36:01: 4000
+08/08/2025 11:36:01: 4000
+08/08/2025 11:36:01: c:\shotcolor\formulacorob\formula.dat
+08/08/2025 11:36:01: 5,10.00
+08/08/2025 11:36:01: Localizada embalagem     1
+08/08/2025 11:36:01: Salvou f�rmula em c:\shotcolor\formulacorob\formula.dat
+08/08/2025 11:36:01: Vai Executar CDSend.exe
+08/08/2025 11:36:01: CDSend.exe executado
+08/08/2025 11:36:01: Abre Confirma��o
+08/08/2025 11:36:02: Aguardando comando OK do Usu�rio no CorobDriver. Checando C:\wuser\corobdriver\formula.bak (1 segundo)...
+08/08/2025 11:36:03: Aguardando comando OK do Usu�rio no CorobDriver. Checando C:\wuser\corobdriver\formula.bak (1 segundo)...
+08/08/2025 11:36:04: Aguardando comando OK do Usu�rio no CorobDriver. Checando C:\wuser\corobdriver\formula.bak (1 segundo)...
+08/08/2025 11:36:05: Aguardando comando OK do Usu�rio no CorobDriver. Checando C:\wuser\corobdriver\formula.bak (1 segundo)...
+08/08/2025 11:36:06: Aguardando comando OK do Usu�rio no CorobDriver. Checando C:\wuser\corobdriver\formula.bak (1 segundo)...
+08/08/2025 11:36:07: Aguardando comando OK do Usu�rio no CorobDriver. Checando C:\wuser\corobdriver\formula.bak (1 segundo)...
+08/08/2025 11:36:08: Aguardando comando OK do Usu�rio no CorobDriver. Checando C:\wuser\corobdriver\formula.bak (1 segundo)...
+08/08/2025 11:36:09: Aguardando comando OK do Usu�rio no CorobDriver. Checando C:\wuser\corobdriver\formula.bak (1 segundo)...
+08/08/2025 11:36:10: Aguardando comando OK do Usu�rio no CorobDriver. Checando C:\wuser\corobdriver\formula.bak (1 segundo)...
+08/08/2025 11:36:11: Aguardando comando OK do Usu�rio no CorobDriver. Checando C:\wuser\corobdriver\formula.bak (1 segundo)...
+08/08/2025 11:36:12: Aguardando comando OK do Usu�rio no CorobDriver. Checando C:\wuser\corobdriver\formula.bak (1 segundo)...
+08/08/2025 11:36:13: Aguardando comando OK do Usu�rio no CorobDriver. Checando C:\wuser\corobdriver\formula.bak (1 segundo)...
+08/08/2025 11:36:14: Aguardando comando OK do Usu�rio no CorobDriver. Checando C:\wuser\corobdriver\formula.bak (1 segundo)...
+08/08/2025 11:36:15: Aguardando comando OK do Usu�rio no CorobDriver. Checando C:\wuser\corobdriver\formula.bak (1 segundo)...
+08/08/2025 11:36:16: Aguardando comando OK do Usu�rio no CorobDriver. Checando C:\wuser\corobdriver\formula.bak (1 segundo)...
+08/08/2025 11:36:17: Aguardando comando OK do Usu�rio no CorobDriver. Checando C:\wuser\corobdriver\formula.bak (1 segundo)...
+08/08/2025 11:36:18: Aguardando comando OK do Usu�rio no CorobDriver. Checando C:\wuser\corobdriver\formula.bak (1 segundo)...
+08/08/2025 11:36:18: Minimiza CorobDriver
+08/08/2025 11:36:39: SetTableHeight: 240
+08/08/2025 11:36:40: SetTableHeight: 0
+08/08/2025 11:36:40: GetStatus.
+08/08/2025 11:36:40: StatusCanPresent.
+08/08/2025 11:36:40: 4000
+08/08/2025 11:36:40: 4000
+08/08/2025 11:36:40: 4000
+08/08/2025 11:36:40: 4000
+08/08/2025 11:36:40: 4000
+08/08/2025 11:36:40: 4000
+08/08/2025 11:36:40: 4000
+08/08/2025 11:36:40: 4000
+08/08/2025 11:36:40: 4000
+08/08/2025 11:36:40: 4000
+08/08/2025 11:36:40: 4000
+08/08/2025 11:36:40: 4000
+08/08/2025 11:36:40: c:\shotcolor\formulacorob\formula.dat
+08/08/2025 11:36:40: 4,10.00
+08/08/2025 11:36:40: Localizada embalagem     1
+08/08/2025 11:36:40: Salvou f�rmula em c:\shotcolor\formulacorob\formula.dat
+08/08/2025 11:36:40: Vai Executar CDSend.exe
+08/08/2025 11:36:40: CDSend.exe executado
+08/08/2025 11:36:40: Abre Confirma��o
+08/08/2025 11:36:41: Aguardando comando OK do Usu�rio no CorobDriver. Checando C:\wuser\corobdriver\formula.bak (1 segundo)...
+08/08/2025 11:36:43: Aguardando comando OK do Usu�rio no CorobDriver. Checando C:\wuser\corobdriver\formula.bak (1 segundo)...
+08/08/2025 11:36:44: Aguardando comando OK do Usu�rio no CorobDriver. Checando C:\wuser\corobdriver\formula.bak (1 segundo)...
+08/08/2025 11:36:45: Aguardando comando OK do Usu�rio no CorobDriver. Checando C:\wuser\corobdriver\formula.bak (1 segundo)...
+08/08/2025 11:36:46: Aguardando comando OK do Usu�rio no CorobDriver. Checando C:\wuser\corobdriver\formula.bak (1 segundo)...
+08/08/2025 11:36:47: Aguardando comando OK do Usu�rio no CorobDriver. Checando C:\wuser\corobdriver\formula.bak (1 segundo)...
+08/08/2025 11:36:48: Aguardando comando OK do Usu�rio no CorobDriver. Checando C:\wuser\corobdriver\formula.bak (1 segundo)...
+08/08/2025 11:36:49: Aguardando comando OK do Usu�rio no CorobDriver. Checando C:\wuser\corobdriver\formula.bak (1 segundo)...
+08/08/2025 11:36:50: Aguardando comando OK do Usu�rio no CorobDriver. Checando C:\wuser\corobdriver\formula.bak (1 segundo)...
+08/08/2025 11:36:51: Aguardando comando OK do Usu�rio no CorobDriver. Checando C:\wuser\corobdriver\formula.bak (1 segundo)...
+08/08/2025 11:36:52: Aguardando comando OK do Usu�rio no CorobDriver. Checando C:\wuser\corobdriver\formula.bak (1 segundo)...
+08/08/2025 11:36:53: Aguardando comando OK do Usu�rio no CorobDriver. Checando C:\wuser\corobdriver\formula.bak (1 segundo)...
+08/08/2025 11:36:54: Aguardando comando OK do Usu�rio no CorobDriver. Checando C:\wuser\corobdriver\formula.bak (1 segundo)...
+08/08/2025 11:36:55: Aguardando comando OK do Usu�rio no CorobDriver. Checando C:\wuser\corobdriver\formula.bak (1 segundo)...
+08/08/2025 11:36:56: Aguardando comando OK do Usu�rio no CorobDriver. Checando C:\wuser\corobdriver\formula.bak (1 segundo)...
+08/08/2025 11:36:57: Aguardando comando OK do Usu�rio no CorobDriver. Checando C:\wuser\corobdriver\formula.bak (1 segundo)...
+08/08/2025 11:36:58: Aguardando comando OK do Usu�rio no CorobDriver. Checando C:\wuser\corobdriver\formula.bak (1 segundo)...
+08/08/2025 11:36:58: Minimiza CorobDriver
+08/08/2025 11:37:26: SetTableHeight: 240
+08/08/2025 11:37:27: SetTableHeight: 0
+08/08/2025 11:37:27: GetStatus.
+08/08/2025 11:37:27: StatusCanPresent.
+08/08/2025 11:37:27: 4000
+08/08/2025 11:37:27: 4000
+08/08/2025 11:37:27: 4000
+08/08/2025 11:37:27: 4000
+08/08/2025 11:37:27: 4000
+08/08/2025 11:37:27: 4000
+08/08/2025 11:37:27: 4000
+08/08/2025 11:37:27: 4000
+08/08/2025 11:37:27: 4000
+08/08/2025 11:37:27: 4000
+08/08/2025 11:37:27: 4000
+08/08/2025 11:37:27: 4000
+08/08/2025 11:37:27: c:\shotcolor\formulacorob\formula.dat
+08/08/2025 11:37:27: 3,10.00
+08/08/2025 11:37:27: Localizada embalagem     1
+08/08/2025 11:37:27: Salvou f�rmula em c:\shotcolor\formulacorob\formula.dat
+08/08/2025 11:37:27: Vai Executar CDSend.exe
+08/08/2025 11:37:27: CDSend.exe executado
+08/08/2025 11:37:28: Abre Confirma��o
+08/08/2025 11:37:29: Aguardando comando OK do Usu�rio no CorobDriver. Checando C:\wuser\corobdriver\formula.bak (1 segundo)...
+08/08/2025 11:37:30: Aguardando comando OK do Usu�rio no CorobDriver. Checando C:\wuser\corobdriver\formula.bak (1 segundo)...
+08/08/2025 11:37:31: Aguardando comando OK do Usu�rio no CorobDriver. Checando C:\wuser\corobdriver\formula.bak (1 segundo)...
+08/08/2025 11:37:32: Aguardando comando OK do Usu�rio no CorobDriver. Checando C:\wuser\corobdriver\formula.bak (1 segundo)...
+08/08/2025 11:37:33: Aguardando comando OK do Usu�rio no CorobDriver. Checando C:\wuser\corobdriver\formula.bak (1 segundo)...
+08/08/2025 11:37:34: Aguardando comando OK do Usu�rio no CorobDriver. Checando C:\wuser\corobdriver\formula.bak (1 segundo)...
+08/08/2025 11:37:35: Aguardando comando OK do Usu�rio no CorobDriver. Checando C:\wuser\corobdriver\formula.bak (1 segundo)...
+08/08/2025 11:37:36: Aguardando comando OK do Usu�rio no CorobDriver. Checando C:\wuser\corobdriver\formula.bak (1 segundo)...
+08/08/2025 11:37:37: Aguardando comando OK do Usu�rio no CorobDriver. Checando C:\wuser\corobdriver\formula.bak (1 segundo)...
+08/08/2025 11:37:38: Aguardando comando OK do Usu�rio no CorobDriver. Checando C:\wuser\corobdriver\formula.bak (1 segundo)...
+08/08/2025 11:37:39: Aguardando comando OK do Usu�rio no CorobDriver. Checando C:\wuser\corobdriver\formula.bak (1 segundo)...
+08/08/2025 11:37:40: Aguardando comando OK do Usu�rio no CorobDriver. Checando C:\wuser\corobdriver\formula.bak (1 segundo)...
+08/08/2025 11:37:41: Aguardando comando OK do Usu�rio no CorobDriver. Checando C:\wuser\corobdriver\formula.bak (1 segundo)...
+08/08/2025 11:37:42: Aguardando comando OK do Usu�rio no CorobDriver. Checando C:\wuser\corobdriver\formula.bak (1 segundo)...
+08/08/2025 11:37:42: Minimiza CorobDriver
+08/08/2025 11:37:55: SetTableHeight: 240
+08/08/2025 11:37:57: SetTableHeight: 0
+08/08/2025 11:37:57: GetStatus.
+08/08/2025 11:37:57: StatusCanPresent.
+08/08/2025 11:37:57: 4000
+08/08/2025 11:37:57: 4000
+08/08/2025 11:37:57: 4000
+08/08/2025 11:37:57: 4000
+08/08/2025 11:37:57: 4000
+08/08/2025 11:37:57: 4000
+08/08/2025 11:37:57: 4000
+08/08/2025 11:37:57: 4000
+08/08/2025 11:37:57: 4000
+08/08/2025 11:37:57: 4000
+08/08/2025 11:37:57: 4000
+08/08/2025 11:37:57: 4000
+08/08/2025 11:37:57: c:\shotcolor\formulacorob\formula.dat
+08/08/2025 11:37:57: 2,10.00
+08/08/2025 11:37:57: Localizada embalagem     1
+08/08/2025 11:37:57: Salvou f�rmula em c:\shotcolor\formulacorob\formula.dat
+08/08/2025 11:37:57: Vai Executar CDSend.exe
+08/08/2025 11:37:58: CDSend.exe executado
+08/08/2025 11:37:58: Abre Confirma��o
+08/08/2025 11:37:59: Aguardando comando OK do Usu�rio no CorobDriver. Checando C:\wuser\corobdriver\formula.bak (1 segundo)...
+08/08/2025 11:38:00: Aguardando comando OK do Usu�rio no CorobDriver. Checando C:\wuser\corobdriver\formula.bak (1 segundo)...
+08/08/2025 11:38:01: Aguardando comando OK do Usu�rio no CorobDriver. Checando C:\wuser\corobdriver\formula.bak (1 segundo)...
+08/08/2025 11:38:02: Aguardando comando OK do Usu�rio no CorobDriver. Checando C:\wuser\corobdriver\formula.bak (1 segundo)...
+08/08/2025 11:38:03: Aguardando comando OK do Usu�rio no CorobDriver. Checando C:\wuser\corobdriver\formula.bak (1 segundo)...
+08/08/2025 11:38:04: Aguardando comando OK do Usu�rio no CorobDriver. Checando C:\wuser\corobdriver\formula.bak (1 segundo)...
+08/08/2025 11:38:05: Aguardando comando OK do Usu�rio no CorobDriver. Checando C:\wuser\corobdriver\formula.bak (1 segundo)...
+08/08/2025 11:38:06: Aguardando comando OK do Usu�rio no CorobDriver. Checando C:\wuser\corobdriver\formula.bak (1 segundo)...
+08/08/2025 11:38:07: Aguardando comando OK do Usu�rio no CorobDriver. Checando C:\wuser\corobdriver\formula.bak (1 segundo)...
+08/08/2025 11:38:08: Aguardando comando OK do Usu�rio no CorobDriver. Checando C:\wuser\corobdriver\formula.bak (1 segundo)...
+08/08/2025 11:38:09: Aguardando comando OK do Usu�rio no CorobDriver. Checando C:\wuser\corobdriver\formula.bak (1 segundo)...
+08/08/2025 11:38:10: Aguardando comando OK do Usu�rio no CorobDriver. Checando C:\wuser\corobdriver\formula.bak (1 segundo)...
+08/08/2025 11:38:11: Aguardando comando OK do Usu�rio no CorobDriver. Checando C:\wuser\corobdriver\formula.bak (1 segundo)...
+08/08/2025 11:38:12: Aguardando comando OK do Usu�rio no CorobDriver. Checando C:\wuser\corobdriver\formula.bak (1 segundo)...
+08/08/2025 11:38:13: Aguardando comando OK do Usu�rio no CorobDriver. Checando C:\wuser\corobdriver\formula.bak (1 segundo)...
+08/08/2025 11:38:14: Aguardando comando OK do Usu�rio no CorobDriver. Checando C:\wuser\corobdriver\formula.bak (1 segundo)...
+08/08/2025 11:38:15: Aguardando comando OK do Usu�rio no CorobDriver. Checando C:\wuser\corobdriver\formula.bak (1 segundo)...
+08/08/2025 11:38:16: Aguardando comando OK do Usu�rio no CorobDriver. Checando C:\wuser\corobdriver\formula.bak (1 segundo)...
+08/08/2025 11:38:17: Aguardando comando OK do Usu�rio no CorobDriver. Checando C:\wuser\corobdriver\formula.bak (1 segundo)...
+08/08/2025 11:38:18: Aguardando comando OK do Usu�rio no CorobDriver. Checando C:\wuser\corobdriver\formula.bak (1 segundo)...
+08/08/2025 11:38:19: Aguardando comando OK do Usu�rio no CorobDriver. Checando C:\wuser\corobdriver\formula.bak (1 segundo)...
+08/08/2025 11:38:20: Aguardando comando OK do Usu�rio no CorobDriver. Checando C:\wuser\corobdriver\formula.bak (1 segundo)...
+08/08/2025 11:38:21: Aguardando comando OK do Usu�rio no CorobDriver. Checando C:\wuser\corobdriver\formula.bak (1 segundo)...
+08/08/2025 11:38:22: Aguardando comando OK do Usu�rio no CorobDriver. Checando C:\wuser\corobdriver\formula.bak (1 segundo)...
+08/08/2025 11:38:23: Aguardando comando OK do Usu�rio no CorobDriver. Checando C:\wuser\corobdriver\formula.bak (1 segundo)...
+08/08/2025 11:38:24: Aguardando comando OK do Usu�rio no CorobDriver. Checando C:\wuser\corobdriver\formula.bak (1 segundo)...
+08/08/2025 11:38:25: Aguardando comando OK do Usu�rio no CorobDriver. Checando C:\wuser\corobdriver\formula.bak (1 segundo)...
+08/08/2025 11:38:26: Aguardando comando OK do Usu�rio no CorobDriver. Checando C:\wuser\corobdriver\formula.bak (1 segundo)...
+08/08/2025 11:38:27: Aguardando comando OK do Usu�rio no CorobDriver. Checando C:\wuser\corobdriver\formula.bak (1 segundo)...
+08/08/2025 11:38:28: Aguardando comando OK do Usu�rio no CorobDriver. Checando C:\wuser\corobdriver\formula.bak (1 segundo)...
+08/08/2025 11:38:29: Aguardando comando OK do Usu�rio no CorobDriver. Checando C:\wuser\corobdriver\formula.bak (1 segundo)...
+08/08/2025 11:38:30: Aguardando comando OK do Usu�rio no CorobDriver. Checando C:\wuser\corobdriver\formula.bak (1 segundo)...
+08/08/2025 11:38:31: Aguardando comando OK do Usu�rio no CorobDriver. Checando C:\wuser\corobdriver\formula.bak (1 segundo)...
+08/08/2025 11:38:32: Aguardando comando OK do Usu�rio no CorobDriver. Checando C:\wuser\corobdriver\formula.bak (1 segundo)...
+08/08/2025 11:38:33: Aguardando comando OK do Usu�rio no CorobDriver. Checando C:\wuser\corobdriver\formula.bak (1 segundo)...
+08/08/2025 11:38:34: Aguardando comando OK do Usu�rio no CorobDriver. Checando C:\wuser\corobdriver\formula.bak (1 segundo)...
+08/08/2025 11:38:35: Aguardando comando OK do Usu�rio no CorobDriver. Checando C:\wuser\corobdriver\formula.bak (1 segundo)...
+08/08/2025 11:38:36: Aguardando comando OK do Usu�rio no CorobDriver. Checando C:\wuser\corobdriver\formula.bak (1 segundo)...
+08/08/2025 11:38:36: Minimiza CorobDriver
+08/08/2025 11:38:49: SetTableHeight: 240
+08/08/2025 11:38:50: SetTableHeight: 0
+08/08/2025 11:38:50: GetStatus.
+08/08/2025 11:38:50: StatusCanPresent.
+08/08/2025 11:38:50: 4000
+08/08/2025 11:38:50: 4000
+08/08/2025 11:38:50: 4000
+08/08/2025 11:38:50: 4000
+08/08/2025 11:38:50: 4000
+08/08/2025 11:38:50: 4000
+08/08/2025 11:38:50: 4000
+08/08/2025 11:38:50: 4000
+08/08/2025 11:38:50: 4000
+08/08/2025 11:38:50: 4000
+08/08/2025 11:38:50: 4000
+08/08/2025 11:38:50: 4000
+08/08/2025 11:38:50: c:\shotcolor\formulacorob\formula.dat
+08/08/2025 11:38:50: 1,10.00
+08/08/2025 11:38:50: Localizada embalagem     1
+08/08/2025 11:38:50: Salvou f�rmula em c:\shotcolor\formulacorob\formula.dat
+08/08/2025 11:38:50: Vai Executar CDSend.exe
+08/08/2025 11:38:50: CDSend.exe executado
+08/08/2025 11:38:50: Abre Confirma��o
+08/08/2025 11:38:51: Aguardando comando OK do Usu�rio no CorobDriver. Checando C:\wuser\corobdriver\formula.bak (1 segundo)...
+08/08/2025 11:38:52: Aguardando comando OK do Usu�rio no CorobDriver. Checando C:\wuser\corobdriver\formula.bak (1 segundo)...
+08/08/2025 11:38:54: Aguardando comando OK do Usu�rio no CorobDriver. Checando C:\wuser\corobdriver\formula.bak (1 segundo)...
+08/08/2025 11:38:55: Aguardando comando OK do Usu�rio no CorobDriver. Checando C:\wuser\corobdriver\formula.bak (1 segundo)...
+08/08/2025 11:38:56: Aguardando comando OK do Usu�rio no CorobDriver. Checando C:\wuser\corobdriver\formula.bak (1 segundo)...
+08/08/2025 11:38:57: Aguardando comando OK do Usu�rio no CorobDriver. Checando C:\wuser\corobdriver\formula.bak (1 segundo)...
+08/08/2025 11:38:58: Aguardando comando OK do Usu�rio no CorobDriver. Checando C:\wuser\corobdriver\formula.bak (1 segundo)...
+08/08/2025 11:38:59: Aguardando comando OK do Usu�rio no CorobDriver. Checando C:\wuser\corobdriver\formula.bak (1 segundo)...
+08/08/2025 11:39:00: Aguardando comando OK do Usu�rio no CorobDriver. Checando C:\wuser\corobdriver\formula.bak (1 segundo)...
+08/08/2025 11:39:01: Aguardando comando OK do Usu�rio no CorobDriver. Checando C:\wuser\corobdriver\formula.bak (1 segundo)...
+08/08/2025 11:39:02: Aguardando comando OK do Usu�rio no CorobDriver. Checando C:\wuser\corobdriver\formula.bak (1 segundo)...
+08/08/2025 11:39:03: Aguardando comando OK do Usu�rio no CorobDriver. Checando C:\wuser\corobdriver\formula.bak (1 segundo)...
+08/08/2025 11:39:04: Aguardando comando OK do Usu�rio no CorobDriver. Checando C:\wuser\corobdriver\formula.bak (1 segundo)...
+08/08/2025 11:39:05: Aguardando comando OK do Usu�rio no CorobDriver. Checando C:\wuser\corobdriver\formula.bak (1 segundo)...
+08/08/2025 11:39:06: Aguardando comando OK do Usu�rio no CorobDriver. Checando C:\wuser\corobdriver\formula.bak (1 segundo)...
+08/08/2025 11:39:06: Minimiza CorobDriver
+08/08/2025 11:39:19: SetTableHeight: 240
+08/08/2025 11:39:20: SetTableHeight: 0
+08/08/2025 11:39:21: GetStatus.
+08/08/2025 11:39:21: StatusCanPresent.
+08/08/2025 11:39:21: 4000
+08/08/2025 11:39:21: 4000
+08/08/2025 11:39:21: 4000
+08/08/2025 11:39:21: 4000
+08/08/2025 11:39:21: 4000
+08/08/2025 11:39:21: 4000
+08/08/2025 11:39:21: 4000
+08/08/2025 11:39:21: 4000
+08/08/2025 11:39:21: 4000
+08/08/2025 11:39:21: 4000
+08/08/2025 11:39:21: 4000
+08/08/2025 11:39:21: 4000
+08/08/2025 11:39:21: c:\shotcolor\formulacorob\formula.dat
+08/08/2025 11:39:21: 10,10.00
+08/08/2025 11:39:21: Localizada embalagem     1
+08/08/2025 11:39:21: Salvou f�rmula em c:\shotcolor\formulacorob\formula.dat
+08/08/2025 11:39:21: Vai Executar CDSend.exe
+08/08/2025 11:39:21: CDSend.exe executado
+08/08/2025 11:39:21: Abre Confirma��o
+08/08/2025 11:39:22: Aguardando comando OK do Usu�rio no CorobDriver. Checando C:\wuser\corobdriver\formula.bak (1 segundo)...
+08/08/2025 11:39:23: Aguardando comando OK do Usu�rio no CorobDriver. Checando C:\wuser\corobdriver\formula.bak (1 segundo)...
+08/08/2025 11:39:24: Aguardando comando OK do Usu�rio no CorobDriver. Checando C:\wuser\corobdriver\formula.bak (1 segundo)...
+08/08/2025 11:39:25: Aguardando comando OK do Usu�rio no CorobDriver. Checando C:\wuser\corobdriver\formula.bak (1 segundo)...
+08/08/2025 11:39:26: Aguardando comando OK do Usu�rio no CorobDriver. Checando C:\wuser\corobdriver\formula.bak (1 segundo)...
+08/08/2025 11:39:27: Aguardando comando OK do Usu�rio no CorobDriver. Checando C:\wuser\corobdriver\formula.bak (1 segundo)...
+08/08/2025 11:39:28: Aguardando comando OK do Usu�rio no CorobDriver. Checando C:\wuser\corobdriver\formula.bak (1 segundo)...
+08/08/2025 11:39:29: Aguardando comando OK do Usu�rio no CorobDriver. Checando C:\wuser\corobdriver\formula.bak (1 segundo)...
+08/08/2025 11:39:30: Aguardando comando OK do Usu�rio no CorobDriver. Checando C:\wuser\corobdriver\formula.bak (1 segundo)...
+08/08/2025 11:39:31: Aguardando comando OK do Usu�rio no CorobDriver. Checando C:\wuser\corobdriver\formula.bak (1 segundo)...
+08/08/2025 11:39:32: Aguardando comando OK do Usu�rio no CorobDriver. Checando C:\wuser\corobdriver\formula.bak (1 segundo)...
+08/08/2025 11:39:33: Aguardando comando OK do Usu�rio no CorobDriver. Checando C:\wuser\corobdriver\formula.bak (1 segundo)...
+08/08/2025 11:39:34: Aguardando comando OK do Usu�rio no CorobDriver. Checando C:\wuser\corobdriver\formula.bak (1 segundo)...
+08/08/2025 11:39:35: Aguardando comando OK do Usu�rio no CorobDriver. Checando C:\wuser\corobdriver\formula.bak (1 segundo)...
+08/08/2025 11:39:36: Aguardando comando OK do Usu�rio no CorobDriver. Checando C:\wuser\corobdriver\formula.bak (1 segundo)...
+08/08/2025 11:39:37: Aguardando comando OK do Usu�rio no CorobDriver. Checando C:\wuser\corobdriver\formula.bak (1 segundo)...
+08/08/2025 11:39:37: Minimiza CorobDriver
+08/08/2025 11:39:50: SetTableHeight: 240
+08/08/2025 11:39:52: SetTableHeight: 0
+08/08/2025 11:39:52: GetStatus.
+08/08/2025 11:39:52: StatusCanPresent.
+08/08/2025 11:39:52: 4000
+08/08/2025 11:39:52: 4000
+08/08/2025 11:39:52: 4000
+08/08/2025 11:39:52: 4000
+08/08/2025 11:39:52: 4000
+08/08/2025 11:39:52: 4000
+08/08/2025 11:39:52: 4000
+08/08/2025 11:39:52: 4000
+08/08/2025 11:39:52: 4000
+08/08/2025 11:39:52: 4000
+08/08/2025 11:39:52: 4000
+08/08/2025 11:39:52: 4000
+08/08/2025 11:39:52: c:\shotcolor\formulacorob\formula.dat
+08/08/2025 11:39:52: 11,10.00
+08/08/2025 11:39:52: Localizada embalagem     1
+08/08/2025 11:39:52: Salvou f�rmula em c:\shotcolor\formulacorob\formula.dat
+08/08/2025 11:39:52: Vai Executar CDSend.exe
+08/08/2025 11:39:52: CDSend.exe executado
+08/08/2025 11:39:52: Abre Confirma��o
+08/08/2025 11:39:53: Aguardando comando OK do Usu�rio no CorobDriver. Checando C:\wuser\corobdriver\formula.bak (1 segundo)...
+08/08/2025 11:39:54: Aguardando comando OK do Usu�rio no CorobDriver. Checando C:\wuser\corobdriver\formula.bak (1 segundo)...
+08/08/2025 11:39:55: Aguardando comando OK do Usu�rio no CorobDriver. Checando C:\wuser\corobdriver\formula.bak (1 segundo)...
+08/08/2025 11:39:56: Aguardando comando OK do Usu�rio no CorobDriver. Checando C:\wuser\corobdriver\formula.bak (1 segundo)...
+08/08/2025 11:39:57: Aguardando comando OK do Usu�rio no CorobDriver. Checando C:\wuser\corobdriver\formula.bak (1 segundo)...
+08/08/2025 11:39:58: Aguardando comando OK do Usu�rio no CorobDriver. Checando C:\wuser\corobdriver\formula.bak (1 segundo)...
+08/08/2025 11:39:59: Aguardando comando OK do Usu�rio no CorobDriver. Checando C:\wuser\corobdriver\formula.bak (1 segundo)...
+08/08/2025 11:40:00: Aguardando comando OK do Usu�rio no CorobDriver. Checando C:\wuser\corobdriver\formula.bak (1 segundo)...
+08/08/2025 11:40:01: Aguardando comando OK do Usu�rio no CorobDriver. Checando C:\wuser\corobdriver\formula.bak (1 segundo)...
+08/08/2025 11:40:02: Aguardando comando OK do Usu�rio no CorobDriver. Checando C:\wuser\corobdriver\formula.bak (1 segundo)...
+08/08/2025 11:40:03: Aguardando comando OK do Usu�rio no CorobDriver. Checando C:\wuser\corobdriver\formula.bak (1 segundo)...
+08/08/2025 11:40:04: Aguardando comando OK do Usu�rio no CorobDriver. Checando C:\wuser\corobdriver\formula.bak (1 segundo)...
+08/08/2025 11:40:05: Aguardando comando OK do Usu�rio no CorobDriver. Checando C:\wuser\corobdriver\formula.bak (1 segundo)...
+08/08/2025 11:40:06: Aguardando comando OK do Usu�rio no CorobDriver. Checando C:\wuser\corobdriver\formula.bak (1 segundo)...
+08/08/2025 11:40:06: Minimiza CorobDriver
+08/08/2025 11:40:18: SetTableHeight: 240
+08/08/2025 11:40:20: SetTableHeight: 0
+08/08/2025 11:40:20: GetStatus.
+08/08/2025 11:40:20: StatusCanPresent.
+08/08/2025 11:40:20: 4000
+08/08/2025 11:40:20: 4000
+08/08/2025 11:40:20: 4000
+08/08/2025 11:40:20: 4000
+08/08/2025 11:40:20: 4000
+08/08/2025 11:40:20: 4000
+08/08/2025 11:40:20: 4000
+08/08/2025 11:40:20: 4000
+08/08/2025 11:40:20: 4000
+08/08/2025 11:40:20: 4000
+08/08/2025 11:40:20: 4000
+08/08/2025 11:40:20: 4000
+08/08/2025 11:40:20: c:\shotcolor\formulacorob\formula.dat
+08/08/2025 11:40:20: 11,10.00
+08/08/2025 11:40:20: Localizada embalagem     1
+08/08/2025 11:40:20: Salvou f�rmula em c:\shotcolor\formulacorob\formula.dat
+08/08/2025 11:40:20: Vai Executar CDSend.exe
+08/08/2025 11:40:20: CDSend.exe executado
+08/08/2025 11:40:20: Abre Confirma��o
+08/08/2025 11:40:21: Aguardando comando OK do Usu�rio no CorobDriver. Checando C:\wuser\corobdriver\formula.bak (1 segundo)...
+08/08/2025 11:40:22: Aguardando comando OK do Usu�rio no CorobDriver. Checando C:\wuser\corobdriver\formula.bak (1 segundo)...
+08/08/2025 11:40:23: Aguardando comando OK do Usu�rio no CorobDriver. Checando C:\wuser\corobdriver\formula.bak (1 segundo)...
+08/08/2025 11:40:24: Aguardando comando OK do Usu�rio no CorobDriver. Checando C:\wuser\corobdriver\formula.bak (1 segundo)...
+08/08/2025 11:40:25: Aguardando comando OK do Usu�rio no CorobDriver. Checando C:\wuser\corobdriver\formula.bak (1 segundo)...
+08/08/2025 11:40:26: Aguardando comando OK do Usu�rio no CorobDriver. Checando C:\wuser\corobdriver\formula.bak (1 segundo)...
+08/08/2025 11:40:27: Aguardando comando OK do Usu�rio no CorobDriver. Checando C:\wuser\corobdriver\formula.bak (1 segundo)...
+08/08/2025 11:40:28: Aguardando comando OK do Usu�rio no CorobDriver. Checando C:\wuser\corobdriver\formula.bak (1 segundo)...
+08/08/2025 11:40:29: Aguardando comando OK do Usu�rio no CorobDriver. Checando C:\wuser\corobdriver\formula.bak (1 segundo)...
+08/08/2025 11:40:30: Aguardando comando OK do Usu�rio no CorobDriver. Checando C:\wuser\corobdriver\formula.bak (1 segundo)...
+08/08/2025 11:40:31: Aguardando comando OK do Usu�rio no CorobDriver. Checando C:\wuser\corobdriver\formula.bak (1 segundo)...
+08/08/2025 11:40:32: Aguardando comando OK do Usu�rio no CorobDriver. Checando C:\wuser\corobdriver\formula.bak (1 segundo)...
+08/08/2025 11:40:33: Aguardando comando OK do Usu�rio no CorobDriver. Checando C:\wuser\corobdriver\formula.bak (1 segundo)...
+08/08/2025 11:40:34: Aguardando comando OK do Usu�rio no CorobDriver. Checando C:\wuser\corobdriver\formula.bak (1 segundo)...
+08/08/2025 11:40:35: Aguardando comando OK do Usu�rio no CorobDriver. Checando C:\wuser\corobdriver\formula.bak (1 segundo)...
+08/08/2025 11:40:36: Aguardando comando OK do Usu�rio no CorobDriver. Checando C:\wuser\corobdriver\formula.bak (1 segundo)...
+08/08/2025 11:40:37: Aguardando comando OK do Usu�rio no CorobDriver. Checando C:\wuser\corobdriver\formula.bak (1 segundo)...
+08/08/2025 11:40:38: Aguardando comando OK do Usu�rio no CorobDriver. Checando C:\wuser\corobdriver\formula.bak (1 segundo)...
+08/08/2025 11:40:39: Aguardando comando OK do Usu�rio no CorobDriver. Checando C:\wuser\corobdriver\formula.bak (1 segundo)...
+08/08/2025 11:40:40: Aguardando comando OK do Usu�rio no CorobDriver. Checando C:\wuser\corobdriver\formula.bak (1 segundo)...
+08/08/2025 11:40:41: Aguardando comando OK do Usu�rio no CorobDriver. Checando C:\wuser\corobdriver\formula.bak (1 segundo)...
+08/08/2025 11:40:42: Aguardando comando OK do Usu�rio no CorobDriver. Checando C:\wuser\corobdriver\formula.bak (1 segundo)...
+08/08/2025 11:40:42: Minimiza CorobDriver
+08/08/2025 11:50:48: SetTableHeight: 240
+08/08/2025 11:50:50: SetTableHeight: 0
+08/08/2025 11:50:50: GetStatus.
+08/08/2025 11:50:50: StatusCanPresent.
+08/08/2025 11:50:50: 4000
+08/08/2025 11:50:50: 4000
+08/08/2025 11:50:50: 4000
+08/08/2025 11:50:50: 4000
+08/08/2025 11:50:50: 4000
+08/08/2025 11:50:50: 4000
+08/08/2025 11:50:50: 4000
+08/08/2025 11:50:50: 4000
+08/08/2025 11:50:50: 4000
+08/08/2025 11:50:50: 4000
+08/08/2025 11:50:50: 4000
+08/08/2025 11:50:50: 4000
+08/08/2025 11:50:50: c:\shotcolor\formulacorob\formula.dat
+08/08/2025 11:50:50: 11,10.00
+08/08/2025 11:50:50: Localizada embalagem     1
+08/08/2025 11:50:50: Salvou f�rmula em c:\shotcolor\formulacorob\formula.dat
+08/08/2025 11:50:50: Vai Executar CDSend.exe
+08/08/2025 11:50:50: CDSend.exe executado
+08/08/2025 11:50:50: Abre Confirma��o
+08/08/2025 11:50:51: Aguardando comando OK do Usu�rio no CorobDriver. Checando C:\wuser\corobdriver\formula.bak (1 segundo)...
+08/08/2025 11:50:52: Aguardando comando OK do Usu�rio no CorobDriver. Checando C:\wuser\corobdriver\formula.bak (1 segundo)...
+08/08/2025 11:50:53: Aguardando comando OK do Usu�rio no CorobDriver. Checando C:\wuser\corobdriver\formula.bak (1 segundo)...
+08/08/2025 11:50:54: Aguardando comando OK do Usu�rio no CorobDriver. Checando C:\wuser\corobdriver\formula.bak (1 segundo)...
+08/08/2025 11:50:55: Aguardando comando OK do Usu�rio no CorobDriver. Checando C:\wuser\corobdriver\formula.bak (1 segundo)...
+08/08/2025 11:50:56: Aguardando comando OK do Usu�rio no CorobDriver. Checando C:\wuser\corobdriver\formula.bak (1 segundo)...
+08/08/2025 11:50:57: Aguardando comando OK do Usu�rio no CorobDriver. Checando C:\wuser\corobdriver\formula.bak (1 segundo)...
+08/08/2025 11:50:58: Aguardando comando OK do Usu�rio no CorobDriver. Checando C:\wuser\corobdriver\formula.bak (1 segundo)...
+08/08/2025 11:50:59: Aguardando comando OK do Usu�rio no CorobDriver. Checando C:\wuser\corobdriver\formula.bak (1 segundo)...
+08/08/2025 11:51:00: Aguardando comando OK do Usu�rio no CorobDriver. Checando C:\wuser\corobdriver\formula.bak (1 segundo)...
+08/08/2025 11:51:01: Aguardando comando OK do Usu�rio no CorobDriver. Checando C:\wuser\corobdriver\formula.bak (1 segundo)...
+08/08/2025 11:51:02: Aguardando comando OK do Usu�rio no CorobDriver. Checando C:\wuser\corobdriver\formula.bak (1 segundo)...
+08/08/2025 11:51:03: Aguardando comando OK do Usu�rio no CorobDriver. Checando C:\wuser\corobdriver\formula.bak (1 segundo)...
+08/08/2025 11:51:04: Aguardando comando OK do Usu�rio no CorobDriver. Checando C:\wuser\corobdriver\formula.bak (1 segundo)...
+08/08/2025 11:51:04: Minimiza CorobDriver
+08/08/2025 11:51:22: SetTableHeight: 240
+08/08/2025 11:51:24: SetTableHeight: 0
+08/08/2025 11:51:24: GetStatus.
+08/08/2025 11:51:24: StatusCanPresent.
+08/08/2025 11:51:24: 4000
+08/08/2025 11:51:24: 4000
+08/08/2025 11:51:24: 4000
+08/08/2025 11:51:24: 4000
+08/08/2025 11:51:24: 4000
+08/08/2025 11:51:24: 4000
+08/08/2025 11:51:24: 4000
+08/08/2025 11:51:24: 4000
+08/08/2025 11:51:24: 4000
+08/08/2025 11:51:24: 4000
+08/08/2025 11:51:24: 4000
+08/08/2025 11:51:24: 4000
+08/08/2025 11:51:24: c:\shotcolor\formulacorob\formula.dat
+08/08/2025 11:51:24: 11,10.00
+08/08/2025 11:51:24: Localizada embalagem     1
+08/08/2025 11:51:24: Salvou f�rmula em c:\shotcolor\formulacorob\formula.dat
+08/08/2025 11:51:24: Vai Executar CDSend.exe
+08/08/2025 11:51:24: CDSend.exe executado
+08/08/2025 11:51:24: Abre Confirma��o
+08/08/2025 11:51:25: Aguardando comando OK do Usu�rio no CorobDriver. Checando C:\wuser\corobdriver\formula.bak (1 segundo)...
+08/08/2025 11:51:26: Aguardando comando OK do Usu�rio no CorobDriver. Checando C:\wuser\corobdriver\formula.bak (1 segundo)...
+08/08/2025 11:51:27: Aguardando comando OK do Usu�rio no CorobDriver. Checando C:\wuser\corobdriver\formula.bak (1 segundo)...
+08/08/2025 11:51:28: Aguardando comando OK do Usu�rio no CorobDriver. Checando C:\wuser\corobdriver\formula.bak (1 segundo)...
+08/08/2025 11:51:29: Aguardando comando OK do Usu�rio no CorobDriver. Checando C:\wuser\corobdriver\formula.bak (1 segundo)...
+08/08/2025 11:51:30: Aguardando comando OK do Usu�rio no CorobDriver. Checando C:\wuser\corobdriver\formula.bak (1 segundo)...
+08/08/2025 11:51:31: Aguardando comando OK do Usu�rio no CorobDriver. Checando C:\wuser\corobdriver\formula.bak (1 segundo)...
+08/08/2025 11:51:32: Aguardando comando OK do Usu�rio no CorobDriver. Checando C:\wuser\corobdriver\formula.bak (1 segundo)...
+08/08/2025 11:51:33: Aguardando comando OK do Usu�rio no CorobDriver. Checando C:\wuser\corobdriver\formula.bak (1 segundo)...
+08/08/2025 11:51:34: Aguardando comando OK do Usu�rio no CorobDriver. Checando C:\wuser\corobdriver\formula.bak (1 segundo)...
+08/08/2025 11:51:35: Aguardando comando OK do Usu�rio no CorobDriver. Checando C:\wuser\corobdriver\formula.bak (1 segundo)...
+08/08/2025 11:51:36: Aguardando comando OK do Usu�rio no CorobDriver. Checando C:\wuser\corobdriver\formula.bak (1 segundo)...
+08/08/2025 11:51:37: Aguardando comando OK do Usu�rio no CorobDriver. Checando C:\wuser\corobdriver\formula.bak (1 segundo)...
+08/08/2025 11:51:38: Aguardando comando OK do Usu�rio no CorobDriver. Checando C:\wuser\corobdriver\formula.bak (1 segundo)...
+08/08/2025 11:51:39: Aguardando comando OK do Usu�rio no CorobDriver. Checando C:\wuser\corobdriver\formula.bak (1 segundo)...
+08/08/2025 11:51:39: Minimiza CorobDriver
+08/08/2025 11:53:42: SetTableHeight: 240
+08/08/2025 11:53:44: SetTableHeight: 0
+08/08/2025 11:53:44: GetStatus.
+08/08/2025 11:53:44: StatusCanPresent.
+08/08/2025 11:53:44: 4000
+08/08/2025 11:53:44: 4000
+08/08/2025 11:53:44: 4000
+08/08/2025 11:53:44: 4000
+08/08/2025 11:53:44: 4000
+08/08/2025 11:53:44: 4000
+08/08/2025 11:53:44: 4000
+08/08/2025 11:53:44: 4000
+08/08/2025 11:53:44: 4000
+08/08/2025 11:53:44: 4000
+08/08/2025 11:53:44: 4000
+08/08/2025 11:53:44: 4000
+08/08/2025 11:53:44: c:\shotcolor\formulacorob\formula.dat
+08/08/2025 11:53:44: 6,10.00,11,10.00
+08/08/2025 11:53:44: Localizada embalagem     1
+08/08/2025 11:53:44: Salvou f�rmula em c:\shotcolor\formulacorob\formula.dat
+08/08/2025 11:53:44: Vai Executar CDSend.exe
+08/08/2025 11:53:44: CDSend.exe executado
+08/08/2025 11:53:44: Abre Confirma��o
+08/08/2025 11:53:45: Aguardando comando OK do Usu�rio no CorobDriver. Checando C:\wuser\corobdriver\formula.bak (1 segundo)...
+08/08/2025 11:53:46: Aguardando comando OK do Usu�rio no CorobDriver. Checando C:\wuser\corobdriver\formula.bak (1 segundo)...
+08/08/2025 11:53:47: Aguardando comando OK do Usu�rio no CorobDriver. Checando C:\wuser\corobdriver\formula.bak (1 segundo)...
+08/08/2025 11:53:48: Aguardando comando OK do Usu�rio no CorobDriver. Checando C:\wuser\corobdriver\formula.bak (1 segundo)...
+08/08/2025 11:53:49: Aguardando comando OK do Usu�rio no CorobDriver. Checando C:\wuser\corobdriver\formula.bak (1 segundo)...
+08/08/2025 11:53:50: Aguardando comando OK do Usu�rio no CorobDriver. Checando C:\wuser\corobdriver\formula.bak (1 segundo)...
+08/08/2025 11:53:51: Aguardando comando OK do Usu�rio no CorobDriver. Checando C:\wuser\corobdriver\formula.bak (1 segundo)...
+08/08/2025 11:53:52: Aguardando comando OK do Usu�rio no CorobDriver. Checando C:\wuser\corobdriver\formula.bak (1 segundo)...
+08/08/2025 11:53:53: Aguardando comando OK do Usu�rio no CorobDriver. Checando C:\wuser\corobdriver\formula.bak (1 segundo)...
+08/08/2025 11:53:54: Aguardando comando OK do Usu�rio no CorobDriver. Checando C:\wuser\corobdriver\formula.bak (1 segundo)...
+08/08/2025 11:53:55: Aguardando comando OK do Usu�rio no CorobDriver. Checando C:\wuser\corobdriver\formula.bak (1 segundo)...
+08/08/2025 11:53:56: Aguardando comando OK do Usu�rio no CorobDriver. Checando C:\wuser\corobdriver\formula.bak (1 segundo)...
+08/08/2025 11:53:57: Aguardando comando OK do Usu�rio no CorobDriver. Checando C:\wuser\corobdriver\formula.bak (1 segundo)...
+08/08/2025 11:53:58: Aguardando comando OK do Usu�rio no CorobDriver. Checando C:\wuser\corobdriver\formula.bak (1 segundo)...
+08/08/2025 11:53:59: Aguardando comando OK do Usu�rio no CorobDriver. Checando C:\wuser\corobdriver\formula.bak (1 segundo)...
+08/08/2025 11:53:59: Minimiza CorobDriver
+08/08/2025 11:54:22: SetTableHeight: 240
+08/08/2025 11:54:24: SetTableHeight: 0
+08/08/2025 11:54:24: GetStatus.
+08/08/2025 11:54:24: StatusCanPresent.
+08/08/2025 11:54:24: 4000
+08/08/2025 11:54:24: 4000
+08/08/2025 11:54:24: 4000
+08/08/2025 11:54:24: 4000
+08/08/2025 11:54:24: 4000
+08/08/2025 11:54:24: 4000
+08/08/2025 11:54:24: 4000
+08/08/2025 11:54:24: 4000
+08/08/2025 11:54:24: 4000
+08/08/2025 11:54:24: 4000
+08/08/2025 11:54:24: 4000
+08/08/2025 11:54:24: 4000
+08/08/2025 11:54:24: c:\shotcolor\formulacorob\formula.dat
+08/08/2025 11:54:24: 6,10.00,9,10.00,11,10.00
+08/08/2025 11:54:24: Localizada embalagem     1
+08/08/2025 11:54:24: Salvou f�rmula em c:\shotcolor\formulacorob\formula.dat
+08/08/2025 11:54:24: Vai Executar CDSend.exe
+08/08/2025 11:54:24: CDSend.exe executado
+08/08/2025 11:54:24: Abre Confirma��o
+08/08/2025 11:54:25: Aguardando comando OK do Usu�rio no CorobDriver. Checando C:\wuser\corobdriver\formula.bak (1 segundo)...
+08/08/2025 11:54:26: Aguardando comando OK do Usu�rio no CorobDriver. Checando C:\wuser\corobdriver\formula.bak (1 segundo)...
+08/08/2025 11:54:27: Aguardando comando OK do Usu�rio no CorobDriver. Checando C:\wuser\corobdriver\formula.bak (1 segundo)...
+08/08/2025 11:54:28: Aguardando comando OK do Usu�rio no CorobDriver. Checando C:\wuser\corobdriver\formula.bak (1 segundo)...
+08/08/2025 11:54:29: Aguardando comando OK do Usu�rio no CorobDriver. Checando C:\wuser\corobdriver\formula.bak (1 segundo)...
+08/08/2025 11:54:30: Aguardando comando OK do Usu�rio no CorobDriver. Checando C:\wuser\corobdriver\formula.bak (1 segundo)...
+08/08/2025 11:54:31: Aguardando comando OK do Usu�rio no CorobDriver. Checando C:\wuser\corobdriver\formula.bak (1 segundo)...
+08/08/2025 11:54:32: Aguardando comando OK do Usu�rio no CorobDriver. Checando C:\wuser\corobdriver\formula.bak (1 segundo)...
+08/08/2025 11:54:33: Aguardando comando OK do Usu�rio no CorobDriver. Checando C:\wuser\corobdriver\formula.bak (1 segundo)...
+08/08/2025 11:54:34: Aguardando comando OK do Usu�rio no CorobDriver. Checando C:\wuser\corobdriver\formula.bak (1 segundo)...
+08/08/2025 11:54:35: Aguardando comando OK do Usu�rio no CorobDriver. Checando C:\wuser\corobdriver\formula.bak (1 segundo)...
+08/08/2025 11:54:36: Aguardando comando OK do Usu�rio no CorobDriver. Checando C:\wuser\corobdriver\formula.bak (1 segundo)...
+08/08/2025 11:54:37: Aguardando comando OK do Usu�rio no CorobDriver. Checando C:\wuser\corobdriver\formula.bak (1 segundo)...
+08/08/2025 11:54:38: Aguardando comando OK do Usu�rio no CorobDriver. Checando C:\wuser\corobdriver\formula.bak (1 segundo)...
+08/08/2025 11:54:39: Aguardando comando OK do Usu�rio no CorobDriver. Checando C:\wuser\corobdriver\formula.bak (1 segundo)...
+08/08/2025 11:54:39: Minimiza CorobDriver
+08/08/2025 11:55:00: SetTableHeight: 240
+08/08/2025 11:55:01: SetTableHeight: 0
+08/08/2025 11:55:01: GetStatus.
+08/08/2025 11:55:01: StatusCanPresent.
+08/08/2025 11:55:01: 4000
+08/08/2025 11:55:01: 4000
+08/08/2025 11:55:01: 4000
+08/08/2025 11:55:01: 4000
+08/08/2025 11:55:01: 4000
+08/08/2025 11:55:01: 4000
+08/08/2025 11:55:01: 4000
+08/08/2025 11:55:01: 4000
+08/08/2025 11:55:01: 4000
+08/08/2025 11:55:01: 4000
+08/08/2025 11:55:01: 4000
+08/08/2025 11:55:01: 4000
+08/08/2025 11:55:01: c:\shotcolor\formulacorob\formula.dat
+08/08/2025 11:55:01: 9,10.00
+08/08/2025 11:55:01: Localizada embalagem     1
+08/08/2025 11:55:01: Salvou f�rmula em c:\shotcolor\formulacorob\formula.dat
+08/08/2025 11:55:01: Vai Executar CDSend.exe
+08/08/2025 11:55:01: CDSend.exe executado
+08/08/2025 11:55:01: Abre Confirma��o
+08/08/2025 11:55:03: Aguardando comando OK do Usu�rio no CorobDriver. Checando C:\wuser\corobdriver\formula.bak (1 segundo)...
+08/08/2025 11:55:04: Aguardando comando OK do Usu�rio no CorobDriver. Checando C:\wuser\corobdriver\formula.bak (1 segundo)...
+08/08/2025 11:55:05: Aguardando comando OK do Usu�rio no CorobDriver. Checando C:\wuser\corobdriver\formula.bak (1 segundo)...
+08/08/2025 11:55:06: Aguardando comando OK do Usu�rio no CorobDriver. Checando C:\wuser\corobdriver\formula.bak (1 segundo)...
+08/08/2025 11:55:07: Aguardando comando OK do Usu�rio no CorobDriver. Checando C:\wuser\corobdriver\formula.bak (1 segundo)...
+08/08/2025 11:55:08: Aguardando comando OK do Usu�rio no CorobDriver. Checando C:\wuser\corobdriver\formula.bak (1 segundo)...
+08/08/2025 11:55:09: Aguardando comando OK do Usu�rio no CorobDriver. Checando C:\wuser\corobdriver\formula.bak (1 segundo)...
+08/08/2025 11:55:10: Aguardando comando OK do Usu�rio no CorobDriver. Checando C:\wuser\corobdriver\formula.bak (1 segundo)...
+08/08/2025 11:55:11: Aguardando comando OK do Usu�rio no CorobDriver. Checando C:\wuser\corobdriver\formula.bak (1 segundo)...
+08/08/2025 11:55:12: Aguardando comando OK do Usu�rio no CorobDriver. Checando C:\wuser\corobdriver\formula.bak (1 segundo)...
+08/08/2025 11:55:13: Aguardando comando OK do Usu�rio no CorobDriver. Checando C:\wuser\corobdriver\formula.bak (1 segundo)...
+08/08/2025 11:55:14: Aguardando comando OK do Usu�rio no CorobDriver. Checando C:\wuser\corobdriver\formula.bak (1 segundo)...
+08/08/2025 11:55:15: Aguardando comando OK do Usu�rio no CorobDriver. Checando C:\wuser\corobdriver\formula.bak (1 segundo)...
+08/08/2025 11:55:15: Minimiza CorobDriver
+08/08/2025 14:15:04: fun��o internetconectada variavel lSite_InternetConectada=True
+08/08/2025 14:15:04: HttpGetFunc http://www.shotcolor.com.br/GetAtzVersion.php?exeVer=ozs8PTM/&dadoCli=NDg7OD0+Ozg5ozs9QkQ=&modCli=dWd2eGo=
+08/08/2025 14:15:04: HttpGetStrings
+08/08/2025 14:15:04: Erro:001 - teste ok
+
+08/08/2025 14:15:04: sRetornoHttp Erro:001 - teste ok
+
+08/08/2025 14:15:04: HttpGetStrings
+08/08/2025 14:15:04: <!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <title>Shotcolor</title>
+  <base href="/" />
+
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <link rel="icon" type="image/x-icon" href="favicon.ico" />
+  <link href="https://fonts.googleapis.com/css?family=Roboto:300,400,500&display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/icon?family=Material+Icons" rel="stylesheet">
+<link rel="stylesheet" href="styles.d3ef18498514bff582eb.css"></head>
+<body>
+  <app-root></app-root>
+<script src="runtime-es2015.00a1d898fe9540cdfc2a.js" type="module"></script><script src="runtime-es5.00a1d898fe9540cdfc2a.js" nomodule defer></script><script src="polyfills-es5.196c0fa068e76d1cc044.js" nomodule defer></script><script src="polyfills-es2015.7d48e6b26d37d7ca52a8.js" type="module"></script><script src="main-es2015.1dd88e86eb05347fe255.js" type="module"></script><script src="main-es5.1dd88e86eb05347fe255.js" nomodule defer></script></body>
+</html>
+
+08/08/2025 14:15:04: Nova tentativa de registro de conex�o <!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <title>Shotcolor</title>
+  <base href="/" />
+
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <link rel="icon" type="image/x-icon" href="favicon.ico" />
+  <link href="https://fonts.googleapis.com/css?family=Roboto:300,400,500&display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/icon?family=Material+Icons" rel="stylesheet">
+<link rel="stylesheet" href="styles.d3ef18498514bff582eb.css"></head>
+<body>
+  <app-root></app-root>
+<script src="runtime-es2015.00a1d898fe9540cdfc2a.js" type="module"></script><script src="runtime-es5.00a1d898fe9540cdfc2a.js" nomodule defer></script><script src="polyfills-es5.196c0fa068e76d1cc044.js" nomodule defer></script><script src="polyfills-es2015.7d48e6b26d37d7ca52a8.js" type="module"></script><script src="main-es2015.1dd88e86eb05347fe255.js" type="module"></script><script src="main-es5.1dd88e86eb05347fe255.js" nomodule defer></script></body>
+</html>
+
+08/08/2025 17:15:04: fun��o internetconectada variavel lSite_InternetConectada=True
+08/08/2025 17:15:04: HttpGetFunc http://www.shotcolor.com.br/GetAtzVersion.php?exeVer=ozs8PTM/&dadoCli=NDg7OD0+Ozg5ozs9QkQ=&modCli=dWd2eGo=
+08/08/2025 17:15:04: HttpGetStrings
+08/08/2025 17:15:04: Erro:001 - teste ok
+
+08/08/2025 17:15:04: sRetornoHttp Erro:001 - teste ok
+
+08/08/2025 17:15:04: HttpGetStrings
+08/08/2025 17:15:04: <!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <title>Shotcolor</title>
+  <base href="/" />
+
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <link rel="icon" type="image/x-icon" href="favicon.ico" />
+  <link href="https://fonts.googleapis.com/css?family=Roboto:300,400,500&display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/icon?family=Material+Icons" rel="stylesheet">
+<link rel="stylesheet" href="styles.d3ef18498514bff582eb.css"></head>
+<body>
+  <app-root></app-root>
+<script src="runtime-es2015.00a1d898fe9540cdfc2a.js" type="module"></script><script src="runtime-es5.00a1d898fe9540cdfc2a.js" nomodule defer></script><script src="polyfills-es5.196c0fa068e76d1cc044.js" nomodule defer></script><script src="polyfills-es2015.7d48e6b26d37d7ca52a8.js" type="module"></script><script src="main-es2015.1dd88e86eb05347fe255.js" type="module"></script><script src="main-es5.1dd88e86eb05347fe255.js" nomodule defer></script></body>
+</html>
+
+08/08/2025 17:15:04: Nova tentativa de registro de conex�o <!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <title>Shotcolor</title>
+  <base href="/" />
+
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <link rel="icon" type="image/x-icon" href="favicon.ico" />
+  <link href="https://fonts.googleapis.com/css?family=Roboto:300,400,500&display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/icon?family=Material+Icons" rel="stylesheet">
+<link rel="stylesheet" href="styles.d3ef18498514bff582eb.css"></head>
+<body>
+  <app-root></app-root>
+<script src="runtime-es2015.00a1d898fe9540cdfc2a.js" type="module"></script><script src="runtime-es5.00a1d898fe9540cdfc2a.js" nomodule defer></script><script src="polyfills-es5.196c0fa068e76d1cc044.js" nomodule defer></script><script src="polyfills-es2015.7d48e6b26d37d7ca52a8.js" type="module"></script><script src="main-es2015.1dd88e86eb05347fe255.js" type="module"></script><script src="main-es5.1dd88e86eb05347fe255.js" nomodule defer></script></body>
+</html>
+
+08/08/2025 20:15:04: fun��o internetconectada variavel lSite_InternetConectada=True
+08/08/2025 20:15:04: HttpGetFunc http://www.shotcolor.com.br/GetAtzVersion.php?exeVer=ozs8PTM/&dadoCli=NDg7OD0+Ozg5ozs9QkQ=&modCli=dWd2eGo=
+08/08/2025 20:15:04: HttpGetStrings
+08/08/2025 20:15:04: Erro:001 - teste ok
+
+08/08/2025 20:15:04: sRetornoHttp Erro:001 - teste ok
+
+08/08/2025 20:15:04: HttpGetStrings
+08/08/2025 20:15:05: <!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <title>Shotcolor</title>
+  <base href="/" />
+
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <link rel="icon" type="image/x-icon" href="favicon.ico" />
+  <link href="https://fonts.googleapis.com/css?family=Roboto:300,400,500&display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/icon?family=Material+Icons" rel="stylesheet">
+<link rel="stylesheet" href="styles.d3ef18498514bff582eb.css"></head>
+<body>
+  <app-root></app-root>
+<script src="runtime-es2015.00a1d898fe9540cdfc2a.js" type="module"></script><script src="runtime-es5.00a1d898fe9540cdfc2a.js" nomodule defer></script><script src="polyfills-es5.196c0fa068e76d1cc044.js" nomodule defer></script><script src="polyfills-es2015.7d48e6b26d37d7ca52a8.js" type="module"></script><script src="main-es2015.1dd88e86eb05347fe255.js" type="module"></script><script src="main-es5.1dd88e86eb05347fe255.js" nomodule defer></script></body>
+</html>
+
+08/08/2025 20:15:05: Nova tentativa de registro de conex�o <!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <title>Shotcolor</title>
+  <base href="/" />
+
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <link rel="icon" type="image/x-icon" href="favicon.ico" />
+  <link href="https://fonts.googleapis.com/css?family=Roboto:300,400,500&display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/icon?family=Material+Icons" rel="stylesheet">
+<link rel="stylesheet" href="styles.d3ef18498514bff582eb.css"></head>
+<body>
+  <app-root></app-root>
+<script src="runtime-es2015.00a1d898fe9540cdfc2a.js" type="module"></script><script src="runtime-es5.00a1d898fe9540cdfc2a.js" nomodule defer></script><script src="polyfills-es5.196c0fa068e76d1cc044.js" nomodule defer></script><script src="polyfills-es2015.7d48e6b26d37d7ca52a8.js" type="module"></script><script src="main-es2015.1dd88e86eb05347fe255.js" type="module"></script><script src="main-es5.1dd88e86eb05347fe255.js" nomodule defer></script></body>
+</html>
+
+08/08/2025 23:15:04: fun��o internetconectada variavel lSite_InternetConectada=True
+08/08/2025 23:15:04: HttpGetFunc http://www.shotcolor.com.br/GetAtzVersion.php?exeVer=ozs8PTM/&dadoCli=NDg7OD0+Ozg5ozs9QkQ=&modCli=dWd2eGo=
+08/08/2025 23:15:04: HttpGetStrings
+08/08/2025 23:15:04: Erro:001 - teste ok
+
+08/08/2025 23:15:04: sRetornoHttp Erro:001 - teste ok
+
+08/08/2025 23:15:04: HttpGetStrings
+08/08/2025 23:15:04: <!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <title>Shotcolor</title>
+  <base href="/" />
+
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <link rel="icon" type="image/x-icon" href="favicon.ico" />
+  <link href="https://fonts.googleapis.com/css?family=Roboto:300,400,500&display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/icon?family=Material+Icons" rel="stylesheet">
+<link rel="stylesheet" href="styles.d3ef18498514bff582eb.css"></head>
+<body>
+  <app-root></app-root>
+<script src="runtime-es2015.00a1d898fe9540cdfc2a.js" type="module"></script><script src="runtime-es5.00a1d898fe9540cdfc2a.js" nomodule defer></script><script src="polyfills-es5.196c0fa068e76d1cc044.js" nomodule defer></script><script src="polyfills-es2015.7d48e6b26d37d7ca52a8.js" type="module"></script><script src="main-es2015.1dd88e86eb05347fe255.js" type="module"></script><script src="main-es5.1dd88e86eb05347fe255.js" nomodule defer></script></body>
+</html>
+
+08/08/2025 23:15:04: Nova tentativa de registro de conex�o <!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <title>Shotcolor</title>
+  <base href="/" />
+
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <link rel="icon" type="image/x-icon" href="favicon.ico" />
+  <link href="https://fonts.googleapis.com/css?family=Roboto:300,400,500&display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/icon?family=Material+Icons" rel="stylesheet">
+<link rel="stylesheet" href="styles.d3ef18498514bff582eb.css"></head>
+<body>
+  <app-root></app-root>
+<script src="runtime-es2015.00a1d898fe9540cdfc2a.js" type="module"></script><script src="runtime-es5.00a1d898fe9540cdfc2a.js" nomodule defer></script><script src="polyfills-es5.196c0fa068e76d1cc044.js" nomodule defer></script><script src="polyfills-es2015.7d48e6b26d37d7ca52a8.js" type="module"></script><script src="main-es2015.1dd88e86eb05347fe255.js" type="module"></script><script src="main-es5.1dd88e86eb05347fe255.js" nomodule defer></script></body>
+</html>
+

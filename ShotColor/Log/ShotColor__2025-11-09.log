@@ -1,0 +1,285 @@
+
+
+*******************************************************
+09/11/2025 10:52:29: função internetconectada variavel lSite_InternetConectada=True
+09/11/2025 10:52:30: HttpGetFunc http://www.shotcolor.com.br/GetAtzVersion.php?exeVer=ozs8PTM/&dadoCli=NDg7OD0+Ozg5ozs9QkQ=&modCli=dWd2eGo=
+09/11/2025 10:52:30: HttpGetStrings
+09/11/2025 10:52:30: Erro:001 - teste ok
+
+09/11/2025 10:52:30: sRetornoHttp Erro:001 - teste ok
+
+09/11/2025 10:52:31: ReadyState=1 READYSTATE_INTERACTIVE3
+09/11/2025 10:52:32: ReadyState=1 READYSTATE_INTERACTIVE3
+09/11/2025 10:52:33: 
+<BODY>Object reference not set to an instance of an object.</BODY>
+09/11/2025 10:52:33: função TestaAutenticacaoNoSite teste upload variavel lSite_InternetConectada=False
+09/11/2025 10:52:49: CANS.DBF do AC10000 copiado 14
+09/11/2025 10:52:49: CANS.NTX do AC10000 copiado 14
+09/11/2025 10:52:49: CANS_NOM.NTX do AC10000 copiado 14
+09/11/2025 12:59:57: Dosagem solicitada: 5593
+09/11/2025 12:59:57: Dosando máquina automática...
+09/11/2025 12:59:57: Verificando quantidade de corantes...
+09/11/2025 12:59:57: Carregando parâmetros da plataforma e string da fórmula...
+09/11/2025 12:59:57: Ajustando altura da plataforma para a colocação da embalagem...
+09/11/2025 12:59:58: SetTableHeight: 150
+09/11/2025 12:59:58: Aguardando confirmação da dosagem...
+09/11/2025 13:00:40: Dosagem solicitada: 5593
+09/11/2025 13:00:40: Dosando máquina automática...
+09/11/2025 13:00:41: Verificando quantidade de corantes...
+09/11/2025 13:00:41: Carregando parâmetros da plataforma e string da fórmula...
+09/11/2025 13:00:41: Ajustando altura da plataforma para a colocação da embalagem...
+09/11/2025 13:00:41: SetTableHeight: 150
+09/11/2025 13:00:41: Aguardando confirmação da dosagem...
+09/11/2025 13:00:42: Pedido da dosagem confirmada!
+09/11/2025 13:00:55: Dosagem válida: 5593
+09/11/2025 13:00:55: Ajustando altura da plataforma para a dosagem...
+09/11/2025 13:00:55: SetTableHeight: 80
+09/11/2025 13:00:55: Verificando a presença da embalagem...
+09/11/2025 13:00:55: GetStatus.
+09/11/2025 13:00:55: StatusCanPresent.
+09/11/2025 13:00:55: Executando comando de dosagem...
+09/11/2025 13:00:55: 4000
+09/11/2025 13:00:55: 4000
+09/11/2025 13:00:55: 4000
+09/11/2025 13:00:55: 4000
+09/11/2025 13:00:55: 4000
+09/11/2025 13:00:55: 4000
+09/11/2025 13:00:55: 4000
+09/11/2025 13:00:55: 4000
+09/11/2025 13:00:55: 4000
+09/11/2025 13:00:55: 4000
+09/11/2025 13:00:55: 4000
+09/11/2025 13:00:55: 4000
+09/11/2025 13:00:55: c:\shotcolor\formulacorob\formula.dat
+09/11/2025 13:00:55: 11,43.20,8,27.20
+09/11/2025 13:00:55: Localizada embalagem     2
+09/11/2025 13:00:55: Salvou fórmula em c:\shotcolor\formulacorob\formula.dat
+09/11/2025 13:00:55: Vai Executar CDSend.exe
+09/11/2025 13:00:56: CDSend.exe executado
+09/11/2025 13:00:56: Abre Confirmação
+09/11/2025 13:00:57: Aguardando comando OK do Usuário no CorobDriver. Checando C:\wuser\corobdriver\formula.bak (1 segundo)...
+09/11/2025 13:00:58: Aguardando comando OK do Usuário no CorobDriver. Checando C:\wuser\corobdriver\formula.bak (1 segundo)...
+09/11/2025 13:00:59: Aguardando comando OK do Usuário no CorobDriver. Checando C:\wuser\corobdriver\formula.bak (1 segundo)...
+09/11/2025 13:01:00: Aguardando comando OK do Usuário no CorobDriver. Checando C:\wuser\corobdriver\formula.bak (1 segundo)...
+09/11/2025 13:01:01: Aguardando comando OK do Usuário no CorobDriver. Checando C:\wuser\corobdriver\formula.bak (1 segundo)...
+09/11/2025 13:01:02: Aguardando comando OK do Usuário no CorobDriver. Checando C:\wuser\corobdriver\formula.bak (1 segundo)...
+09/11/2025 13:01:03: Aguardando comando OK do Usuário no CorobDriver. Checando C:\wuser\corobdriver\formula.bak (1 segundo)...
+09/11/2025 13:01:04: Aguardando comando OK do Usuário no CorobDriver. Checando C:\wuser\corobdriver\formula.bak (1 segundo)...
+09/11/2025 13:01:05: Aguardando comando OK do Usuário no CorobDriver. Checando C:\wuser\corobdriver\formula.bak (1 segundo)...
+09/11/2025 13:01:06: Aguardando comando OK do Usuário no CorobDriver. Checando C:\wuser\corobdriver\formula.bak (1 segundo)...
+09/11/2025 13:01:07: Aguardando comando OK do Usuário no CorobDriver. Checando C:\wuser\corobdriver\formula.bak (1 segundo)...
+09/11/2025 13:01:08: Aguardando comando OK do Usuário no CorobDriver. Checando C:\wuser\corobdriver\formula.bak (1 segundo)...
+09/11/2025 13:01:09: Aguardando comando OK do Usuário no CorobDriver. Checando C:\wuser\corobdriver\formula.bak (1 segundo)...
+09/11/2025 13:01:10: Aguardando comando OK do Usuário no CorobDriver. Checando C:\wuser\corobdriver\formula.bak (1 segundo)...
+09/11/2025 13:01:11: Aguardando comando OK do Usuário no CorobDriver. Checando C:\wuser\corobdriver\formula.bak (1 segundo)...
+09/11/2025 13:01:12: Aguardando comando OK do Usuário no CorobDriver. Checando C:\wuser\corobdriver\formula.bak (1 segundo)...
+09/11/2025 13:01:13: Aguardando comando OK do Usuário no CorobDriver. Checando C:\wuser\corobdriver\formula.bak (1 segundo)...
+09/11/2025 13:01:13: Minimiza CorobDriver
+09/11/2025 13:01:13: Baixando estoque da base 682...
+09/11/2025 13:01:13: Baixando estoque dos corantes 11...
+09/11/2025 13:01:13: Baixando estoque dos corantes 8...
+09/11/2025 13:01:16: Baixando fila de dosagem...
+09/11/2025 13:11:06: SetTableHeight: 240
+09/11/2025 13:11:07: SetTableHeight: 0
+09/11/2025 13:11:07: GetStatus.
+09/11/2025 13:11:07: StatusCanPresent.
+09/11/2025 13:11:07: 4000
+09/11/2025 13:11:07: 4000
+09/11/2025 13:11:07: 4000
+09/11/2025 13:11:07: 4000
+09/11/2025 13:11:07: 4000
+09/11/2025 13:11:07: 4000
+09/11/2025 13:11:07: 4000
+09/11/2025 13:11:07: 4000
+09/11/2025 13:11:07: 4000
+09/11/2025 13:11:07: 4000
+09/11/2025 13:11:07: 4000
+09/11/2025 13:11:07: 4000
+09/11/2025 13:11:07: c:\shotcolor\formulacorob\formula.dat
+09/11/2025 13:11:07: 6,1.50
+09/11/2025 13:11:07: Localizada embalagem     1
+09/11/2025 13:11:07: Salvou fórmula em c:\shotcolor\formulacorob\formula.dat
+09/11/2025 13:11:07: Vai Executar CDSend.exe
+09/11/2025 13:11:07: CDSend.exe executado
+09/11/2025 13:11:07: Abre Confirmação
+09/11/2025 13:11:09: Aguardando comando OK do Usuário no CorobDriver. Checando C:\wuser\corobdriver\formula.bak (1 segundo)...
+09/11/2025 13:11:10: Aguardando comando OK do Usuário no CorobDriver. Checando C:\wuser\corobdriver\formula.bak (1 segundo)...
+09/11/2025 13:11:11: Aguardando comando OK do Usuário no CorobDriver. Checando C:\wuser\corobdriver\formula.bak (1 segundo)...
+09/11/2025 13:11:12: Aguardando comando OK do Usuário no CorobDriver. Checando C:\wuser\corobdriver\formula.bak (1 segundo)...
+09/11/2025 13:11:13: Aguardando comando OK do Usuário no CorobDriver. Checando C:\wuser\corobdriver\formula.bak (1 segundo)...
+09/11/2025 13:11:14: Aguardando comando OK do Usuário no CorobDriver. Checando C:\wuser\corobdriver\formula.bak (1 segundo)...
+09/11/2025 13:11:15: Aguardando comando OK do Usuário no CorobDriver. Checando C:\wuser\corobdriver\formula.bak (1 segundo)...
+09/11/2025 13:11:16: Aguardando comando OK do Usuário no CorobDriver. Checando C:\wuser\corobdriver\formula.bak (1 segundo)...
+09/11/2025 13:11:17: Aguardando comando OK do Usuário no CorobDriver. Checando C:\wuser\corobdriver\formula.bak (1 segundo)...
+09/11/2025 13:11:18: Aguardando comando OK do Usuário no CorobDriver. Checando C:\wuser\corobdriver\formula.bak (1 segundo)...
+09/11/2025 13:11:19: Aguardando comando OK do Usuário no CorobDriver. Checando C:\wuser\corobdriver\formula.bak (1 segundo)...
+09/11/2025 13:11:20: Aguardando comando OK do Usuário no CorobDriver. Checando C:\wuser\corobdriver\formula.bak (1 segundo)...
+09/11/2025 13:11:20: Minimiza CorobDriver
+09/11/2025 13:55:03: função internetconectada variavel lSite_InternetConectada=True
+09/11/2025 13:55:03: HttpGetFunc http://www.shotcolor.com.br/GetAtzVersion.php?exeVer=ozs8PTM/&dadoCli=NDg7OD0+Ozg5ozs9QkQ=&modCli=dWd2eGo=
+09/11/2025 13:55:03: HttpGetStrings
+09/11/2025 13:55:04: Erro:001 - teste ok
+
+09/11/2025 13:55:04: sRetornoHttp Erro:001 - teste ok
+
+09/11/2025 13:55:04: HttpGetStrings
+09/11/2025 13:55:04: <!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <title>Shotcolor</title>
+  <base href="/" />
+
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <link rel="icon" type="image/x-icon" href="favicon.ico" />
+  <link href="https://fonts.googleapis.com/css?family=Roboto:300,400,500&display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/icon?family=Material+Icons" rel="stylesheet">
+<link rel="stylesheet" href="styles.d3ef18498514bff582eb.css"></head>
+<body>
+  <app-root></app-root>
+<script src="runtime-es2015.00a1d898fe9540cdfc2a.js" type="module"></script><script src="runtime-es5.00a1d898fe9540cdfc2a.js" nomodule defer></script><script src="polyfills-es5.196c0fa068e76d1cc044.js" nomodule defer></script><script src="polyfills-es2015.7d48e6b26d37d7ca52a8.js" type="module"></script><script src="main-es2015.1dd88e86eb05347fe255.js" type="module"></script><script src="main-es5.1dd88e86eb05347fe255.js" nomodule defer></script></body>
+</html>
+
+09/11/2025 13:55:04: Nova tentativa de registro de conexão <!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <title>Shotcolor</title>
+  <base href="/" />
+
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <link rel="icon" type="image/x-icon" href="favicon.ico" />
+  <link href="https://fonts.googleapis.com/css?family=Roboto:300,400,500&display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/icon?family=Material+Icons" rel="stylesheet">
+<link rel="stylesheet" href="styles.d3ef18498514bff582eb.css"></head>
+<body>
+  <app-root></app-root>
+<script src="runtime-es2015.00a1d898fe9540cdfc2a.js" type="module"></script><script src="runtime-es5.00a1d898fe9540cdfc2a.js" nomodule defer></script><script src="polyfills-es5.196c0fa068e76d1cc044.js" nomodule defer></script><script src="polyfills-es2015.7d48e6b26d37d7ca52a8.js" type="module"></script><script src="main-es2015.1dd88e86eb05347fe255.js" type="module"></script><script src="main-es5.1dd88e86eb05347fe255.js" nomodule defer></script></body>
+</html>
+
+09/11/2025 16:55:03: função internetconectada variavel lSite_InternetConectada=True
+09/11/2025 16:55:03: HttpGetFunc http://www.shotcolor.com.br/GetAtzVersion.php?exeVer=ozs8PTM/&dadoCli=NDg7OD0+Ozg5ozs9QkQ=&modCli=dWd2eGo=
+09/11/2025 16:55:03: HttpGetStrings
+09/11/2025 16:55:03: Erro:001 - teste ok
+
+09/11/2025 16:55:03: sRetornoHttp Erro:001 - teste ok
+
+09/11/2025 16:55:04: HttpGetStrings
+09/11/2025 16:55:04: <!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <title>Shotcolor</title>
+  <base href="/" />
+
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <link rel="icon" type="image/x-icon" href="favicon.ico" />
+  <link href="https://fonts.googleapis.com/css?family=Roboto:300,400,500&display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/icon?family=Material+Icons" rel="stylesheet">
+<link rel="stylesheet" href="styles.d3ef18498514bff582eb.css"></head>
+<body>
+  <app-root></app-root>
+<script src="runtime-es2015.00a1d898fe9540cdfc2a.js" type="module"></script><script src="runtime-es5.00a1d898fe9540cdfc2a.js" nomodule defer></script><script src="polyfills-es5.196c0fa068e76d1cc044.js" nomodule defer></script><script src="polyfills-es2015.7d48e6b26d37d7ca52a8.js" type="module"></script><script src="main-es2015.1dd88e86eb05347fe255.js" type="module"></script><script src="main-es5.1dd88e86eb05347fe255.js" nomodule defer></script></body>
+</html>
+
+09/11/2025 16:55:04: Nova tentativa de registro de conexão <!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <title>Shotcolor</title>
+  <base href="/" />
+
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <link rel="icon" type="image/x-icon" href="favicon.ico" />
+  <link href="https://fonts.googleapis.com/css?family=Roboto:300,400,500&display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/icon?family=Material+Icons" rel="stylesheet">
+<link rel="stylesheet" href="styles.d3ef18498514bff582eb.css"></head>
+<body>
+  <app-root></app-root>
+<script src="runtime-es2015.00a1d898fe9540cdfc2a.js" type="module"></script><script src="runtime-es5.00a1d898fe9540cdfc2a.js" nomodule defer></script><script src="polyfills-es5.196c0fa068e76d1cc044.js" nomodule defer></script><script src="polyfills-es2015.7d48e6b26d37d7ca52a8.js" type="module"></script><script src="main-es2015.1dd88e86eb05347fe255.js" type="module"></script><script src="main-es5.1dd88e86eb05347fe255.js" nomodule defer></script></body>
+</html>
+
+09/11/2025 19:55:03: função internetconectada variavel lSite_InternetConectada=True
+09/11/2025 19:55:03: HttpGetFunc http://www.shotcolor.com.br/GetAtzVersion.php?exeVer=ozs8PTM/&dadoCli=NDg7OD0+Ozg5ozs9QkQ=&modCli=dWd2eGo=
+09/11/2025 19:55:03: HttpGetStrings
+09/11/2025 19:55:03: Erro:001 - teste ok
+
+09/11/2025 19:55:04: sRetornoHttp Erro:001 - teste ok
+
+09/11/2025 19:55:09: HttpGetStrings
+09/11/2025 19:55:11: <!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <title>Shotcolor</title>
+  <base href="/" />
+
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <link rel="icon" type="image/x-icon" href="favicon.ico" />
+  <link href="https://fonts.googleapis.com/css?family=Roboto:300,400,500&display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/icon?family=Material+Icons" rel="stylesheet">
+<link rel="stylesheet" href="styles.d3ef18498514bff582eb.css"></head>
+<body>
+  <app-root></app-root>
+<script src="runtime-es2015.00a1d898fe9540cdfc2a.js" type="module"></script><script src="runtime-es5.00a1d898fe9540cdfc2a.js" nomodule defer></script><script src="polyfills-es5.196c0fa068e76d1cc044.js" nomodule defer></script><script src="polyfills-es2015.7d48e6b26d37d7ca52a8.js" type="module"></script><script src="main-es2015.1dd88e86eb05347fe255.js" type="module"></script><script src="main-es5.1dd88e86eb05347fe255.js" nomodule defer></script></body>
+</html>
+
+09/11/2025 19:55:11: Nova tentativa de registro de conexão <!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <title>Shotcolor</title>
+  <base href="/" />
+
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <link rel="icon" type="image/x-icon" href="favicon.ico" />
+  <link href="https://fonts.googleapis.com/css?family=Roboto:300,400,500&display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/icon?family=Material+Icons" rel="stylesheet">
+<link rel="stylesheet" href="styles.d3ef18498514bff582eb.css"></head>
+<body>
+  <app-root></app-root>
+<script src="runtime-es2015.00a1d898fe9540cdfc2a.js" type="module"></script><script src="runtime-es5.00a1d898fe9540cdfc2a.js" nomodule defer></script><script src="polyfills-es5.196c0fa068e76d1cc044.js" nomodule defer></script><script src="polyfills-es2015.7d48e6b26d37d7ca52a8.js" type="module"></script><script src="main-es2015.1dd88e86eb05347fe255.js" type="module"></script><script src="main-es5.1dd88e86eb05347fe255.js" nomodule defer></script></body>
+</html>
+
+09/11/2025 22:55:11: função internetconectada variavel lSite_InternetConectada=True
+09/11/2025 22:55:11: HttpGetFunc http://www.shotcolor.com.br/GetAtzVersion.php?exeVer=ozs8PTM/&dadoCli=NDg7OD0+Ozg5ozs9QkQ=&modCli=dWd2eGo=
+09/11/2025 22:55:11: HttpGetStrings
+09/11/2025 22:55:11: Erro:001 - teste ok
+
+09/11/2025 22:55:11: sRetornoHttp Erro:001 - teste ok
+
+09/11/2025 22:55:12: HttpGetStrings
+09/11/2025 22:55:12: <!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <title>Shotcolor</title>
+  <base href="/" />
+
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <link rel="icon" type="image/x-icon" href="favicon.ico" />
+  <link href="https://fonts.googleapis.com/css?family=Roboto:300,400,500&display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/icon?family=Material+Icons" rel="stylesheet">
+<link rel="stylesheet" href="styles.d3ef18498514bff582eb.css"></head>
+<body>
+  <app-root></app-root>
+<script src="runtime-es2015.00a1d898fe9540cdfc2a.js" type="module"></script><script src="runtime-es5.00a1d898fe9540cdfc2a.js" nomodule defer></script><script src="polyfills-es5.196c0fa068e76d1cc044.js" nomodule defer></script><script src="polyfills-es2015.7d48e6b26d37d7ca52a8.js" type="module"></script><script src="main-es2015.1dd88e86eb05347fe255.js" type="module"></script><script src="main-es5.1dd88e86eb05347fe255.js" nomodule defer></script></body>
+</html>
+
+09/11/2025 22:55:12: Nova tentativa de registro de conexão <!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <title>Shotcolor</title>
+  <base href="/" />
+
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <link rel="icon" type="image/x-icon" href="favicon.ico" />
+  <link href="https://fonts.googleapis.com/css?family=Roboto:300,400,500&display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/icon?family=Material+Icons" rel="stylesheet">
+<link rel="stylesheet" href="styles.d3ef18498514bff582eb.css"></head>
+<body>
+  <app-root></app-root>
+<script src="runtime-es2015.00a1d898fe9540cdfc2a.js" type="module"></script><script src="runtime-es5.00a1d898fe9540cdfc2a.js" nomodule defer></script><script src="polyfills-es5.196c0fa068e76d1cc044.js" nomodule defer></script><script src="polyfills-es2015.7d48e6b26d37d7ca52a8.js" type="module"></script><script src="main-es2015.1dd88e86eb05347fe255.js" type="module"></script><script src="main-es5.1dd88e86eb05347fe255.js" nomodule defer></script></body>
+</html>
+

@@ -1,0 +1,126 @@
+
+
+*******************************************************
+15/02/2026 08:54:00: função internetconectada variavel lSite_InternetConectada=True
+15/02/2026 08:54:00: HttpGetFunc http://www.shotcolor.com.br/GetAtzVersion.php?exeVer=ozs8PTM/&dadoCli=NDg7OD0+Ozg5ozs9QkQ=&modCli=dWd2eGo=
+15/02/2026 08:54:00: HttpGetStrings
+15/02/2026 08:54:00: Erro:001 - teste ok
+
+15/02/2026 08:54:00: sRetornoHttp Erro:001 - teste ok
+
+15/02/2026 08:54:02: ReadyState=1 READYSTATE_INTERACTIVE3
+15/02/2026 08:54:03: ReadyState=1 READYSTATE_INTERACTIVE3
+15/02/2026 08:54:06: 
+<BODY>Object reference not set to an instance of an object.</BODY>
+15/02/2026 08:54:06: função TestaAutenticacaoNoSite teste upload variavel lSite_InternetConectada=False
+15/02/2026 08:54:07: ValidaCNPJ
+15/02/2026 08:54:07: MID
+15/02/2026 08:54:07: VerificaNecessidadeAtualiacao
+15/02/2026 08:54:42: CANS.DBF do AC10000 copiado 14
+15/02/2026 08:54:42: CANS.NTX do AC10000 copiado 14
+15/02/2026 08:54:42: CANS_NOM.NTX do AC10000 copiado 14
+15/02/2026 10:01:48: SetTableHeight: 240
+15/02/2026 10:01:50: SetTableHeight: 0
+15/02/2026 10:01:50: GetStatus.
+15/02/2026 10:01:50: StatusCanPresent.
+15/02/2026 10:01:50: 4000
+15/02/2026 10:01:50: 4000
+15/02/2026 10:01:50: 4000
+15/02/2026 10:01:50: 4000
+15/02/2026 10:01:50: 4000
+15/02/2026 10:01:50: 4000
+15/02/2026 10:01:50: 4000
+15/02/2026 10:01:50: 4000
+15/02/2026 10:01:50: 4000
+15/02/2026 10:01:50: 4000
+15/02/2026 10:01:50: 4000
+15/02/2026 10:01:50: 4000
+15/02/2026 10:01:50: c:\shotcolor\formulacorob\formula.dat
+15/02/2026 10:01:50: 3,50.00,7,1.20,8,33.20,11,84.80
+15/02/2026 10:01:50: Localizada embalagem     1
+15/02/2026 10:01:50: Salvou fórmula em c:\shotcolor\formulacorob\formula.dat
+15/02/2026 10:01:50: Vai Executar CDSend.exe
+15/02/2026 10:01:50: CDSend.exe executado
+15/02/2026 10:01:50: Abre Confirmação
+15/02/2026 10:01:51: Aguardando comando OK do Usuário no CorobDriver. Checando C:\wuser\corobdriver\formula.bak (1 segundo)...
+15/02/2026 10:01:52: Aguardando comando OK do Usuário no CorobDriver. Checando C:\wuser\corobdriver\formula.bak (1 segundo)...
+15/02/2026 10:01:53: Aguardando comando OK do Usuário no CorobDriver. Checando C:\wuser\corobdriver\formula.bak (1 segundo)...
+15/02/2026 10:01:54: Aguardando comando OK do Usuário no CorobDriver. Checando C:\wuser\corobdriver\formula.bak (1 segundo)...
+15/02/2026 10:01:55: Aguardando comando OK do Usuário no CorobDriver. Checando C:\wuser\corobdriver\formula.bak (1 segundo)...
+15/02/2026 10:01:56: Aguardando comando OK do Usuário no CorobDriver. Checando C:\wuser\corobdriver\formula.bak (1 segundo)...
+15/02/2026 10:01:57: Aguardando comando OK do Usuário no CorobDriver. Checando C:\wuser\corobdriver\formula.bak (1 segundo)...
+15/02/2026 10:01:58: Aguardando comando OK do Usuário no CorobDriver. Checando C:\wuser\corobdriver\formula.bak (1 segundo)...
+15/02/2026 10:01:59: Aguardando comando OK do Usuário no CorobDriver. Checando C:\wuser\corobdriver\formula.bak (1 segundo)...
+15/02/2026 10:02:00: Aguardando comando OK do Usuário no CorobDriver. Checando C:\wuser\corobdriver\formula.bak (1 segundo)...
+15/02/2026 10:02:01: Aguardando comando OK do Usuário no CorobDriver. Checando C:\wuser\corobdriver\formula.bak (1 segundo)...
+15/02/2026 10:02:02: Aguardando comando OK do Usuário no CorobDriver. Checando C:\wuser\corobdriver\formula.bak (1 segundo)...
+15/02/2026 10:02:03: Aguardando comando OK do Usuário no CorobDriver. Checando C:\wuser\corobdriver\formula.bak (1 segundo)...
+15/02/2026 10:02:04: Aguardando comando OK do Usuário no CorobDriver. Checando C:\wuser\corobdriver\formula.bak (1 segundo)...
+15/02/2026 10:02:05: Aguardando comando OK do Usuário no CorobDriver. Checando C:\wuser\corobdriver\formula.bak (1 segundo)...
+15/02/2026 10:02:07: Aguardando comando OK do Usuário no CorobDriver. Checando C:\wuser\corobdriver\formula.bak (1 segundo)...
+15/02/2026 10:02:08: Aguardando comando OK do Usuário no CorobDriver. Checando C:\wuser\corobdriver\formula.bak (1 segundo)...
+15/02/2026 10:02:09: Aguardando comando OK do Usuário no CorobDriver. Checando C:\wuser\corobdriver\formula.bak (1 segundo)...
+15/02/2026 10:02:10: Aguardando comando OK do Usuário no CorobDriver. Checando C:\wuser\corobdriver\formula.bak (1 segundo)...
+15/02/2026 10:02:11: Aguardando comando OK do Usuário no CorobDriver. Checando C:\wuser\corobdriver\formula.bak (1 segundo)...
+15/02/2026 10:02:12: Aguardando comando OK do Usuário no CorobDriver. Checando C:\wuser\corobdriver\formula.bak (1 segundo)...
+15/02/2026 10:02:13: Aguardando comando OK do Usuário no CorobDriver. Checando C:\wuser\corobdriver\formula.bak (1 segundo)...
+15/02/2026 10:02:14: Aguardando comando OK do Usuário no CorobDriver. Checando C:\wuser\corobdriver\formula.bak (1 segundo)...
+15/02/2026 10:02:15: Aguardando comando OK do Usuário no CorobDriver. Checando C:\wuser\corobdriver\formula.bak (1 segundo)...
+15/02/2026 10:02:16: Aguardando comando OK do Usuário no CorobDriver. Checando C:\wuser\corobdriver\formula.bak (1 segundo)...
+15/02/2026 10:02:17: Aguardando comando OK do Usuário no CorobDriver. Checando C:\wuser\corobdriver\formula.bak (1 segundo)...
+15/02/2026 10:02:18: Aguardando comando OK do Usuário no CorobDriver. Checando C:\wuser\corobdriver\formula.bak (1 segundo)...
+15/02/2026 10:02:19: Aguardando comando OK do Usuário no CorobDriver. Checando C:\wuser\corobdriver\formula.bak (1 segundo)...
+15/02/2026 10:02:20: Aguardando comando OK do Usuário no CorobDriver. Checando C:\wuser\corobdriver\formula.bak (1 segundo)...
+15/02/2026 10:02:21: Aguardando comando OK do Usuário no CorobDriver. Checando C:\wuser\corobdriver\formula.bak (1 segundo)...
+15/02/2026 10:02:22: Aguardando comando OK do Usuário no CorobDriver. Checando C:\wuser\corobdriver\formula.bak (1 segundo)...
+15/02/2026 10:02:23: Aguardando comando OK do Usuário no CorobDriver. Checando C:\wuser\corobdriver\formula.bak (1 segundo)...
+15/02/2026 10:02:24: Aguardando comando OK do Usuário no CorobDriver. Checando C:\wuser\corobdriver\formula.bak (1 segundo)...
+15/02/2026 10:02:25: Aguardando comando OK do Usuário no CorobDriver. Checando C:\wuser\corobdriver\formula.bak (1 segundo)...
+15/02/2026 10:02:26: Aguardando comando OK do Usuário no CorobDriver. Checando C:\wuser\corobdriver\formula.bak (1 segundo)...
+15/02/2026 10:02:27: Aguardando comando OK do Usuário no CorobDriver. Checando C:\wuser\corobdriver\formula.bak (1 segundo)...
+15/02/2026 10:02:28: Aguardando comando OK do Usuário no CorobDriver. Checando C:\wuser\corobdriver\formula.bak (1 segundo)...
+15/02/2026 10:02:29: Aguardando comando OK do Usuário no CorobDriver. Checando C:\wuser\corobdriver\formula.bak (1 segundo)...
+15/02/2026 10:02:29: Minimiza CorobDriver
+15/02/2026 12:00:35: função internetconectada variavel lSite_InternetConectada=True
+15/02/2026 12:00:35: HttpGetFunc http://www.shotcolor.com.br/GetAtzVersion.php?exeVer=ozs8PTM/&dadoCli=NDg7OD0+Ozg5ozs9QkQ=&modCli=dWd2eGo=
+15/02/2026 12:00:35: HttpGetStrings
+15/02/2026 12:00:35: Erro:001 - teste ok
+
+15/02/2026 12:00:35: sRetornoHttp Erro:001 - teste ok
+
+15/02/2026 12:00:35: HttpGetStrings
+15/02/2026 12:00:35: <!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <title>Shotcolor</title>
+  <base href="/" />
+
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <link rel="icon" type="image/x-icon" href="favicon.ico" />
+  <link href="https://fonts.googleapis.com/css?family=Roboto:300,400,500&display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/icon?family=Material+Icons" rel="stylesheet">
+<link rel="stylesheet" href="styles.d3ef18498514bff582eb.css"></head>
+<body>
+  <app-root></app-root>
+<script src="runtime-es2015.00a1d898fe9540cdfc2a.js" type="module"></script><script src="runtime-es5.00a1d898fe9540cdfc2a.js" nomodule defer></script><script src="polyfills-es5.196c0fa068e76d1cc044.js" nomodule defer></script><script src="polyfills-es2015.7d48e6b26d37d7ca52a8.js" type="module"></script><script src="main-es2015.858e06d58722e635546e.js" type="module"></script><script src="main-es5.858e06d58722e635546e.js" nomodule defer></script></body>
+</html>
+
+15/02/2026 12:00:35: Nova tentativa de registro de conexão <!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <title>Shotcolor</title>
+  <base href="/" />
+
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <link rel="icon" type="image/x-icon" href="favicon.ico" />
+  <link href="https://fonts.googleapis.com/css?family=Roboto:300,400,500&display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/icon?family=Material+Icons" rel="stylesheet">
+<link rel="stylesheet" href="styles.d3ef18498514bff582eb.css"></head>
+<body>
+  <app-root></app-root>
+<script src="runtime-es2015.00a1d898fe9540cdfc2a.js" type="module"></script><script src="runtime-es5.00a1d898fe9540cdfc2a.js" nomodule defer></script><script src="polyfills-es5.196c0fa068e76d1cc044.js" nomodule defer></script><script src="polyfills-es2015.7d48e6b26d37d7ca52a8.js" type="module"></script><script src="main-es2015.858e06d58722e635546e.js" type="module"></script><script src="main-es5.858e06d58722e635546e.js" nomodule defer></script></body>
+</html>
+
+15/02/2026 14:20:56: Finalizando a máquina.

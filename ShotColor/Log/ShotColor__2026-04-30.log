@@ -1,0 +1,173 @@
+
+
+*******************************************************
+30/04/2026 08:05:21: função internetconectada variavel lSite_InternetConectada=True
+30/04/2026 08:05:21: HttpGetFunc http://www.shotcolor.com.br/GetAtzVersion.php?exeVer=ozs8PTM/&dadoCli=NDg7OD0+Ozg5ozs9QkQ=&modCli=dWd2eGo=
+30/04/2026 08:05:21: HttpGetStrings
+30/04/2026 08:05:22: Erro:001 - teste ok
+
+30/04/2026 08:05:22: sRetornoHttp Erro:001 - teste ok
+
+30/04/2026 08:05:22: ReadyState=1 READYSTATE_INTERACTIVE3
+30/04/2026 08:05:23: ReadyState=1 READYSTATE_INTERACTIVE3
+30/04/2026 08:05:25: 
+<BODY>Object reference not set to an instance of an object.</BODY>
+30/04/2026 08:05:25: função TestaAutenticacaoNoSite teste upload variavel lSite_InternetConectada=False
+30/04/2026 08:05:28: ValidaCNPJ
+30/04/2026 08:05:28: MID
+30/04/2026 08:05:28: VerificaNecessidadeAtualiacao
+30/04/2026 08:05:51: CANS.DBF do AC10000 copiado 14
+30/04/2026 08:05:51: CANS.NTX do AC10000 copiado 14
+30/04/2026 08:05:51: CANS_NOM.NTX do AC10000 copiado 14
+30/04/2026 08:06:53: Finalizando a máquina.
+
+
+*******************************************************
+30/04/2026 08:07:03: função internetconectada variavel lSite_InternetConectada=True
+30/04/2026 08:07:03: HttpGetFunc http://www.shotcolor.com.br/GetAtzVersion.php?exeVer=ozs8PTM/&dadoCli=NDg7OD0+Ozg5ozs9QkQ=&modCli=dWd2eGo=
+30/04/2026 08:07:03: HttpGetStrings
+30/04/2026 08:07:03: Erro:001 - teste ok
+
+30/04/2026 08:07:03: sRetornoHttp Erro:001 - teste ok
+
+30/04/2026 08:07:03: ReadyState=1 READYSTATE_INTERACTIVE3
+30/04/2026 08:07:04: ReadyState=1 READYSTATE_INTERACTIVE3
+30/04/2026 08:07:05: ReadyState=1 READYSTATE_INTERACTIVE3
+30/04/2026 08:07:06: 
+<BODY>Object reference not set to an instance of an object.</BODY>
+30/04/2026 08:07:06: função TestaAutenticacaoNoSite teste upload variavel lSite_InternetConectada=False
+30/04/2026 08:07:07: ValidaCNPJ
+30/04/2026 08:07:07: MID
+30/04/2026 08:07:07: VerificaNecessidadeAtualiacao
+30/04/2026 08:07:15: CANS.DBF do AC10000 copiado 14
+30/04/2026 08:07:15: CANS.NTX do AC10000 copiado 14
+30/04/2026 08:07:15: CANS_NOM.NTX do AC10000 copiado 14
+30/04/2026 09:03:40: CANS.DBF do AC10000 copiado 14
+30/04/2026 09:03:40: CANS.NTX do AC10000 copiado 14
+30/04/2026 09:03:40: CANS_NOM.NTX do AC10000 copiado 14
+30/04/2026 12:03:40: função internetconectada variavel lSite_InternetConectada=True
+30/04/2026 12:03:40: HttpGetFunc http://www.shotcolor.com.br/GetAtzVersion.php?exeVer=ozs8PTM/&dadoCli=NDg7OD0+Ozg5ozs9QkQ=&modCli=dWd2eGo=
+30/04/2026 12:03:40: HttpGetStrings
+30/04/2026 12:03:40: Erro:001 - teste ok
+
+30/04/2026 12:03:40: sRetornoHttp Erro:001 - teste ok
+
+30/04/2026 12:03:40: HttpGetStrings
+30/04/2026 12:03:40: <!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <title>Shotcolor</title>
+  <base href="/" />
+
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <link rel="icon" type="image/x-icon" href="favicon.ico" />
+  <link href="https://fonts.googleapis.com/css?family=Roboto:300,400,500&display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/icon?family=Material+Icons" rel="stylesheet">
+<link rel="stylesheet" href="styles.d3ef18498514bff582eb.css"></head>
+<body>
+  <app-root></app-root>
+<script src="runtime-es2015.00a1d898fe9540cdfc2a.js" type="module"></script><script src="runtime-es5.00a1d898fe9540cdfc2a.js" nomodule defer></script><script src="polyfills-es5.196c0fa068e76d1cc044.js" nomodule defer></script><script src="polyfills-es2015.7d48e6b26d37d7ca52a8.js" type="module"></script><script src="main-es2015.858e06d58722e635546e.js" type="module"></script><script src="main-es5.858e06d58722e635546e.js" nomodule defer></script></body>
+</html>
+
+30/04/2026 12:03:40: Nova tentativa de registro de conexão <!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <title>Shotcolor</title>
+  <base href="/" />
+
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <link rel="icon" type="image/x-icon" href="favicon.ico" />
+  <link href="https://fonts.googleapis.com/css?family=Roboto:300,400,500&display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/icon?family=Material+Icons" rel="stylesheet">
+<link rel="stylesheet" href="styles.d3ef18498514bff582eb.css"></head>
+<body>
+  <app-root></app-root>
+<script src="runtime-es2015.00a1d898fe9540cdfc2a.js" type="module"></script><script src="runtime-es5.00a1d898fe9540cdfc2a.js" nomodule defer></script><script src="polyfills-es5.196c0fa068e76d1cc044.js" nomodule defer></script><script src="polyfills-es2015.7d48e6b26d37d7ca52a8.js" type="module"></script><script src="main-es2015.858e06d58722e635546e.js" type="module"></script><script src="main-es5.858e06d58722e635546e.js" nomodule defer></script></body>
+</html>
+
+30/04/2026 15:03:40: função internetconectada variavel lSite_InternetConectada=True
+30/04/2026 15:03:40: HttpGetFunc http://www.shotcolor.com.br/GetAtzVersion.php?exeVer=ozs8PTM/&dadoCli=NDg7OD0+Ozg5ozs9QkQ=&modCli=dWd2eGo=
+30/04/2026 15:03:40: HttpGetStrings
+30/04/2026 15:03:40: Erro:001 - teste ok
+
+30/04/2026 15:03:40: sRetornoHttp Erro:001 - teste ok
+
+30/04/2026 15:03:40: HttpGetStrings
+30/04/2026 15:03:40: <!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <title>Shotcolor</title>
+  <base href="/" />
+
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <link rel="icon" type="image/x-icon" href="favicon.ico" />
+  <link href="https://fonts.googleapis.com/css?family=Roboto:300,400,500&display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/icon?family=Material+Icons" rel="stylesheet">
+<link rel="stylesheet" href="styles.d3ef18498514bff582eb.css"></head>
+<body>
+  <app-root></app-root>
+<script src="runtime-es2015.00a1d898fe9540cdfc2a.js" type="module"></script><script src="runtime-es5.00a1d898fe9540cdfc2a.js" nomodule defer></script><script src="polyfills-es5.196c0fa068e76d1cc044.js" nomodule defer></script><script src="polyfills-es2015.7d48e6b26d37d7ca52a8.js" type="module"></script><script src="main-es2015.858e06d58722e635546e.js" type="module"></script><script src="main-es5.858e06d58722e635546e.js" nomodule defer></script></body>
+</html>
+
+30/04/2026 15:03:40: Nova tentativa de registro de conexão <!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <title>Shotcolor</title>
+  <base href="/" />
+
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <link rel="icon" type="image/x-icon" href="favicon.ico" />
+  <link href="https://fonts.googleapis.com/css?family=Roboto:300,400,500&display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/icon?family=Material+Icons" rel="stylesheet">
+<link rel="stylesheet" href="styles.d3ef18498514bff582eb.css"></head>
+<body>
+  <app-root></app-root>
+<script src="runtime-es2015.00a1d898fe9540cdfc2a.js" type="module"></script><script src="runtime-es5.00a1d898fe9540cdfc2a.js" nomodule defer></script><script src="polyfills-es5.196c0fa068e76d1cc044.js" nomodule defer></script><script src="polyfills-es2015.7d48e6b26d37d7ca52a8.js" type="module"></script><script src="main-es2015.858e06d58722e635546e.js" type="module"></script><script src="main-es5.858e06d58722e635546e.js" nomodule defer></script></body>
+</html>
+
+30/04/2026 18:03:40: função internetconectada variavel lSite_InternetConectada=True
+30/04/2026 18:03:40: HttpGetFunc http://www.shotcolor.com.br/GetAtzVersion.php?exeVer=ozs8PTM/&dadoCli=NDg7OD0+Ozg5ozs9QkQ=&modCli=dWd2eGo=
+30/04/2026 18:03:40: HttpGetStrings
+30/04/2026 18:03:40: Erro:001 - teste ok
+
+30/04/2026 18:03:40: sRetornoHttp Erro:001 - teste ok
+
+30/04/2026 18:03:40: HttpGetStrings
+30/04/2026 18:03:40: <!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <title>Shotcolor</title>
+  <base href="/" />
+
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <link rel="icon" type="image/x-icon" href="favicon.ico" />
+  <link href="https://fonts.googleapis.com/css?family=Roboto:300,400,500&display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/icon?family=Material+Icons" rel="stylesheet">
+<link rel="stylesheet" href="styles.d3ef18498514bff582eb.css"></head>
+<body>
+  <app-root></app-root>
+<script src="runtime-es2015.00a1d898fe9540cdfc2a.js" type="module"></script><script src="runtime-es5.00a1d898fe9540cdfc2a.js" nomodule defer></script><script src="polyfills-es5.196c0fa068e76d1cc044.js" nomodule defer></script><script src="polyfills-es2015.7d48e6b26d37d7ca52a8.js" type="module"></script><script src="main-es2015.858e06d58722e635546e.js" type="module"></script><script src="main-es5.858e06d58722e635546e.js" nomodule defer></script></body>
+</html>
+
+30/04/2026 18:03:40: Nova tentativa de registro de conexão <!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <title>Shotcolor</title>
+  <base href="/" />
+
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <link rel="icon" type="image/x-icon" href="favicon.ico" />
+  <link href="https://fonts.googleapis.com/css?family=Roboto:300,400,500&display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/icon?family=Material+Icons" rel="stylesheet">
+<link rel="stylesheet" href="styles.d3ef18498514bff582eb.css"></head>
+<body>
+  <app-root></app-root>
+<script src="runtime-es2015.00a1d898fe9540cdfc2a.js" type="module"></script><script src="runtime-es5.00a1d898fe9540cdfc2a.js" nomodule defer></script><script src="polyfills-es5.196c0fa068e76d1cc044.js" nomodule defer></script><script src="polyfills-es2015.7d48e6b26d37d7ca52a8.js" type="module"></script><script src="main-es2015.858e06d58722e635546e.js" type="module"></script><script src="main-es5.858e06d58722e635546e.js" nomodule defer></script></body>
+</html>
+

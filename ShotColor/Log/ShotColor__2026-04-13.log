@@ -1,0 +1,85 @@
+
+
+*******************************************************
+13/04/2026 08:43:17: função internetconectada variavel lSite_InternetConectada=True
+13/04/2026 08:43:17: HttpGetFunc http://www.shotcolor.com.br/GetAtzVersion.php?exeVer=ozs8PTM/&dadoCli=NDg7OD0+Ozg5ozs9QkQ=&modCli=dWd2eGo=
+13/04/2026 08:43:17: HttpGetStrings
+13/04/2026 08:43:18: Erro:001 - teste ok
+
+13/04/2026 08:43:18: sRetornoHttp Erro:001 - teste ok
+
+13/04/2026 08:43:18: ReadyState=1 READYSTATE_INTERACTIVE3
+13/04/2026 08:43:19: ReadyState=1 READYSTATE_INTERACTIVE3
+13/04/2026 08:43:20: 
+<BODY>Object reference not set to an instance of an object.</BODY>
+13/04/2026 08:43:20: função TestaAutenticacaoNoSite teste upload variavel lSite_InternetConectada=False
+13/04/2026 08:43:20: ValidaCNPJ
+13/04/2026 08:43:20: MID
+13/04/2026 08:43:20: VerificaNecessidadeAtualiacao
+13/04/2026 08:44:53: CANS.DBF do AC10000 copiado 14
+13/04/2026 08:44:53: CANS.NTX do AC10000 copiado 14
+13/04/2026 08:44:53: CANS_NOM.NTX do AC10000 copiado 14
+13/04/2026 11:46:08: função internetconectada variavel lSite_InternetConectada=True
+13/04/2026 11:46:08: HttpGetFunc http://www.shotcolor.com.br/GetAtzVersion.php?exeVer=ozs8PTM/&dadoCli=NDg7OD0+Ozg5ozs9QkQ=&modCli=dWd2eGo=
+13/04/2026 11:46:08: HttpGetStrings
+13/04/2026 11:46:09: Erro:001 - teste ok
+
+13/04/2026 11:46:09: sRetornoHttp Erro:001 - teste ok
+
+13/04/2026 11:46:09: HttpGetStrings
+13/04/2026 11:46:09: <!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <title>Shotcolor</title>
+  <base href="/" />
+
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <link rel="icon" type="image/x-icon" href="favicon.ico" />
+  <link href="https://fonts.googleapis.com/css?family=Roboto:300,400,500&display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/icon?family=Material+Icons" rel="stylesheet">
+<link rel="stylesheet" href="styles.d3ef18498514bff582eb.css"></head>
+<body>
+  <app-root></app-root>
+<script src="runtime-es2015.00a1d898fe9540cdfc2a.js" type="module"></script><script src="runtime-es5.00a1d898fe9540cdfc2a.js" nomodule defer></script><script src="polyfills-es5.196c0fa068e76d1cc044.js" nomodule defer></script><script src="polyfills-es2015.7d48e6b26d37d7ca52a8.js" type="module"></script><script src="main-es2015.858e06d58722e635546e.js" type="module"></script><script src="main-es5.858e06d58722e635546e.js" nomodule defer></script></body>
+</html>
+
+13/04/2026 11:46:09: Nova tentativa de registro de conexão <!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <title>Shotcolor</title>
+  <base href="/" />
+
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <link rel="icon" type="image/x-icon" href="favicon.ico" />
+  <link href="https://fonts.googleapis.com/css?family=Roboto:300,400,500&display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/icon?family=Material+Icons" rel="stylesheet">
+<link rel="stylesheet" href="styles.d3ef18498514bff582eb.css"></head>
+<body>
+  <app-root></app-root>
+<script src="runtime-es2015.00a1d898fe9540cdfc2a.js" type="module"></script><script src="runtime-es5.00a1d898fe9540cdfc2a.js" nomodule defer></script><script src="polyfills-es5.196c0fa068e76d1cc044.js" nomodule defer></script><script src="polyfills-es2015.7d48e6b26d37d7ca52a8.js" type="module"></script><script src="main-es2015.858e06d58722e635546e.js" type="module"></script><script src="main-es5.858e06d58722e635546e.js" nomodule defer></script></body>
+</html>
+
+
+
+*******************************************************
+13/04/2026 13:58:00: função internetconectada variavel lSite_InternetConectada=True
+13/04/2026 13:58:00: HttpGetFunc http://www.shotcolor.com.br/GetAtzVersion.php?exeVer=ozs8PTM/&dadoCli=NDg7OD0+Ozg5ozs9QkQ=&modCli=dWd2eGo=
+13/04/2026 13:58:00: HttpGetStrings
+13/04/2026 13:58:01: Erro:001 - teste ok
+
+13/04/2026 13:58:01: sRetornoHttp Erro:001 - teste ok
+
+13/04/2026 13:58:01: ReadyState=1 READYSTATE_INTERACTIVE3
+13/04/2026 13:58:02: ReadyState=1 READYSTATE_INTERACTIVE3
+13/04/2026 13:58:03: 
+<BODY>Object reference not set to an instance of an object.</BODY>
+13/04/2026 13:58:03: função TestaAutenticacaoNoSite teste upload variavel lSite_InternetConectada=False
+13/04/2026 13:58:04: ValidaCNPJ
+13/04/2026 13:58:04: MID
+13/04/2026 13:58:04: VerificaNecessidadeAtualiacao
+13/04/2026 13:58:38: CANS.DBF do AC10000 copiado 14
+13/04/2026 13:58:38: CANS.NTX do AC10000 copiado 14
+13/04/2026 13:58:38: CANS_NOM.NTX do AC10000 copiado 14
+13/04/2026 19:56:09: Finalizando a máquina.

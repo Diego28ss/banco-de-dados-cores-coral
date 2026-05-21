@@ -1,0 +1,23 @@
+
+
+*******************************************************
+30/03/2026 08:06:08: função internetconectada variavel lSite_InternetConectada=True
+
+
+*******************************************************
+30/03/2026 08:06:08: função internetconectada variavel lSite_InternetConectada=True
+30/03/2026 08:06:08: HttpGetFunc http://www.shotcolor.com.br/GetAtzVersion.php?exeVer=ozs8PTM/&dadoCli=NDg7OD0+Ozg5ozs9QkQ=&modCli=dWd2eGo=
+30/03/2026 08:06:08: HttpGetStrings
+30/03/2026 08:06:08: Erro:001 - teste ok
+
+30/03/2026 08:06:08: sRetornoHttp Erro:001 - teste ok
+
+30/03/2026 08:06:09: ReadyState=1 READYSTATE_INTERACTIVE3
+30/03/2026 08:06:10: ReadyState=1 READYSTATE_INTERACTIVE3
+30/03/2026 08:06:11: 
+<BODY>Object reference not set to an instance of an object.</BODY>
+30/03/2026 08:06:11: função TestaAutenticacaoNoSite teste upload variavel lSite_InternetConectada=False
+30/03/2026 08:06:11: ValidaCNPJ
+30/03/2026 08:06:11: MID
+30/03/2026 08:06:11: VerificaNecessidadeAtualiacao
+30/03/2026 19:55:46: Finalizando a máquina.

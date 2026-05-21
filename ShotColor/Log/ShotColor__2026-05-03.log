@@ -1,0 +1,108 @@
+
+
+*******************************************************
+03/05/2026 08:24:03: função internetconectada variavel lSite_InternetConectada=True
+03/05/2026 08:24:03: HttpGetFunc http://www.shotcolor.com.br/GetAtzVersion.php?exeVer=ozs8PTM/&dadoCli=NDg7OD0+Ozg5ozs9QkQ=&modCli=dWd2eGo=
+03/05/2026 08:24:03: HttpGetStrings
+03/05/2026 08:24:03: Erro:001 - teste ok
+
+03/05/2026 08:24:03: sRetornoHttp Erro:001 - teste ok
+
+03/05/2026 08:24:04: ReadyState=1 READYSTATE_INTERACTIVE3
+03/05/2026 08:24:05: ReadyState=1 READYSTATE_INTERACTIVE3
+03/05/2026 08:24:15: 
+<BODY>Object reference not set to an instance of an object.</BODY>
+03/05/2026 08:24:15: função TestaAutenticacaoNoSite teste upload variavel lSite_InternetConectada=False
+03/05/2026 08:24:21: ValidaCNPJ
+03/05/2026 08:24:21: MID
+03/05/2026 08:24:21: VerificaNecessidadeAtualiacao
+03/05/2026 08:25:19: CANS.DBF do AC10000 copiado 14
+03/05/2026 08:25:19: CANS.NTX do AC10000 copiado 14
+03/05/2026 08:25:19: CANS_NOM.NTX do AC10000 copiado 14
+03/05/2026 08:33:48: Dosagem solicitada: 6005
+03/05/2026 08:33:48: Dosando máquina automática...
+03/05/2026 08:33:48: Verificando quantidade de corantes...
+03/05/2026 08:33:48: Carregando parâmetros da plataforma e string da fórmula...
+03/05/2026 08:33:48: Ajustando altura da plataforma para a colocação da embalagem...
+03/05/2026 08:33:48: SetTableHeight: 100
+03/05/2026 08:33:48: Aguardando confirmação da dosagem...
+03/05/2026 08:33:49: Pedido da dosagem confirmada!
+03/05/2026 08:33:56: Dosagem válida: 6005
+03/05/2026 08:33:56: Ajustando altura da plataforma para a dosagem...
+03/05/2026 08:33:56: SetTableHeight: 50
+03/05/2026 08:33:56: Verificando a presença da embalagem...
+03/05/2026 08:33:56: GetStatus.
+03/05/2026 08:33:56: StatusCanPresent.
+03/05/2026 08:33:56: Executando comando de dosagem...
+03/05/2026 08:33:56: 4000
+03/05/2026 08:33:56: 4000
+03/05/2026 08:33:56: 4000
+03/05/2026 08:33:56: 4000
+03/05/2026 08:33:56: 4000
+03/05/2026 08:33:56: 4000
+03/05/2026 08:33:56: 4000
+03/05/2026 08:33:56: 4000
+03/05/2026 08:33:56: 4000
+03/05/2026 08:33:56: 4000
+03/05/2026 08:33:56: 4000
+03/05/2026 08:33:56: 4000
+03/05/2026 08:33:56: c:\shotcolor\formulacorob\formula.dat
+03/05/2026 08:33:56: 11,3.60
+03/05/2026 08:33:56: Localizada embalagem     1
+03/05/2026 08:33:56: Salvou fórmula em c:\shotcolor\formulacorob\formula.dat
+03/05/2026 08:33:56: Vai Executar CDSend.exe
+03/05/2026 08:33:57: CDSend.exe executado
+03/05/2026 08:33:57: Abre Confirmação
+03/05/2026 08:33:58: Aguardando comando OK do Usuário no CorobDriver. Checando C:\wuser\corobdriver\formula.bak (1 segundo)...
+03/05/2026 08:33:59: Aguardando comando OK do Usuário no CorobDriver. Checando C:\wuser\corobdriver\formula.bak (1 segundo)...
+03/05/2026 08:34:00: Aguardando comando OK do Usuário no CorobDriver. Checando C:\wuser\corobdriver\formula.bak (1 segundo)...
+03/05/2026 08:34:01: Aguardando comando OK do Usuário no CorobDriver. Checando C:\wuser\corobdriver\formula.bak (1 segundo)...
+03/05/2026 08:34:02: Aguardando comando OK do Usuário no CorobDriver. Checando C:\wuser\corobdriver\formula.bak (1 segundo)...
+03/05/2026 08:34:03: Aguardando comando OK do Usuário no CorobDriver. Checando C:\wuser\corobdriver\formula.bak (1 segundo)...
+03/05/2026 08:34:04: Aguardando comando OK do Usuário no CorobDriver. Checando C:\wuser\corobdriver\formula.bak (1 segundo)...
+03/05/2026 08:34:04: Minimiza CorobDriver
+03/05/2026 08:34:04: Exception principal:Errodosagem=-1
+03/05/2026 08:34:04: Exception principal:bloco do erro Dif=60 Errodosagem=-1
+03/05/2026 08:34:04: Dosagem interrompidaMotivo:CorobDriver.exe não está em execução oudosagem sem resposta ouoperação cancelada pelo usuário
+03/05/2026 11:32:30: função internetconectada variavel lSite_InternetConectada=True
+03/05/2026 11:32:30: HttpGetFunc http://www.shotcolor.com.br/GetAtzVersion.php?exeVer=ozs8PTM/&dadoCli=NDg7OD0+Ozg5ozs9QkQ=&modCli=dWd2eGo=
+03/05/2026 11:32:30: HttpGetStrings
+03/05/2026 11:32:30: Erro:001 - teste ok
+
+03/05/2026 11:32:30: sRetornoHttp Erro:001 - teste ok
+
+03/05/2026 11:32:30: HttpGetStrings
+03/05/2026 11:32:30: <!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <title>Shotcolor</title>
+  <base href="/" />
+
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <link rel="icon" type="image/x-icon" href="favicon.ico" />
+  <link href="https://fonts.googleapis.com/css?family=Roboto:300,400,500&display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/icon?family=Material+Icons" rel="stylesheet">
+<link rel="stylesheet" href="styles.d3ef18498514bff582eb.css"></head>
+<body>
+  <app-root></app-root>
+<script src="runtime-es2015.00a1d898fe9540cdfc2a.js" type="module"></script><script src="runtime-es5.00a1d898fe9540cdfc2a.js" nomodule defer></script><script src="polyfills-es5.196c0fa068e76d1cc044.js" nomodule defer></script><script src="polyfills-es2015.7d48e6b26d37d7ca52a8.js" type="module"></script><script src="main-es2015.858e06d58722e635546e.js" type="module"></script><script src="main-es5.858e06d58722e635546e.js" nomodule defer></script></body>
+</html>
+
+03/05/2026 11:32:30: Nova tentativa de registro de conexão <!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <title>Shotcolor</title>
+  <base href="/" />
+
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <link rel="icon" type="image/x-icon" href="favicon.ico" />
+  <link href="https://fonts.googleapis.com/css?family=Roboto:300,400,500&display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/icon?family=Material+Icons" rel="stylesheet">
+<link rel="stylesheet" href="styles.d3ef18498514bff582eb.css"></head>
+<body>
+  <app-root></app-root>
+<script src="runtime-es2015.00a1d898fe9540cdfc2a.js" type="module"></script><script src="runtime-es5.00a1d898fe9540cdfc2a.js" nomodule defer></script><script src="polyfills-es5.196c0fa068e76d1cc044.js" nomodule defer></script><script src="polyfills-es2015.7d48e6b26d37d7ca52a8.js" type="module"></script><script src="main-es2015.858e06d58722e635546e.js" type="module"></script><script src="main-es5.858e06d58722e635546e.js" nomodule defer></script></body>
+</html>
+

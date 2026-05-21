@@ -1,0 +1,270 @@
+
+
+*******************************************************
+02/04/2026 08:03:51: função internetconectada variavel lSite_InternetConectada=True
+02/04/2026 08:03:51: HttpGetFunc http://www.shotcolor.com.br/GetAtzVersion.php?exeVer=ozs8PTM/&dadoCli=NDg7OD0+Ozg5ozs9QkQ=&modCli=dWd2eGo=
+02/04/2026 08:03:51: HttpGetStrings
+02/04/2026 08:03:51: Erro:001 - teste ok
+
+02/04/2026 08:03:51: sRetornoHttp Erro:001 - teste ok
+
+02/04/2026 08:03:52: ReadyState=1 READYSTATE_INTERACTIVE3
+02/04/2026 08:03:53: ReadyState=1 READYSTATE_INTERACTIVE3
+02/04/2026 08:03:54: ReadyState=1 READYSTATE_INTERACTIVE3
+02/04/2026 08:03:55: 
+<BODY>Object reference not set to an instance of an object.</BODY>
+02/04/2026 08:03:55: função TestaAutenticacaoNoSite teste upload variavel lSite_InternetConectada=False
+02/04/2026 08:03:55: ValidaCNPJ
+02/04/2026 08:03:55: MID
+02/04/2026 08:03:55: VerificaNecessidadeAtualiacao
+02/04/2026 08:04:04: CANS.DBF do AC10000 copiado 14
+02/04/2026 08:04:04: CANS.NTX do AC10000 copiado 14
+02/04/2026 08:04:04: CANS_NOM.NTX do AC10000 copiado 14
+02/04/2026 11:04:08: função internetconectada variavel lSite_InternetConectada=True
+02/04/2026 11:04:08: HttpGetFunc http://www.shotcolor.com.br/GetAtzVersion.php?exeVer=ozs8PTM/&dadoCli=NDg7OD0+Ozg5ozs9QkQ=&modCli=dWd2eGo=
+02/04/2026 11:04:08: HttpGetStrings
+02/04/2026 11:04:08: Erro:001 - teste ok
+
+02/04/2026 11:04:08: sRetornoHttp Erro:001 - teste ok
+
+02/04/2026 11:04:08: HttpGetStrings
+02/04/2026 11:04:08: <!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <title>Shotcolor</title>
+  <base href="/" />
+
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <link rel="icon" type="image/x-icon" href="favicon.ico" />
+  <link href="https://fonts.googleapis.com/css?family=Roboto:300,400,500&display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/icon?family=Material+Icons" rel="stylesheet">
+<link rel="stylesheet" href="styles.d3ef18498514bff582eb.css"></head>
+<body>
+  <app-root></app-root>
+<script src="runtime-es2015.00a1d898fe9540cdfc2a.js" type="module"></script><script src="runtime-es5.00a1d898fe9540cdfc2a.js" nomodule defer></script><script src="polyfills-es5.196c0fa068e76d1cc044.js" nomodule defer></script><script src="polyfills-es2015.7d48e6b26d37d7ca52a8.js" type="module"></script><script src="main-es2015.858e06d58722e635546e.js" type="module"></script><script src="main-es5.858e06d58722e635546e.js" nomodule defer></script></body>
+</html>
+
+02/04/2026 11:04:08: Nova tentativa de registro de conexão <!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <title>Shotcolor</title>
+  <base href="/" />
+
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <link rel="icon" type="image/x-icon" href="favicon.ico" />
+  <link href="https://fonts.googleapis.com/css?family=Roboto:300,400,500&display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/icon?family=Material+Icons" rel="stylesheet">
+<link rel="stylesheet" href="styles.d3ef18498514bff582eb.css"></head>
+<body>
+  <app-root></app-root>
+<script src="runtime-es2015.00a1d898fe9540cdfc2a.js" type="module"></script><script src="runtime-es5.00a1d898fe9540cdfc2a.js" nomodule defer></script><script src="polyfills-es5.196c0fa068e76d1cc044.js" nomodule defer></script><script src="polyfills-es2015.7d48e6b26d37d7ca52a8.js" type="module"></script><script src="main-es2015.858e06d58722e635546e.js" type="module"></script><script src="main-es5.858e06d58722e635546e.js" nomodule defer></script></body>
+</html>
+
+02/04/2026 14:04:08: função internetconectada variavel lSite_InternetConectada=True
+02/04/2026 14:04:08: HttpGetFunc http://www.shotcolor.com.br/GetAtzVersion.php?exeVer=ozs8PTM/&dadoCli=NDg7OD0+Ozg5ozs9QkQ=&modCli=dWd2eGo=
+02/04/2026 14:04:08: HttpGetStrings
+02/04/2026 14:04:08: Erro:001 - teste ok
+
+02/04/2026 14:04:08: sRetornoHttp Erro:001 - teste ok
+
+02/04/2026 14:04:08: HttpGetStrings
+02/04/2026 14:04:08: <!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <title>Shotcolor</title>
+  <base href="/" />
+
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <link rel="icon" type="image/x-icon" href="favicon.ico" />
+  <link href="https://fonts.googleapis.com/css?family=Roboto:300,400,500&display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/icon?family=Material+Icons" rel="stylesheet">
+<link rel="stylesheet" href="styles.d3ef18498514bff582eb.css"></head>
+<body>
+  <app-root></app-root>
+<script src="runtime-es2015.00a1d898fe9540cdfc2a.js" type="module"></script><script src="runtime-es5.00a1d898fe9540cdfc2a.js" nomodule defer></script><script src="polyfills-es5.196c0fa068e76d1cc044.js" nomodule defer></script><script src="polyfills-es2015.7d48e6b26d37d7ca52a8.js" type="module"></script><script src="main-es2015.858e06d58722e635546e.js" type="module"></script><script src="main-es5.858e06d58722e635546e.js" nomodule defer></script></body>
+</html>
+
+02/04/2026 14:04:08: Nova tentativa de registro de conexão <!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <title>Shotcolor</title>
+  <base href="/" />
+
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <link rel="icon" type="image/x-icon" href="favicon.ico" />
+  <link href="https://fonts.googleapis.com/css?family=Roboto:300,400,500&display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/icon?family=Material+Icons" rel="stylesheet">
+<link rel="stylesheet" href="styles.d3ef18498514bff582eb.css"></head>
+<body>
+  <app-root></app-root>
+<script src="runtime-es2015.00a1d898fe9540cdfc2a.js" type="module"></script><script src="runtime-es5.00a1d898fe9540cdfc2a.js" nomodule defer></script><script src="polyfills-es5.196c0fa068e76d1cc044.js" nomodule defer></script><script src="polyfills-es2015.7d48e6b26d37d7ca52a8.js" type="module"></script><script src="main-es2015.858e06d58722e635546e.js" type="module"></script><script src="main-es5.858e06d58722e635546e.js" nomodule defer></script></body>
+</html>
+
+02/04/2026 15:16:25: Dosagem solicitada: 5943
+02/04/2026 15:16:25: Dosando máquina automática...
+02/04/2026 15:16:25: Verificando quantidade de corantes...
+02/04/2026 15:16:25: Carregando parâmetros da plataforma e string da fórmula...
+02/04/2026 15:16:25: Ajustando altura da plataforma para a colocação da embalagem...
+02/04/2026 15:16:25: SetTableHeight: 100
+02/04/2026 15:16:26: Aguardando confirmação da dosagem...
+02/04/2026 15:16:32: Pedido da dosagem confirmada!
+02/04/2026 15:16:47: Dosagem válida: 5943
+02/04/2026 15:16:47: Ajustando altura da plataforma para a dosagem...
+02/04/2026 15:16:47: SetTableHeight: 50
+02/04/2026 15:16:47: Verificando a presença da embalagem...
+02/04/2026 15:16:47: GetStatus.
+02/04/2026 15:16:47: StatusCanPresent.
+02/04/2026 15:16:47: Executando comando de dosagem...
+02/04/2026 15:16:47: 4000
+02/04/2026 15:16:47: 4000
+02/04/2026 15:16:47: 4000
+02/04/2026 15:16:47: 4000
+02/04/2026 15:16:47: 4000
+02/04/2026 15:16:47: 4000
+02/04/2026 15:16:47: 4000
+02/04/2026 15:16:47: 4000
+02/04/2026 15:16:47: 4000
+02/04/2026 15:16:47: 4000
+02/04/2026 15:16:47: 4000
+02/04/2026 15:16:47: 4000
+02/04/2026 15:16:47: c:\shotcolor\formulacorob\formula.dat
+02/04/2026 15:16:47: 9,92.00,6,66.90,8,21.30,3,14.00
+02/04/2026 15:16:47: Localizada embalagem     1
+02/04/2026 15:16:47: Salvou fórmula em c:\shotcolor\formulacorob\formula.dat
+02/04/2026 15:16:47: Vai Executar CDSend.exe
+02/04/2026 15:16:47: CDSend.exe executado
+02/04/2026 15:16:47: Abre Confirmação
+02/04/2026 15:16:48: Aguardando comando OK do Usuário no CorobDriver. Checando C:\wuser\corobdriver\formula.bak (1 segundo)...
+02/04/2026 15:16:49: Aguardando comando OK do Usuário no CorobDriver. Checando C:\wuser\corobdriver\formula.bak (1 segundo)...
+02/04/2026 15:16:50: Aguardando comando OK do Usuário no CorobDriver. Checando C:\wuser\corobdriver\formula.bak (1 segundo)...
+02/04/2026 15:16:51: Aguardando comando OK do Usuário no CorobDriver. Checando C:\wuser\corobdriver\formula.bak (1 segundo)...
+02/04/2026 15:16:52: Aguardando comando OK do Usuário no CorobDriver. Checando C:\wuser\corobdriver\formula.bak (1 segundo)...
+02/04/2026 15:16:53: Aguardando comando OK do Usuário no CorobDriver. Checando C:\wuser\corobdriver\formula.bak (1 segundo)...
+02/04/2026 15:16:54: Aguardando comando OK do Usuário no CorobDriver. Checando C:\wuser\corobdriver\formula.bak (1 segundo)...
+02/04/2026 15:16:55: Aguardando comando OK do Usuário no CorobDriver. Checando C:\wuser\corobdriver\formula.bak (1 segundo)...
+02/04/2026 15:16:56: Aguardando comando OK do Usuário no CorobDriver. Checando C:\wuser\corobdriver\formula.bak (1 segundo)...
+02/04/2026 15:16:57: Aguardando comando OK do Usuário no CorobDriver. Checando C:\wuser\corobdriver\formula.bak (1 segundo)...
+02/04/2026 15:16:58: Aguardando comando OK do Usuário no CorobDriver. Checando C:\wuser\corobdriver\formula.bak (1 segundo)...
+02/04/2026 15:16:59: Aguardando comando OK do Usuário no CorobDriver. Checando C:\wuser\corobdriver\formula.bak (1 segundo)...
+02/04/2026 15:17:00: Aguardando comando OK do Usuário no CorobDriver. Checando C:\wuser\corobdriver\formula.bak (1 segundo)...
+02/04/2026 15:17:01: Aguardando comando OK do Usuário no CorobDriver. Checando C:\wuser\corobdriver\formula.bak (1 segundo)...
+02/04/2026 15:17:02: Aguardando comando OK do Usuário no CorobDriver. Checando C:\wuser\corobdriver\formula.bak (1 segundo)...
+02/04/2026 15:17:03: Aguardando comando OK do Usuário no CorobDriver. Checando C:\wuser\corobdriver\formula.bak (1 segundo)...
+02/04/2026 15:17:04: Aguardando comando OK do Usuário no CorobDriver. Checando C:\wuser\corobdriver\formula.bak (1 segundo)...
+02/04/2026 15:17:05: Aguardando comando OK do Usuário no CorobDriver. Checando C:\wuser\corobdriver\formula.bak (1 segundo)...
+02/04/2026 15:17:06: Aguardando comando OK do Usuário no CorobDriver. Checando C:\wuser\corobdriver\formula.bak (1 segundo)...
+02/04/2026 15:17:07: Aguardando comando OK do Usuário no CorobDriver. Checando C:\wuser\corobdriver\formula.bak (1 segundo)...
+02/04/2026 15:17:08: Aguardando comando OK do Usuário no CorobDriver. Checando C:\wuser\corobdriver\formula.bak (1 segundo)...
+02/04/2026 15:17:09: Aguardando comando OK do Usuário no CorobDriver. Checando C:\wuser\corobdriver\formula.bak (1 segundo)...
+02/04/2026 15:17:10: Aguardando comando OK do Usuário no CorobDriver. Checando C:\wuser\corobdriver\formula.bak (1 segundo)...
+02/04/2026 15:17:11: Aguardando comando OK do Usuário no CorobDriver. Checando C:\wuser\corobdriver\formula.bak (1 segundo)...
+02/04/2026 15:17:12: Aguardando comando OK do Usuário no CorobDriver. Checando C:\wuser\corobdriver\formula.bak (1 segundo)...
+02/04/2026 15:17:13: Aguardando comando OK do Usuário no CorobDriver. Checando C:\wuser\corobdriver\formula.bak (1 segundo)...
+02/04/2026 15:17:14: Aguardando comando OK do Usuário no CorobDriver. Checando C:\wuser\corobdriver\formula.bak (1 segundo)...
+02/04/2026 15:17:15: Aguardando comando OK do Usuário no CorobDriver. Checando C:\wuser\corobdriver\formula.bak (1 segundo)...
+02/04/2026 15:17:16: Aguardando comando OK do Usuário no CorobDriver. Checando C:\wuser\corobdriver\formula.bak (1 segundo)...
+02/04/2026 15:17:17: Aguardando comando OK do Usuário no CorobDriver. Checando C:\wuser\corobdriver\formula.bak (1 segundo)...
+02/04/2026 15:17:17: Minimiza CorobDriver
+02/04/2026 15:17:17: Baixando estoque da base 746...
+02/04/2026 15:17:18: Baixando estoque dos corantes 9...
+02/04/2026 15:17:18: Baixando estoque dos corantes 6...
+02/04/2026 15:17:18: Baixando estoque dos corantes 8...
+02/04/2026 15:17:18: Baixando estoque dos corantes 12...
+02/04/2026 15:17:28: Baixando fila de dosagem...
+02/04/2026 16:36:36: SetTableHeight: 240
+02/04/2026 16:36:37: SetTableHeight: 0
+02/04/2026 16:36:37: GetStatus.
+02/04/2026 16:36:37: StatusCanPresent.
+02/04/2026 16:36:38: 4000
+02/04/2026 16:36:38: 4000
+02/04/2026 16:36:38: 4000
+02/04/2026 16:36:38: 4000
+02/04/2026 16:36:38: 4000
+02/04/2026 16:36:38: 4000
+02/04/2026 16:36:38: 4000
+02/04/2026 16:36:38: 4000
+02/04/2026 16:36:38: 4000
+02/04/2026 16:36:38: 4000
+02/04/2026 16:36:38: 4000
+02/04/2026 16:36:38: 4000
+02/04/2026 16:36:38: c:\shotcolor\formulacorob\formula.dat
+02/04/2026 16:36:38: 8,200.00
+02/04/2026 16:36:38: Localizada embalagem     1
+02/04/2026 16:36:38: Salvou fórmula em c:\shotcolor\formulacorob\formula.dat
+02/04/2026 16:36:38: Vai Executar CDSend.exe
+02/04/2026 16:36:38: CDSend.exe executado
+02/04/2026 16:36:38: Abre Confirmação
+02/04/2026 16:36:39: Aguardando comando OK do Usuário no CorobDriver. Checando C:\wuser\corobdriver\formula.bak (1 segundo)...
+02/04/2026 16:36:40: Aguardando comando OK do Usuário no CorobDriver. Checando C:\wuser\corobdriver\formula.bak (1 segundo)...
+02/04/2026 16:36:41: Aguardando comando OK do Usuário no CorobDriver. Checando C:\wuser\corobdriver\formula.bak (1 segundo)...
+02/04/2026 16:36:42: Aguardando comando OK do Usuário no CorobDriver. Checando C:\wuser\corobdriver\formula.bak (1 segundo)...
+02/04/2026 16:36:43: Aguardando comando OK do Usuário no CorobDriver. Checando C:\wuser\corobdriver\formula.bak (1 segundo)...
+02/04/2026 16:36:44: Aguardando comando OK do Usuário no CorobDriver. Checando C:\wuser\corobdriver\formula.bak (1 segundo)...
+02/04/2026 16:36:45: Aguardando comando OK do Usuário no CorobDriver. Checando C:\wuser\corobdriver\formula.bak (1 segundo)...
+02/04/2026 16:36:46: Aguardando comando OK do Usuário no CorobDriver. Checando C:\wuser\corobdriver\formula.bak (1 segundo)...
+02/04/2026 16:36:47: Aguardando comando OK do Usuário no CorobDriver. Checando C:\wuser\corobdriver\formula.bak (1 segundo)...
+02/04/2026 16:36:48: Aguardando comando OK do Usuário no CorobDriver. Checando C:\wuser\corobdriver\formula.bak (1 segundo)...
+02/04/2026 16:36:49: Aguardando comando OK do Usuário no CorobDriver. Checando C:\wuser\corobdriver\formula.bak (1 segundo)...
+02/04/2026 16:36:50: Aguardando comando OK do Usuário no CorobDriver. Checando C:\wuser\corobdriver\formula.bak (1 segundo)...
+02/04/2026 16:36:51: Aguardando comando OK do Usuário no CorobDriver. Checando C:\wuser\corobdriver\formula.bak (1 segundo)...
+02/04/2026 16:36:52: Aguardando comando OK do Usuário no CorobDriver. Checando C:\wuser\corobdriver\formula.bak (1 segundo)...
+02/04/2026 16:36:53: Aguardando comando OK do Usuário no CorobDriver. Checando C:\wuser\corobdriver\formula.bak (1 segundo)...
+02/04/2026 16:36:54: Aguardando comando OK do Usuário no CorobDriver. Checando C:\wuser\corobdriver\formula.bak (1 segundo)...
+02/04/2026 16:36:55: Aguardando comando OK do Usuário no CorobDriver. Checando C:\wuser\corobdriver\formula.bak (1 segundo)...
+02/04/2026 16:36:56: Aguardando comando OK do Usuário no CorobDriver. Checando C:\wuser\corobdriver\formula.bak (1 segundo)...
+02/04/2026 16:36:57: Aguardando comando OK do Usuário no CorobDriver. Checando C:\wuser\corobdriver\formula.bak (1 segundo)...
+02/04/2026 16:36:58: Aguardando comando OK do Usuário no CorobDriver. Checando C:\wuser\corobdriver\formula.bak (1 segundo)...
+02/04/2026 16:36:59: Aguardando comando OK do Usuário no CorobDriver. Checando C:\wuser\corobdriver\formula.bak (1 segundo)...
+02/04/2026 16:37:00: Aguardando comando OK do Usuário no CorobDriver. Checando C:\wuser\corobdriver\formula.bak (1 segundo)...
+02/04/2026 16:37:01: Aguardando comando OK do Usuário no CorobDriver. Checando C:\wuser\corobdriver\formula.bak (1 segundo)...
+02/04/2026 16:37:02: Aguardando comando OK do Usuário no CorobDriver. Checando C:\wuser\corobdriver\formula.bak (1 segundo)...
+02/04/2026 16:37:03: Aguardando comando OK do Usuário no CorobDriver. Checando C:\wuser\corobdriver\formula.bak (1 segundo)...
+02/04/2026 16:37:04: Aguardando comando OK do Usuário no CorobDriver. Checando C:\wuser\corobdriver\formula.bak (1 segundo)...
+02/04/2026 16:37:04: Minimiza CorobDriver
+02/04/2026 17:04:08: função internetconectada variavel lSite_InternetConectada=True
+02/04/2026 17:04:08: HttpGetFunc http://www.shotcolor.com.br/GetAtzVersion.php?exeVer=ozs8PTM/&dadoCli=NDg7OD0+Ozg5ozs9QkQ=&modCli=dWd2eGo=
+02/04/2026 17:04:08: HttpGetStrings
+02/04/2026 17:04:08: Erro:001 - teste ok
+
+02/04/2026 17:04:08: sRetornoHttp Erro:001 - teste ok
+
+02/04/2026 17:04:08: HttpGetStrings
+02/04/2026 17:04:08: <!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <title>Shotcolor</title>
+  <base href="/" />
+
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <link rel="icon" type="image/x-icon" href="favicon.ico" />
+  <link href="https://fonts.googleapis.com/css?family=Roboto:300,400,500&display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/icon?family=Material+Icons" rel="stylesheet">
+<link rel="stylesheet" href="styles.d3ef18498514bff582eb.css"></head>
+<body>
+  <app-root></app-root>
+<script src="runtime-es2015.00a1d898fe9540cdfc2a.js" type="module"></script><script src="runtime-es5.00a1d898fe9540cdfc2a.js" nomodule defer></script><script src="polyfills-es5.196c0fa068e76d1cc044.js" nomodule defer></script><script src="polyfills-es2015.7d48e6b26d37d7ca52a8.js" type="module"></script><script src="main-es2015.858e06d58722e635546e.js" type="module"></script><script src="main-es5.858e06d58722e635546e.js" nomodule defer></script></body>
+</html>
+
+02/04/2026 17:04:08: Nova tentativa de registro de conexão <!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <title>Shotcolor</title>
+  <base href="/" />
+
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <link rel="icon" type="image/x-icon" href="favicon.ico" />
+  <link href="https://fonts.googleapis.com/css?family=Roboto:300,400,500&display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/icon?family=Material+Icons" rel="stylesheet">
+<link rel="stylesheet" href="styles.d3ef18498514bff582eb.css"></head>
+<body>
+  <app-root></app-root>
+<script src="runtime-es2015.00a1d898fe9540cdfc2a.js" type="module"></script><script src="runtime-es5.00a1d898fe9540cdfc2a.js" nomodule defer></script><script src="polyfills-es5.196c0fa068e76d1cc044.js" nomodule defer></script><script src="polyfills-es2015.7d48e6b26d37d7ca52a8.js" type="module"></script><script src="main-es2015.858e06d58722e635546e.js" type="module"></script><script src="main-es5.858e06d58722e635546e.js" nomodule defer></script></body>
+</html>
+
+02/04/2026 18:50:42: Finalizando a máquina.
